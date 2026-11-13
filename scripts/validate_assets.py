@@ -1,0 +1,32 @@
+"""Read-only integrity check. Run from any directory with Python 3."""
+from pathlib import Path
+import hashlib
+import json
+import zipfile
+
+root = Path(__file__).resolve().parents[1]
+inventory = json.loads((root / 'docs/ASSET_INVENTORY.json').read_text())
+manifest = json.loads((root / 'config/assets.json').read_text())
+archive = root / 'assets/originals/2026-11-13' / inventory['archive']['name']
+assert hashlib.sha256(archive.read_bytes()).hexdigest() == inventory['archive']['sha256']
+with zipfile.ZipFile(archive) as source:
+    assert source.testzip() is None
+    entries = {Path(i.filename.encode('cp437').decode('gbk')).name: source.read(i) for i in source.infolist()}
+for item in inventory['files']:
+    data = (root / item['source']).read_bytes()
+    assert data == entries[item['name']], item['name']
+    assert len(data) == item['bytes'], item['name']
+    assert hashlib.sha256(data).hexdigest() == item['sha256'], item['name']
+for key, asset in manifest.items():
+    assert asset['src'].startswith('/assets/')
+    candidate = (root / 'public' / asset['src'].lstrip('/')).resolve()
+    assert candidate.is_relative_to(root / 'public/assets')
+    assert candidate.read_bytes() == (root / asset['source']).read_bytes(), key
+    assert asset['approval'] == 'approved-for-v0.2-preview' and asset['publish'] is True
+    assert asset['rightsStatus'] == 'pending-formal-confirmation'
+    assert asset['width'] > 0 and asset['height'] > 0
+assert len({item['sha256'] for item in inventory['files']}) == 8
+assert not list((root / 'public').rglob('*.psd'))
+assert not list((root / 'public').rglob('*.zip'))
+print('PASS: archive CRC/SHA-256, 8 original files, 3 V0.2 preview mappings; no PSD/ZIP in public.')
+print('NOTE: mapped assets are approved for V0.2 preview; formal rights confirmation remains pending.')

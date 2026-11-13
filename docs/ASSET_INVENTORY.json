@@ -1,0 +1,110 @@
+{
+  "archive": {
+    "name": "前期素材-11.13①.zip",
+    "bytes": 12575308,
+    "sha256": "f83f0eade999d8e2b658cbb622bc7a12c16065db852359c105934bccfa96ef35",
+    "crc": "passed"
+  },
+  "missing": [],
+  "excluded_by_owner": [
+    "网站主页预想.psd（已由用户手动删除，不纳入项目）"
+  ],
+  "files": [
+    {
+      "name": "Banner-1.png",
+      "bytes": 2068041,
+      "sha256": "40e249c38cc8ac496ecd849f3f4dd06a865a238be8e839004684605962b62ff9",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/Banner-1.png",
+      "use": "首页 Hero 备选，含字不宜重复叠加文字",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "Banner-无文字.png",
+      "bytes": 1988664,
+      "sha256": "6930a1f1830a3684ab77b8a6c2695168fa9d2eaab5228c4e33b27b0f945c2759",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/Banner-无文字.png",
+      "use": "首页 Hero 优先，HTML 英文文案另审",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "LOGO-商标.png",
+      "bytes": 1067138,
+      "sha256": "e61489f9f54a1fd686d209fec253d46af0eaa8bc8167bc0f1dd4488dc82f18d7",
+      "format": "PNG",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/LOGO-商标.png",
+      "use": "全站导航与页脚；白底 RGB，不得擅自去底",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "创业路线[AI].png",
+      "bytes": 807157,
+      "sha256": "493189feb2a1602fd248a762c00a8e9865a0d8e0e2970e4c5a68ca30a3f44777",
+      "format": "PNG",
+      "width": 1179,
+      "height": 2556,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/创业路线[AI].png",
+      "use": "内部商业规划参考，不公开",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "基本结构构思.jpg",
+      "bytes": 145973,
+      "sha256": "ed278e0f5b58f66cc7feb7a7285273163670546238b1e8b4b015b51c3eafefb6",
+      "format": "JPEG",
+      "width": 1179,
+      "height": 1153,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/基本结构构思.jpg",
+      "use": "内部页面结构参考，不公开",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "配图1.png",
+      "bytes": 2943059,
+      "sha256": "e963366ae31e8a015c8b39a1cd36bf763496e992049e9e3fd638891f9064661e",
+      "format": "PNG",
+      "width": 1774,
+      "height": 887,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/配图1.png",
+      "use": "首页故事预览与 About 候选，不能当作真实产品或生产证据",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "网站主页预想.png",
+      "bytes": 1938438,
+      "sha256": "c4978e180c5ac79941aa3e856d78b96c221afd0fe2573f339ccf60f289043bc5",
+      "format": "PNG",
+      "width": 1199,
+      "height": 1312,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-13/网站主页预想.png",
+      "use": "首页主要布局参考，不整图发布",
+      "status": "received-pending-brand-approval"
+    },
+    {
+      "name": "网站主页预想-暂.png",
+      "bytes": 2297135,
+      "sha256": "aaf6d47e8bf8529ac0289fed7097b7e23b22752045049f45e17e46aa1f8686ac",
+      "format": "PNG",
+      "width": 1199,
+      "height": 1500,
+      "mode": "RGBA",
+      "source": "assets/originals/2026-11-13/网站主页预想-暂.png",
+      "use": "首页暂定衍生方案，仅内部对比",
+      "status": "received-pending-brand-approval"
+    }
+  ]
+}

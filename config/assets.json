@@ -1,0 +1,47 @@
+{
+  "home.hero": {
+    "src": "/assets/home/hero/banner.png",
+    "source": "assets/originals/2026-11-13/Banner-无文字.png",
+    "width": 1774,
+    "height": 887,
+    "alt": "A cheerful white dog resting beside pineapple-inspired pet toys in a warm home setting",
+    "approval": "approved-for-v0.2-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": [
+      {
+        "src": "/assets/home/hero/banner-1200.webp",
+        "type": "image/webp",
+        "width": 1200
+      }
+    ]
+  },
+  "brand.logo": {
+    "src": "/assets/brand/logo.png",
+    "source": "assets/originals/2026-11-13/LOGO-商标.png",
+    "width": 2172,
+    "height": 724,
+    "alt": "BOBOTale",
+    "approval": "approved-for-v0.2-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.story": {
+    "src": "/assets/home/story/illustration.png",
+    "source": "assets/originals/2026-11-13/配图1.png",
+    "width": 1774,
+    "height": 887,
+    "alt": "A small white dog and a pineapple-shaped companion looking toward a colorful sunset",
+    "approval": "approved-for-v0.2-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": [
+      {
+        "src": "/assets/home/story/illustration-1200.webp",
+        "type": "image/webp",
+        "width": 1200
+      }
+    ]
+  }
+}
