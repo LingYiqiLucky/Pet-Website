@@ -124,10 +124,35 @@
       "duplicateStatus": "none",
       "differenceNotes": "User-provided transparent-background V0.3 logo; visually distinct from the earlier white-background RGB PNG.",
       "rightsStatus": "pending-formal-confirmation",
-      "use": "全站 Header 与 favicon 的 V0.3 透明 Logo",
+      "use": "全站 Header 的 V0.3 透明 Logo",
       "status": "provided-for-v0.3-preview",
       "variants": [
         "public/assets/brand/bobotale-logo-transparent.webp"
+      ]
+    },
+    {
+      "id": "brand.favicon.v0.3.2",
+      "name": "bobotale-favorites-icon.webp",
+      "bytes": 102094,
+      "sha256": "0f0323c81722669949ee62a12cc9a524502667eff100fa392f2cce942fa4ec8e",
+      "format": "WEBP",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "source": "assets/originals/2026-11-14/bobotale-favorites-icon.webp",
+      "pageModules": [
+        "shared/favicon",
+        "shared/apple-touch-icon"
+      ],
+      "isOriginal": true,
+      "usedOnSite": true,
+      "duplicateStatus": "none",
+      "differenceNotes": "User-provided square pineapple paw icon for browser favorites and home-screen icon metadata.",
+      "rightsStatus": "pending-formal-confirmation",
+      "use": "浏览器收藏图标与 Apple touch icon",
+      "status": "provided-for-v0.3-preview",
+      "variants": [
+        "public/assets/brand/bobotale-favorites-icon.webp"
       ]
     },
     {
@@ -152,6 +177,30 @@
       "derivedFrom": "assets/originals/2026-11-13/Banner-无文字.png",
       "use": "首页 Hero 的 1774px WebP 发布版本",
       "status": "provided-for-v0.3-preview"
+    },
+    {
+      "id": "our-story.illustration.v0.3.2",
+      "name": "our-story-sunset-600.webp",
+      "bytes": 67298,
+      "sha256": "9d11bfc8861aa47ad0ec779bca23ae787912b81e136aac051db0b37570be43f5",
+      "format": "WEBP",
+      "width": 600,
+      "height": 450,
+      "mode": "RGB",
+      "source": "assets/originals/2026-11-14/our-story-sunset-600.webp",
+      "pageModules": [
+        "our-story/main"
+      ],
+      "isOriginal": true,
+      "usedOnSite": true,
+      "duplicateStatus": "none",
+      "differenceNotes": "User-provided oil-painting-style sunset image, used only on the Our Story page; the existing home story image remains unchanged.",
+      "rightsStatus": "pending-formal-confirmation",
+      "use": "Our Story 主图",
+      "status": "provided-for-v0.3-preview",
+      "variants": [
+        "public/assets/our-story/sunset-600.webp"
+      ]
     },
     {
       "id": "home.story.v0.3-webp",

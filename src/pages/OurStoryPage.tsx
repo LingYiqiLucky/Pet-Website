@@ -12,8 +12,7 @@ export function OurStoryPage() {
         <div className="container split-layout story-page-split">
           <div className="story-image-wrap">
             <picture>
-              <source srcSet={assets.storyIllustration.variants.map((variant) => `${variant.src} ${variant.width}w`).join(', ')} sizes="(max-width: 1024px) calc(100vw - 32px), 55vw" type="image/webp" />
-              <img src={assets.storyIllustration.src} width={assets.storyIllustration.width} height={assets.storyIllustration.height} alt={assets.storyIllustration.alt} />
+              <img src={assets.ourStoryIllustration.src} width={assets.ourStoryIllustration.width} height={assets.ourStoryIllustration.height} alt={assets.ourStoryIllustration.alt} />
             </picture>
           </div>
           <div className="story-copy">

@@ -32,6 +32,17 @@
     "publish": true,
     "variants": []
   },
+  "brand.favicon": {
+    "src": "/assets/brand/bobotale-favorites-icon.webp",
+    "source": "assets/originals/2026-11-14/bobotale-favorites-icon.webp",
+    "width": 600,
+    "height": 600,
+    "alt": "BOBOTale pineapple paw icon",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
   "home.story": {
     "src": "/assets/home/story/illustration.png",
     "source": "assets/originals/2026-11-13/配图1.png",
@@ -53,6 +64,17 @@
         "width": 1200
       }
     ]
+  },
+  "our-story.illustration": {
+    "src": "/assets/our-story/sunset-600.webp",
+    "source": "assets/originals/2026-11-14/our-story-sunset-600.webp",
+    "width": 600,
+    "height": 450,
+    "alt": "A small white dog and a pineapple-shaped companion watching a painted sunset in a meadow",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
   },
   "home.hero.title-wave": {
     "src": "/assets/home/hero/hero-title-wave.svg",
