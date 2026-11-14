@@ -2,7 +2,7 @@
 
 | 页面 | 本版范围 | 实现状态 |
 |---|---|---|
-| Home | Header、无字 Hero + HTML 标题、简介、四类预览、Featured 占位、故事、Contact CTA、Footer | 完成 |
+| Home | Header、无字 Hero + HTML 标题、简介、五个图标入口、故事、Featured 占位、Contact CTA、Footer | 完成；Sustainable Choice 暂无已确认匹配产品 |
 | Our Story | 品牌定位、波波故事占位、三项设计方向、品牌图片 | 完成；真实故事待确认 |
 | Products | 四类筛选、数据驱动卡片、详情链接、未上市声明 | 完成；真实产品待录入 |
 | Product Detail | 图像区、名称、简介、材料/尺寸/颜色/选项/定制结构、询盘入口、未知 slug 404 | 完成；字段为明确占位 |

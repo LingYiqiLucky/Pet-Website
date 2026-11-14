@@ -1,5 +1,11 @@
 # Changelog
 
+## 分类图标集成与首页顺序修正 — 2026-11-14
+
+- 使用用户提供的五图标原图裁切 512×512 透明 WebP，保留原始造型、黄色装饰、爱心和阴影；原图与五个衍生文件均纳入既有素材清单和资源映射。
+- 首页分类入口更新为 Pet Toys、Feeding、Pet Living、Accessories 与 Sustainable Choice；第五项采用独立属性预览，不向现有产品添加未经确认的环保声明。
+- 分类区域背景恢复为 `#fdfaf3`，首页相关模块顺序明确为 Hero（保留品牌简介）、分类入口、Our Story、Featured Collection；其余首页内容与产品信息不变。
+
 ## 0.3.8 — 2026-11-14（内页视觉统一与响应式优化）
 
 - 以首页 V0.3 设计变量统一 Our Story、Products、Product Detail、Contact 与 404 的页面头部、留白、卡片、按钮和背景层级，不改已确认首页。

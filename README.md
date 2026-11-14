@@ -6,7 +6,7 @@ BOBOTale is an English-language brand website for original pet products and acce
 
 ## Current implementation
 
-- Home: branded hero, introduction, category previews, featured catalog placeholders, story preview and contact CTA.
+- Home: branded hero, introduction, five illustrated category/attribute entries, story preview, featured catalog placeholders and contact CTA.
 - Our Story: confirmed brand direction plus clearly labeled story placeholders.
 - Products: URL-backed category filtering and data-driven product cards.
 - Product Detail: `/products/:slug` gallery/specification structure with honest pending fields and unknown-product 404 handling.

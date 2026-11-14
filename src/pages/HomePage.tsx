@@ -60,15 +60,6 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="section featured-section">
-        <div className="container">
-          <SectionHeading eyebrow="First look" title="Featured Collection" description="A preview of the product directions being prepared. Final names, photography and specifications await confirmation." />
-          <div className="product-grid">
-            {products.map((product) => <ProductCard key={product.slug} product={product} />)}
-          </div>
-        </div>
-      </section>
-
       <section className="section story-section">
         <div className="container split-layout">
           <div className="story-image-wrap">
@@ -85,6 +76,15 @@ export function HomePage() {
           </div>
         </div>
         <img className="story-paw-prints" src={assets.storyPawPrints.src} width={assets.storyPawPrints.width} height={assets.storyPawPrints.height} alt="" aria-hidden="true" />
+      </section>
+
+      <section className="section featured-section">
+        <div className="container">
+          <SectionHeading eyebrow="First look" title="Featured Collection" description="A preview of the product directions being prepared. Final names, photography and specifications await confirmation." />
+          <div className="product-grid">
+            {products.map((product) => <ProductCard key={product.slug} product={product} />)}
+          </div>
+        </div>
       </section>
 
       <section className="contact-cta">
