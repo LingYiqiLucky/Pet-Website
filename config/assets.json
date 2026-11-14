@@ -43,6 +43,61 @@
     "publish": true,
     "variants": []
   },
+  "categories.pet-toys": {
+    "src": "/assets/categories/category-pet-toys.svg",
+    "source": "public/assets/categories/category-pet-toys.svg",
+    "width": 96,
+    "height": 96,
+    "alt": "Bone icon for Pet Toys",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.feeding": {
+    "src": "/assets/categories/category-feeding.svg",
+    "source": "public/assets/categories/category-feeding.svg",
+    "width": 96,
+    "height": 96,
+    "alt": "Pet bowl icon for Feeding",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.pet-living": {
+    "src": "/assets/categories/category-pet-living.svg",
+    "source": "public/assets/categories/category-pet-living.svg",
+    "width": 96,
+    "height": 96,
+    "alt": "Pet bed icon for Pet Living",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.accessories": {
+    "src": "/assets/categories/category-accessories.svg",
+    "source": "public/assets/categories/category-accessories.svg",
+    "width": 96,
+    "height": 96,
+    "alt": "Pet collar icon for Accessories",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.sustainable-choice": {
+    "src": "/assets/categories/category-sustainable-choice.svg",
+    "source": "public/assets/categories/category-sustainable-choice.svg",
+    "width": 96,
+    "height": 96,
+    "alt": "Leaf icon for Sustainable Choice",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
   "home.story": {
     "src": "/assets/home/story/illustration.png",
     "source": "assets/originals/2026-11-13/配图1.png",
