@@ -8,7 +8,7 @@ export function NotFoundPage() {
       <section className="not-found">
         <div className="container narrow center-text">
           <p className="eyebrow">404</p>
-          <h1>This tale has wandered away.</h1>
+          <h1>This tale has wandered away</h1>
           <p>The page you are looking for does not exist or may have moved.</p>
           <Link className="button primary" to="/">Return home</Link>
         </div>

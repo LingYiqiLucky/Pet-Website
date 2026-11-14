@@ -7,7 +7,7 @@ export const homeContent = {
   },
   introduction: {
     eyebrow: 'Designed for life together',
-    title: 'Pet essentials with warmth, purpose and personality.',
+    title: 'Pet essentials with warmth, purpose and personality',
     description:
       'BOBOTale explores original pet product ideas for everyday companionship. Verified collection details will be added as each product is confirmed.',
   },

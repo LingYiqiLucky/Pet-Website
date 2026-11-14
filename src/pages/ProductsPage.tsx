@@ -17,7 +17,7 @@ export function ProductsPage() {
   return (
     <>
       <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
-      <PageHero eyebrow="Our products" title="Original ideas for everyday pet life." description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
+      <PageHero eyebrow="Our products" title="Original ideas for everyday pet life" description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
       <section className="section products-content">
         <div className="container">
           <div className="filter-bar" aria-label="Filter product previews">

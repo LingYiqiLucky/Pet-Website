@@ -10,12 +10,12 @@ export function ContactPage() {
   return (
     <>
       <Seo title="Contact" description="Contact BOBOTale about original pet products, future collections and business inquiries." />
-      <PageHero eyebrow="Contact" title="Let's start a thoughtful conversation." description="Business contact details and the inquiry service are being prepared. The form below shows the planned information structure." />
+      <PageHero eyebrow="Contact" title="Let's start a thoughtful conversation" description="Business contact details and the inquiry service are being prepared. The form below shows the planned information structure." />
       <section className="section contact-section">
         <div className="container contact-grid">
           <div className="contact-details">
             <p className="eyebrow">Business inquiries</p>
-            <h2>Tell us what you are looking for.</h2>
+            <h2>Tell us what you are looking for</h2>
             <p>For product, partnership or future customization inquiries, please return once the official contact channel is confirmed.</p>
             <dl className="contact-list">
               <div><dt>Business Email</dt><dd>{siteConfig.businessEmail}</dd></div>

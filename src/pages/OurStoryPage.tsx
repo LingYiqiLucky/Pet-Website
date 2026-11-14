@@ -7,7 +7,7 @@ export function OurStoryPage() {
   return (
     <>
       <Seo title="Our Story" description="Learn about the direction behind BOBOTale and its original approach to pet products and accessories." />
-      <PageHero eyebrow="Our story" title="A little tale with a big heart." description="The BOBOTale story is being prepared with care. This page clearly separates the confirmed brand direction from details that still need approval." />
+      <PageHero eyebrow="Our story" title="A little tale with a big heart" description="The BOBOTale story is being prepared with care. This page clearly separates the confirmed brand direction from details that still need approval." />
       <section className="section">
         <div className="container split-layout story-page-split">
           <div className="story-image-wrap">
@@ -18,7 +18,7 @@ export function OurStoryPage() {
           </div>
           <div className="story-copy">
             <p className="eyebrow">The beginning</p>
-            <h2>Meet Bobo — story details coming soon.</h2>
+            <h2>Meet Bobo — story details coming soon</h2>
             <p>BOBOTale is an original pet products and accessories brand for the overseas market. Its visual world is warm, natural and playful.</p>
             <div className="editorial-note">
               <strong>Story placeholder</strong>
