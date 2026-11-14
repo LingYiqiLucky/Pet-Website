@@ -1,5 +1,11 @@
 # Changelog
 
+## V0.2 开发基线保存 — 2026-11-14
+- 已完成的网站代码恢复点：`30f0c9635b37e0391ec510f89c66af106edb5601`。
+- 本轮复验 typecheck、lint、build 与浏览器测试全部通过；浏览器测试覆盖路由、导航、筛选、禁用表单、404 和 375px 移动菜单/溢出。
+- 增补临时文件、TypeScript 缓存和测试报告忽略规则；无页面、设计或产品数据变更。
+- 保存分支：`baseline/v0.2-2026-11-14`。提交使用 `[skip netlify]`，不合并 main，不执行正式部署。
+
 ## 0.2.0 — 2026-11-13（首次可运行网站）
 - 初始化 React、TypeScript、Vite 与 React Router，并生成锁文件（未执行 Git commit）。
 - 完成 Home、Our Story、Products、Product Detail、Contact 与 Not Found 页面。

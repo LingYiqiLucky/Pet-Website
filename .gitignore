@@ -5,3 +5,8 @@ dist/
 !.env.example
 *.log
 .netlify/
+*.tmp
+*.tsbuildinfo
+.DS_Store
+playwright-report/
+test-results/
