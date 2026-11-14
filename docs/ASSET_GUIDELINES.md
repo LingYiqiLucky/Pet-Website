@@ -68,6 +68,10 @@
 
 网页版本采用清晰英文 kebab-case 名称；转换保持主体、颜色和比例，透明背景保留 alpha，不无故裁切或放大。无法取得原件时，不把下载到的优化图冒认为原始文件。
 
+## 项目原创 SVG
+
+项目生成的装饰 SVG 直接作为可发布原始矢量文件保存在对应的 `public/assets/<page>/<module>/` 目录，并通过 `config/assets.json` 的稳定 ID 引用。文件使用小写 kebab-case、正确 `viewBox`、精简 path/shape，不嵌入脚本、远程资源、字体或 Base64 内容。颜色优先由 CSS 控制；通过 `img` 引用时可写入设计系统的明确色值。纯装饰图片在组件中使用空 `alt` 和 `aria-hidden="true"`，CSS 设置 `pointer-events: none`。每个文件必须在 `docs/ASSET_INVENTORY.json` 登记尺寸、字节数、SHA-256、页面模块、创建日期和 `project-original-pending-internal-confirmation` 权利状态。
+
 ## V0.3 前检查记录（2026-11-14）
 
 V0.2 保存点 `37485107c38c8a08092fb829cded9f32fc26484d` 与远端一致。原 ZIP CRC、8 张原图 SHA-256 及 3 个资源映射校验通过。

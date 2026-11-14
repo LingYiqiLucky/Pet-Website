@@ -53,5 +53,38 @@
         "width": 1200
       }
     ]
+  },
+  "home.hero.title-wave": {
+    "src": "/assets/home/hero/hero-title-wave.svg",
+    "source": "public/assets/home/hero/hero-title-wave.svg",
+    "width": 360,
+    "height": 28,
+    "alt": "Decorative yellow hand-drawn wave",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.hero.title-heart": {
+    "src": "/assets/home/hero/hero-title-heart.svg",
+    "source": "public/assets/home/hero/hero-title-heart.svg",
+    "width": 64,
+    "height": 58,
+    "alt": "Decorative yellow hand-drawn heart",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.story.paw-prints": {
+    "src": "/assets/home/story/story-paw-prints.svg",
+    "source": "public/assets/home/story/story-paw-prints.svg",
+    "width": 260,
+    "height": 150,
+    "alt": "Decorative warm beige paw prints",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
   }
 }

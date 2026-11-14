@@ -17,7 +17,11 @@ export function HomePage() {
         </picture>
         <div className="container hero-content">
           <p className="eyebrow">{homeContent.hero.eyebrow}</p>
-          <h1>{homeContent.hero.title}</h1>
+          <div className="hero-title-lockup">
+            <h1>{homeContent.hero.title}</h1>
+            <img className="hero-title-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+            <img className="hero-title-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
+          </div>
           <p>{homeContent.hero.description}</p>
           <div className="button-row">
             <Link className="button primary" to="/products">Explore our collection <span aria-hidden="true">→</span></Link>
@@ -67,12 +71,13 @@ export function HomePage() {
             </picture>
           </div>
           <div className="story-copy">
-            <p className="eyebrow">{homeContent.story.eyebrow}</p>
+            <p className="story-script">Our Story</p>
             <h2>{homeContent.story.title}</h2>
             <p>{homeContent.story.description}</p>
             <Link className="button secondary" to="/our-story">Read our story</Link>
           </div>
         </div>
+        <img className="story-paw-prints" src={assets.storyPawPrints.src} width={assets.storyPawPrints.width} height={assets.storyPawPrints.height} alt="" aria-hidden="true" />
       </section>
 
       <section className="contact-cta">

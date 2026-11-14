@@ -51,7 +51,17 @@ try {
       `home should not overflow at ${width}px`,
     )
     assert.equal(await page.locator('.home-hero h1').isVisible(), true, `hero title should be visible at ${width}px`)
+    assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love')
     assert.equal(await page.locator('.home-hero .button.primary').isVisible(), true, `hero CTA should be visible at ${width}px`)
+    assert.equal(await page.locator('.story-script').textContent(), 'Our Story')
+    for (const selector of ['.hero-title-wave', '.hero-title-heart', '.story-paw-prints']) {
+      assert.equal(
+        await page.locator(selector).evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0),
+        true,
+        `${selector} should load at ${width}px`,
+      )
+    }
+    assert.equal(await page.locator('.story-paw-prints').isVisible(), width > 1024, `paw print visibility should match ${width}px layout`)
     assert.equal(await page.locator('.product-card-link').count(), 4, `featured cards should be linked at ${width}px`)
     await page.locator('.story-image-wrap img').scrollIntoViewIfNeeded()
     await page.waitForFunction(() => {

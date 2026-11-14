@@ -21,4 +21,19 @@ export const assets = {
     alt: manifest['home.story'].alt,
     variants: manifest['home.story'].variants,
   },
+  heroTitleWave: {
+    src: manifest['home.hero.title-wave'].src,
+    width: manifest['home.hero.title-wave'].width,
+    height: manifest['home.hero.title-wave'].height,
+  },
+  heroTitleHeart: {
+    src: manifest['home.hero.title-heart'].src,
+    width: manifest['home.hero.title-heart'].width,
+    height: manifest['home.hero.title-heart'].height,
+  },
+  storyPawPrints: {
+    src: manifest['home.story.paw-prints'].src,
+    width: manifest['home.story.paw-prints'].width,
+    height: manifest['home.story.paw-prints'].height,
+  },
 } as const
