@@ -5,7 +5,7 @@
       <ellipse cx="27" cy="13" rx="7.5" ry="11" transform="rotate(-8 27 13)"/>
       <ellipse cx="45" cy="13" rx="7.5" ry="11" transform="rotate(8 45 13)"/>
       <ellipse cx="60" cy="29" rx="7" ry="10" transform="rotate(28 60 29)"/>
-      <path d="M19 48C20 41 26 35 31 29C34 25 38 25 41 29C46 35 52 40 54 47C57 56 51 64 43 64C39 64 37 62 34 62C30 62 27 66 21 66C13 66 9 58 13 52C15 50 17 49 19 48Z"/>
+      <path d="M36 29C27 29 25 37 18 43C11 49 10 57 15 62C21 68 29 61 36 61C43 61 51 68 57 62C62 57 61 49 54 43C47 37 45 29 36 29Z"/>
     </g>
   </defs>
   <g transform="translate(5 78) rotate(20 36 36) scale(.82)"><use href="#paw"/></g>

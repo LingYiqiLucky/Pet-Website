@@ -116,7 +116,9 @@
       "height": 682,
       "mode": "RGBA",
       "source": "assets/originals/2026-11-14/bobotale-logo-transparent.webp",
-      "pageModules": ["shared/header"],
+      "pageModules": [
+        "shared/header"
+      ],
       "isOriginal": true,
       "usedOnSite": true,
       "duplicateStatus": "none",
@@ -124,7 +126,9 @@
       "rightsStatus": "pending-formal-confirmation",
       "use": "全站 Header 与 favicon 的 V0.3 透明 Logo",
       "status": "provided-for-v0.3-preview",
-      "variants": ["public/assets/brand/bobotale-logo-transparent.webp"]
+      "variants": [
+        "public/assets/brand/bobotale-logo-transparent.webp"
+      ]
     },
     {
       "id": "home.hero.v0.3-webp",
@@ -136,7 +140,9 @@
       "height": 887,
       "mode": "RGB",
       "source": "public/assets/home/hero/banner-1774.webp",
-      "pageModules": ["home/hero"],
+      "pageModules": [
+        "home/hero"
+      ],
       "isOriginal": false,
       "usedOnSite": true,
       "duplicateStatus": "derived",
@@ -157,7 +163,10 @@
       "height": 887,
       "mode": "RGB",
       "source": "public/assets/home/story/illustration-1774.webp",
-      "pageModules": ["home/brand-story", "our-story"],
+      "pageModules": [
+        "home/brand-story",
+        "our-story"
+      ],
       "isOriginal": false,
       "usedOnSite": true,
       "duplicateStatus": "derived",
@@ -171,13 +180,15 @@
     {
       "id": "home.hero.title-wave",
       "name": "hero-title-wave.svg",
-      "bytes": 217,
-      "sha256": "fcfe15f8baf8a59b954de78caf43f30b7f3e894d5decac1786dfbb3ea86ff2ff",
+      "bytes": 201,
+      "sha256": "5036864d18aa3e5c770e9fe5329de02302808466c6789574cf5f86a9f135d78c",
       "format": "SVG",
       "width": 360,
       "height": 28,
       "source": "public/assets/home/hero/hero-title-wave.svg",
-      "pageModules": ["home/hero/title"],
+      "pageModules": [
+        "home/hero/title"
+      ],
       "isOriginal": true,
       "usedOnSite": true,
       "duplicateStatus": "none",
@@ -196,7 +207,9 @@
       "width": 64,
       "height": 58,
       "source": "public/assets/home/hero/hero-title-heart.svg",
-      "pageModules": ["home/hero/title"],
+      "pageModules": [
+        "home/hero/title"
+      ],
       "isOriginal": true,
       "usedOnSite": true,
       "duplicateStatus": "none",
@@ -209,13 +222,15 @@
     {
       "id": "home.story.paw-prints",
       "name": "story-paw-prints.svg",
-      "bytes": 865,
-      "sha256": "699ed205acdd170bc7c0b877c691e33d5ad8f3d1512487e1fceffe5e550ad156",
+      "bytes": 830,
+      "sha256": "17bd384c41925e88f129142d38e2de49ec336a95dc61638763612d0736f78ce6",
       "format": "SVG",
       "width": 260,
       "height": 150,
       "source": "public/assets/home/story/story-paw-prints.svg",
-      "pageModules": ["home/brand-story/decoration"],
+      "pageModules": [
+        "home/brand-story/decoration"
+      ],
       "isOriginal": true,
       "usedOnSite": true,
       "duplicateStatus": "none",
