@@ -3,23 +3,16 @@ import { useSearchParams } from 'react-router'
 import { PageHero } from '../components/PageHero'
 import { ProductCard } from '../components/ProductCard'
 import { Seo } from '../components/Seo'
-import { getProductsForFilter, productFilters } from '../data/products'
+import { categories, products, type ProductCategory } from '../data/products'
 
 export function ProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const requestedCategory = searchParams.get('category')
-  const requestedAttribute = searchParams.get('attribute')
-  const activeFilter = productFilters.find((filter) => (
-    (filter.kind === 'category' && filter.id === requestedCategory)
-    || (filter.kind === 'attribute' && filter.id === requestedAttribute)
-  )) ?? productFilters[0]
-  const visibleProducts = useMemo(() => getProductsForFilter(activeFilter), [activeFilter])
-
-  const selectFilter = (filter: (typeof productFilters)[number]) => {
-    if (filter.kind === 'category') setSearchParams({ category: filter.id })
-    else if (filter.kind === 'attribute') setSearchParams({ attribute: filter.id })
-    else setSearchParams({})
-  }
+  const activeCategory = categories.some((category) => category.id === requestedCategory) ? requestedCategory ?? 'all' : 'all'
+  const visibleProducts = useMemo(
+    () => activeCategory === 'all' ? products : products.filter((product) => product.category === activeCategory as ProductCategory),
+    [activeCategory],
+  )
 
   return (
     <>
@@ -30,15 +23,15 @@ export function ProductsPage() {
           <div className="filter-shell">
             <p className="filter-label">Browse previews</p>
             <div className="filter-bar" aria-label="Filter product previews">
-            {productFilters.map((filter) => (
+            {categories.map((category) => (
               <button
-                key={filter.id}
+                key={category.id}
                 type="button"
-                className={activeFilter.id === filter.id ? 'filter-button active' : 'filter-button'}
-                aria-pressed={activeFilter.id === filter.id}
-                onClick={() => selectFilter(filter)}
+                className={activeCategory === category.id ? 'filter-button active' : 'filter-button'}
+                aria-pressed={activeCategory === category.id}
+                onClick={() => setSearchParams(category.id === 'all' ? {} : { category: category.id })}
               >
-                {filter.shortLabel}
+                {category.shortLabel}
               </button>
             ))}
             </div>
@@ -50,13 +43,6 @@ export function ProductsPage() {
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
-          {activeFilter.kind === 'attribute' && visibleProducts.length === 0 && (
-            <div className="catalog-empty" role="status">
-              <p className="eyebrow">Preview filter</p>
-              <h2>Sustainable Choice details are being verified</h2>
-              <p>No current product preview has a confirmed sustainability attribute. Products will appear here only after their supporting information is approved.</p>
-            </div>
-          )}
         </div>
       </section>
     </>

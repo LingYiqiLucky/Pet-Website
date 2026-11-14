@@ -28,13 +28,6 @@ export const assets = {
     alt: manifest['our-story.illustration'].alt,
     variants: manifest['our-story.illustration'].variants,
   },
-  categoryIcons: {
-    toys: manifest['categories.pet-toys'].src,
-    feeding: manifest['categories.feeding'].src,
-    living: manifest['categories.pet-living'].src,
-    accessories: manifest['categories.accessories'].src,
-    'sustainable-choice': manifest['categories.sustainable-choice'].src,
-  },
   heroTitleWave: {
     src: manifest['home.hero.title-wave'].src,
     width: manifest['home.hero.title-wave'].width,
