@@ -21,6 +21,7 @@ export function HomePage() {
           <p>{homeContent.hero.description}</p>
           <div className="button-row">
             <Link className="button primary" to="/products">Explore our collection <span aria-hidden="true">→</span></Link>
+            <Link className="button secondary" to="/our-story">Our story</Link>
           </div>
         </div>
       </section>

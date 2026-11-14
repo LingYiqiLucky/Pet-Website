@@ -33,7 +33,10 @@ try {
 
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
-  assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love.')
+  assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love')
+  await page.locator('.home-hero').getByRole('link', { name: 'Our story', exact: true }).click()
+  await page.waitForURL(/\/our-story$/)
+  await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.category-card').count(), 4, 'home should expose four product category links')
   await page.locator('.category-card').first().click()
   await page.waitForURL(/\/products\?category=toys$/)

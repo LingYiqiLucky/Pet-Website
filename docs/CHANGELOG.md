@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 — 2026-11-14（首页按钮修复）
+- 恢复 Hero 的 Our story 次按钮，链接至 `/our-story`。
+- 主标题移除末尾句点：`Every Tale Begins with Love`；其余 V0.3 文案保持不变。
+- 在现有 V0.3 分支继续审核，保留 V0.2 恢复点。
+
 ## 0.3.0 — 2026-11-14（首轮视觉优化）
 - 保留远端 V0.2 基线 `37485107c38c8a08092fb829cded9f32fc26484d`，在 `feature/v0.3-visual-home` 分支实施，不合并 main、不部署。
 - 重构现有 CSS token：统一品牌色、Lora/DM Sans 字体、响应式字号、容器、间距、按钮、圆角、图片比例与断点。

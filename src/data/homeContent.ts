@@ -1,7 +1,7 @@
 export const homeContent = {
   hero: {
     eyebrow: 'Original pet products & accessories',
-    title: 'Every Tale Begins with Love.',
+    title: 'Every Tale Begins with Love',
     description:
       'Thoughtful pet products designed for warmer, happier everyday moments together.',
   },
