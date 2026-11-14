@@ -35,10 +35,15 @@ export function HomePage() {
       </section>
 
       <section className="section intro-section">
-        <div className="container narrow center-text">
-          <p className="eyebrow">{homeContent.introduction.eyebrow}</p>
-          <h2>{homeContent.introduction.title}</h2>
-          <p className="lead">{homeContent.introduction.description}</p>
+        <div className="container intro-grid">
+          <div className="intro-copy">
+            <p className="eyebrow">{homeContent.introduction.eyebrow}</p>
+            <h2>{homeContent.introduction.title}</h2>
+            <p className="lead">{homeContent.introduction.description}</p>
+          </div>
+          <div className="intro-image-placeholder" role="img" aria-label="Brand introduction image to be confirmed">
+            <span>Image to be confirmed</span>
+          </div>
         </div>
       </section>
 
