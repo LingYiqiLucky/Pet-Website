@@ -10,6 +10,7 @@
   --color-line: rgba(31, 66, 44, 0.16);
   --font-display: "Lora", Georgia, "Times New Roman", serif;
   --font-body: "DM Sans", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-script: "Caveat", "Segoe Print", "Bradley Hand", cursive;
   --text-xs: .75rem;
   --text-sm: .875rem;
   --text-base: 1rem;
@@ -127,10 +128,10 @@ p { color: var(--color-muted); }
 .story-image-wrap { overflow: hidden; border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); }
 .story-image-wrap picture { display: block; }
 .story-image-wrap img { width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; }
-.story-script { width: fit-content; margin-bottom: .15rem; color: var(--color-yellow); font-family: "Segoe Print", "Bradley Hand", cursive; font-size: clamp(1.8rem, 3vw, 2.65rem); font-weight: 600; line-height: 1.1; transform: rotate(-3deg); }
+.story-script { width: fit-content; margin: 0 0 -.05rem -.2rem; color: var(--color-yellow); font-family: var(--font-script); font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 500; line-height: .95; letter-spacing: .01em; transform: rotate(-2deg); }
 .story-copy h2 { margin-bottom: 1.5rem; }
 .story-copy .button { margin-top: .75rem; }
-.story-paw-prints { position: absolute; right: clamp(1rem, 4vw, 4rem); bottom: 1.5rem; width: clamp(9rem, 14vw, 12.5rem); height: auto; opacity: .72; pointer-events: none; }
+.story-paw-prints { position: absolute; right: clamp(1.25rem, 4.5vw, 4.75rem); bottom: clamp(1.5rem, 3vw, 2.75rem); width: clamp(8.25rem, 12vw, 10.5rem); height: auto; opacity: .64; pointer-events: none; }
 .contact-cta { padding: 4.5rem 0; background: var(--color-forest); }
 .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .cta-inner h2, .cta-inner p { color: var(--color-cream); }
