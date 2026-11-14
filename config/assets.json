@@ -10,6 +10,11 @@
     "publish": true,
     "variants": [
       {
+        "src": "/assets/home/hero/banner-1774.webp",
+        "type": "image/webp",
+        "width": 1774
+      },
+      {
         "src": "/assets/home/hero/banner-1200.webp",
         "type": "image/webp",
         "width": 1200
@@ -17,12 +22,12 @@
     ]
   },
   "brand.logo": {
-    "src": "/assets/brand/logo.png",
-    "source": "assets/originals/2026-11-13/LOGO-商标.png",
-    "width": 2172,
-    "height": 724,
+    "src": "/assets/brand/bobotale-logo-transparent.webp",
+    "source": "assets/originals/2026-11-14/bobotale-logo-transparent.webp",
+    "width": 2048,
+    "height": 682,
     "alt": "BOBOTale",
-    "approval": "approved-for-v0.2-preview",
+    "approval": "provided-for-v0.3-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
     "variants": []
@@ -37,6 +42,11 @@
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
     "variants": [
+      {
+        "src": "/assets/home/story/illustration-1774.webp",
+        "type": "image/webp",
+        "width": 1774
+      },
       {
         "src": "/assets/home/story/illustration-1200.webp",
         "type": "image/webp",

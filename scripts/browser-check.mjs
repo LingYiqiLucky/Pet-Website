@@ -10,37 +10,64 @@ const browser = await chromium.launch({
 
 try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
+  await page.route(/https:\/\/fonts\.(googleapis|gstatic)\.com\//, (route) => route.abort())
 
   for (const route of ['/', '/our-story', '/products', '/contact', '/products/toy-collection-preview']) {
-    const response = await page.goto(`${baseUrl}${route}`, { waitUntil: 'networkidle' })
+    const response = await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
     assert.equal(response?.status(), 200, `${route} should return the SPA document`)
     assert.equal(await page.locator('h1').count(), 1, `${route} should have one h1`)
     assert.equal(await page.locator('#primary-navigation a').count(), 4, `${route} should have four primary links`)
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, `${route} should not overflow at desktop width`)
   }
 
-  await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'networkidle' })
+  await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one preview card')
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
 
-  await page.goto(`${baseUrl}/contact`, { waitUntil: 'networkidle' })
+  await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.getByRole('button', { name: 'Sending service not enabled' }).isDisabled(), true)
   assert.match(await page.locator('#form-status').textContent(), /not yet connected/i)
 
-  await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'networkidle' })
+  await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'domcontentloaded' })
   assert.match(await page.locator('h1').textContent(), /wandered away/i)
 
   await page.setViewportSize({ width: 375, height: 812 })
-  await page.goto(baseUrl, { waitUntil: 'networkidle' })
+  await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
+  assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love.')
+  assert.equal(await page.locator('.category-card').count(), 4, 'home should expose four product category links')
+  await page.locator('.category-card').first().click()
+  await page.waitForURL(/\/products\?category=toys$/)
+  assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
+
+  for (const width of [1440, 1024, 768, 375]) {
+    await page.setViewportSize({ width, height: width === 375 ? 812 : 900 })
+    await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth),
+      true,
+      `home should not overflow at ${width}px`,
+    )
+    assert.equal(await page.locator('.home-hero h1').isVisible(), true, `hero title should be visible at ${width}px`)
+    assert.equal(await page.locator('.home-hero .button.primary').isVisible(), true, `hero CTA should be visible at ${width}px`)
+    assert.equal(await page.locator('.product-card-link').count(), 4, `featured cards should be linked at ${width}px`)
+    await page.locator('.story-image-wrap img').scrollIntoViewIfNeeded()
+    await page.waitForFunction(() => {
+      const image = document.querySelector('.story-image-wrap img')
+      return image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0
+    })
+    await page.evaluate(() => window.scrollTo(0, 0))
+    await page.screenshot({ path: `/tmp/bobotale-v03-${width}.png`, fullPage: width === 1440 || width === 375 })
+    await page.locator('.site-footer').scrollIntoViewIfNeeded()
+    assert.equal(await page.locator('.site-footer').isVisible(), true, `footer should be visible at ${width}px`)
+  }
+
   assert.equal(await page.locator('.menu-button').isVisible(), true, 'mobile menu button should be visible')
   assert.equal(await page.locator('#primary-navigation').isVisible(), false, 'mobile navigation should start closed')
   await page.locator('.menu-button').click()
   assert.equal(await page.locator('#primary-navigation').isVisible(), true, 'mobile navigation should open')
   assert.equal(await page.locator('.menu-button').getAttribute('aria-expanded'), 'true')
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, 'home should not overflow at 375px')
-  await page.screenshot({ path: '/tmp/bobotale-mobile-preview.png', fullPage: false })
-
-  console.log('PASS: routes, headings, navigation, filters, disabled form, 404, and 375px mobile menu/overflow.')
+  console.log('PASS: routes, headings, navigation, category links, filters, disabled form, 404, and 1440/1024/768/375 responsive checks.')
 } finally {
   await browser.close()
 }

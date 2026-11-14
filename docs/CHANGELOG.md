@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 — 2026-11-14（首轮视觉优化）
+- 保留远端 V0.2 基线 `37485107c38c8a08092fb829cded9f32fc26484d`，在 `feature/v0.3-visual-home` 分支实施，不合并 main、不部署。
+- 重构现有 CSS token：统一品牌色、Lora/DM Sans 字体、响应式字号、容器、间距、按钮、圆角、图片比例与断点。
+- Header 启用用户提供的透明 Logo；导航仍严格为 Home、Our Story、Products、Contact，保留移动折叠。
+- 首页 Hero 标题更新为 `Every Tale Begins with Love.`，保持 HTML 文本；重新平衡桌面与移动端图片焦点和 CTA。
+- 分类入口改为统一文字卡片并链接 Products 筛选；Featured Collection 继续使用占位数据，整张卡片可进入详情，不增加价格、购物或收藏功能。
+- Our Story Preview 使用已确认图片、左图右文布局和受控内容配置；Footer 延续统一联系配置与占位信息。
+- 登记 BOBO-1/BOBO-2 为现有 PNG 的 WebP 衍生版；透明 Logo 作为新版本保留原件并更新稳定资源 ID。未删除或覆盖旧素材。
+- 浏览器测试扩展至 1440/1024/768/375px 的 Hero、CTA 与全页横向溢出检查。
+- typecheck、lint、build、素材完整性及浏览器回归检查通过。用户已授权保存开发分支并创建 Netlify 测试预览；实际托管结果以部署记录为准。
+
 ## V0.2 开发基线保存 — 2026-11-14
 - 已完成的网站代码恢复点：`30f0c9635b37e0391ec510f89c66af106edb5601`。
 - 本轮复验 typecheck、lint、build 与浏览器测试全部通过；浏览器测试覆盖路由、导航、筛选、禁用表单、404 和 375px 移动菜单/溢出。
