@@ -180,8 +180,8 @@
     {
       "id": "home.hero.title-wave",
       "name": "hero-title-wave.svg",
-      "bytes": 235,
-      "sha256": "bc286fd23dde8fd2f7642e22b92c10e1e014425a2ee29d46ba751df49b26d3eb",
+      "bytes": 233,
+      "sha256": "3023e5bad75cbc51ecfc88d43c52d6cafcfa0e4f4f944cc7d0145925d5f4fcb8",
       "format": "SVG",
       "width": 360,
       "height": 28,
