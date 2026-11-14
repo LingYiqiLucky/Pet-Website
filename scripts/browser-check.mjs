@@ -52,6 +52,16 @@ try {
     )
     assert.equal(await page.locator('.home-hero h1').isVisible(), true, `hero title should be visible at ${width}px`)
     assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love')
+    assert.deepEqual(await page.locator('.hero-title-line').allTextContents(), ['Every Tale ', 'Begins with Love'])
+    assert.equal(
+      await page.locator('.hero-title-line').evaluateAll((lines) => lines.every((line) => {
+        const range = document.createRange()
+        range.selectNodeContents(line)
+        return range.getClientRects().length === 1
+      })),
+      true,
+      `hero title should remain exactly two visual lines at ${width}px`,
+    )
     assert.equal(await page.locator('.home-hero .button.primary').isVisible(), true, `hero CTA should be visible at ${width}px`)
     assert.equal(await page.locator('.story-script').textContent(), 'Our Story')
     for (const selector of ['.hero-title-wave', '.hero-title-heart', '.story-paw-prints']) {

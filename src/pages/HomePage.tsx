@@ -18,7 +18,11 @@ export function HomePage() {
         <div className="container hero-content">
           <p className="eyebrow">{homeContent.hero.eyebrow}</p>
           <div className="hero-title-lockup">
-            <h1>{homeContent.hero.title}</h1>
+            <h1>
+              {homeContent.hero.titleLines.map((line, index) => (
+                <span className="hero-title-line" key={line}>{line}{index === 0 ? ' ' : ''}</span>
+              ))}
+            </h1>
             <img className="hero-title-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
             <img className="hero-title-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
           </div>

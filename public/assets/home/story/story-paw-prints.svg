@@ -1,23 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" fill="#E8D9C6">
-  <g transform="translate(4 91) rotate(-22) scale(.78)">
-    <ellipse cx="32" cy="36" rx="18" ry="15"/>
-    <ellipse cx="12" cy="19" rx="7" ry="9" transform="rotate(-22 12 19)"/>
-    <ellipse cx="27" cy="10" rx="7" ry="10" transform="rotate(-6 27 10)"/>
-    <ellipse cx="44" cy="12" rx="7" ry="10" transform="rotate(10 44 12)"/>
-    <ellipse cx="57" cy="24" rx="7" ry="9" transform="rotate(26 57 24)"/>
-  </g>
-  <g transform="translate(103 49) rotate(-15) scale(.7)">
-    <ellipse cx="32" cy="36" rx="18" ry="15"/>
-    <ellipse cx="12" cy="19" rx="7" ry="9" transform="rotate(-22 12 19)"/>
-    <ellipse cx="27" cy="10" rx="7" ry="10" transform="rotate(-6 27 10)"/>
-    <ellipse cx="44" cy="12" rx="7" ry="10" transform="rotate(10 44 12)"/>
-    <ellipse cx="57" cy="24" rx="7" ry="9" transform="rotate(26 57 24)"/>
-  </g>
-  <g transform="translate(192 8) rotate(-8) scale(.58)">
-    <ellipse cx="32" cy="36" rx="18" ry="15"/>
-    <ellipse cx="12" cy="19" rx="7" ry="9" transform="rotate(-22 12 19)"/>
-    <ellipse cx="27" cy="10" rx="7" ry="10" transform="rotate(-6 27 10)"/>
-    <ellipse cx="44" cy="12" rx="7" ry="10" transform="rotate(10 44 12)"/>
-    <ellipse cx="57" cy="24" rx="7" ry="9" transform="rotate(26 57 24)"/>
-  </g>
+  <defs>
+    <g id="paw">
+      <ellipse cx="12" cy="29" rx="7" ry="10" transform="rotate(-28 12 29)"/>
+      <ellipse cx="27" cy="13" rx="7.5" ry="11" transform="rotate(-8 27 13)"/>
+      <ellipse cx="45" cy="13" rx="7.5" ry="11" transform="rotate(8 45 13)"/>
+      <ellipse cx="60" cy="29" rx="7" ry="10" transform="rotate(28 60 29)"/>
+      <path d="M19 48C20 41 26 35 31 29C34 25 38 25 41 29C46 35 52 40 54 47C57 56 51 64 43 64C39 64 37 62 34 62C30 62 27 66 21 66C13 66 9 58 13 52C15 50 17 49 19 48Z"/>
+    </g>
+  </defs>
+  <g transform="translate(5 78) rotate(20 36 36) scale(.82)"><use href="#paw"/></g>
+  <g transform="translate(100 43) rotate(25 36 36) scale(.7)"><use href="#paw"/></g>
+  <g transform="translate(187 9) rotate(18 36 36) scale(.58)"><use href="#paw"/></g>
 </svg>
