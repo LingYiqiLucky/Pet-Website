@@ -43,6 +43,61 @@
     "publish": true,
     "variants": []
   },
+  "categories.pet-toys": {
+    "src": "/assets/categories/category-pet-toys.webp",
+    "source": "public/assets/categories/category-pet-toys.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated bone icon for Pet Toys",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.feeding": {
+    "src": "/assets/categories/category-feeding.webp",
+    "source": "public/assets/categories/category-feeding.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet bowl icon for Feeding",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.pet-living": {
+    "src": "/assets/categories/category-pet-living.webp",
+    "source": "public/assets/categories/category-pet-living.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet bed icon for Pet Living",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.accessories": {
+    "src": "/assets/categories/category-accessories.webp",
+    "source": "public/assets/categories/category-accessories.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet collar icon for Accessories",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.sustainable-choice": {
+    "src": "/assets/categories/category-sustainable-choice.webp",
+    "source": "public/assets/categories/category-sustainable-choice.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated leaf icon for Sustainable Choice",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
   "home.story": {
     "src": "/assets/home/story/illustration.png",
     "source": "assets/originals/2026-11-13/配图1.png",

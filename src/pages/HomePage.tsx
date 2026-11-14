@@ -3,7 +3,7 @@ import { assets } from '../config/assets'
 import { ProductCard } from '../components/ProductCard'
 import { SectionHeading } from '../components/SectionHeading'
 import { Seo } from '../components/Seo'
-import { categories, products } from '../data/products'
+import { homeCategoryEntrypoints, products } from '../data/products'
 import { homeContent } from '../data/homeContent'
 
 export function HomePage() {
@@ -45,12 +45,15 @@ export function HomePage() {
       <section className="section categories-section" aria-labelledby="categories-title">
         <div className="container">
           <SectionHeading eyebrow="Browse by category" title="Made for everyday pet life" description="Explore the product directions prepared for BOBOTale's first confirmed collection." />
-          <div className="category-grid" aria-label="Product categories">
-            {categories.filter((category) => category.id !== 'all').map((category, index) => (
-              <Link key={category.id} className="category-card" to={`/products?category=${category.id}`}>
-                <span className="category-number" aria-hidden="true">0{index + 1}</span>
-                <h3>{category.label}</h3>
-                <span className="category-action">Explore preview <span aria-hidden="true">→</span></span>
+          <div className="category-grid" aria-label="Product categories and attributes">
+            {homeCategoryEntrypoints.map((entry) => (
+              <Link
+                key={entry.id}
+                className="category-card"
+                to={entry.kind === 'category' ? `/products?category=${entry.id}` : `/products?attribute=${entry.id}`}
+              >
+                <img src={assets.categoryIcons[entry.id]} width="512" height="512" alt="" aria-hidden="true" />
+                <h3>{entry.label}</h3>
               </Link>
             ))}
           </div>

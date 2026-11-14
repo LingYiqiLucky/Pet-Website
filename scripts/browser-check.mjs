@@ -37,10 +37,16 @@ try {
   await page.locator('.home-hero').getByRole('link', { name: 'Our story', exact: true }).click()
   await page.waitForURL(/\/our-story$/)
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
-  assert.equal(await page.locator('.category-card').count(), 4, 'home should expose four product category links')
+  assert.equal(await page.locator('.category-card').count(), 5, 'home should expose five product category and attribute links')
   await page.locator('.category-card').first().click()
   await page.waitForURL(/\/products\?category=toys$/)
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
+  await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
+  await page.locator('.category-card').last().click()
+  await page.waitForURL(/\/products\?attribute=sustainable-choice$/)
+  assert.equal(await page.locator('.filter-button.active').textContent(), 'Sustainable')
+  assert.equal(await page.locator('.product-card').count(), 0, 'unverified sustainability filter should not claim matching products')
+  assert.match(await page.locator('.catalog-empty').textContent(), /being verified/i)
 
   for (const width of [1440, 1024, 768, 375]) {
     await page.setViewportSize({ width, height: width === 375 ? 812 : 900 })
@@ -73,6 +79,12 @@ try {
     }
     assert.equal(await page.locator('.story-paw-prints').isVisible(), width > 1024, `paw print visibility should match ${width}px layout`)
     assert.equal(await page.locator('.product-card-link').count(), 4, `featured cards should be linked at ${width}px`)
+    assert.equal(await page.locator('.category-card').count(), 5, `home should expose five category entries at ${width}px`)
+    assert.equal(
+      await page.locator('.category-card img').evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0)),
+      true,
+      `category icons should load at ${width}px`,
+    )
     await page.locator('.story-image-wrap img').scrollIntoViewIfNeeded()
     await page.waitForFunction(() => {
       const image = document.querySelector('.story-image-wrap img')
@@ -99,7 +111,7 @@ try {
   assert.equal(await page.locator('#primary-navigation').isVisible(), true, 'mobile navigation should open')
   assert.equal(await page.locator('.menu-button').getAttribute('aria-expanded'), 'true')
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, 'home should not overflow at 375px')
-  console.log('PASS: routes, headings, navigation, category links, filters, disabled form, 404, and 1440/1024/768/375 responsive checks.')
+  console.log('PASS: routes, headings, navigation, five category links, category/attribute filters, disabled form, 404, and 1440/1024/768/375 responsive checks.')
 } finally {
   await browser.close()
 }
