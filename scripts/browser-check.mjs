@@ -12,7 +12,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
   await page.route(/https:\/\/fonts\.(googleapis|gstatic)\.com\//, (route) => route.abort())
 
-  for (const route of ['/', '/our-story', '/products', '/contact', '/products/toy-collection-preview']) {
+  for (const route of ['/', '/our-story', '/products', '/contact', '/products/toy-collection-preview', '/missing-page']) {
     const response = await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
     assert.equal(response?.status(), 200, `${route} should return the SPA document`)
     assert.equal(await page.locator('h1').count(), 1, `${route} should have one h1`)
@@ -82,6 +82,15 @@ try {
     await page.screenshot({ path: `/tmp/bobotale-v03-${width}.png`, fullPage: width === 1440 || width === 375 })
     await page.locator('.site-footer').scrollIntoViewIfNeeded()
     assert.equal(await page.locator('.site-footer').isVisible(), true, `footer should be visible at ${width}px`)
+
+    for (const route of ['/our-story', '/products', '/products/toy-collection-preview', '/contact', '/missing-page']) {
+      await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
+      assert.equal(
+        await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth),
+        true,
+        `${route} should not overflow at ${width}px`,
+      )
+    }
   }
 
   assert.equal(await page.locator('.menu-button').isVisible(), true, 'mobile menu button should be visible')

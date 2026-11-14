@@ -17,7 +17,7 @@ export function OurStoryPage() {
             </picture>
           </div>
           <div className="story-copy">
-            <p className="eyebrow">The beginning</p>
+            <p className="story-script">The beginning</p>
             <h2>Meet Bobo — story details coming soon</h2>
             <p>BOBOTale is an original pet products and accessories brand for the overseas market. Its visual world is warm, natural and playful.</p>
             <div className="editorial-note">
@@ -38,7 +38,8 @@ export function OurStoryPage() {
         </div>
       </section>
       <section className="section center-text">
-        <div className="container narrow">
+        <div className="container narrow story-next-step">
+          <p className="eyebrow">Continue exploring</p>
           <h2>See the collection structure</h2>
           <p>The product area is ready for the first verified BOBOTale products.</p>
           <Link className="button primary" to="/products">View products</Link>

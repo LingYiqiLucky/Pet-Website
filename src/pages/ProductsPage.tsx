@@ -20,7 +20,9 @@ export function ProductsPage() {
       <PageHero eyebrow="Our products" title="Original ideas for everyday pet life" description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
       <section className="section products-content">
         <div className="container">
-          <div className="filter-bar" aria-label="Filter product previews">
+          <div className="filter-shell">
+            <p className="filter-label">Browse previews</p>
+            <div className="filter-bar" aria-label="Filter product previews">
             {categories.map((category) => (
               <button
                 key={category.id}
@@ -32,8 +34,12 @@ export function ProductsPage() {
                 {category.shortLabel}
               </button>
             ))}
+            </div>
           </div>
-          <p className="catalog-notice"><strong>Catalog preview:</strong> No product shown below is presented as a released or available item.</p>
+          <div className="catalog-summary">
+            <p className="catalog-count" aria-live="polite">{visibleProducts.length} {visibleProducts.length === 1 ? 'preview' : 'previews'}</p>
+            <p className="catalog-notice"><strong>Catalog preview:</strong> No product shown below is presented as a released or available item.</p>
+          </div>
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
