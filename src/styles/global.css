@@ -105,9 +105,9 @@ p { color: var(--color-muted); }
 .section-heading h2 { margin-bottom: 1.1rem; }
 .categories-section { padding: clamp(3rem, 5vw, 4.5rem) 0; background: #fdfaf3; }
 .categories-section .section-heading { margin-bottom: 2.2rem; }
-.category-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-block: 1px solid var(--color-line); }
-.category-card { min-height: 9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding: 1rem .75rem; color: var(--color-forest); text-align: center; text-decoration: none; transition: background .2s ease, transform .2s ease; }
-.category-card + .category-card { border-left: 1px solid var(--color-line); }
+.category-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.category-card { position: relative; min-height: 9rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding: 1rem .75rem; color: var(--color-forest); text-align: center; text-decoration: none; transition: background .2s ease, transform .2s ease; }
+.category-card + .category-card::before { content: ""; position: absolute; top: 22%; bottom: 22%; left: 0; width: 1px; background: var(--color-line); }
 .category-card:hover { transform: translateY(-2px); background: rgba(255, 253, 248, .7); }
 .category-card img { width: clamp(5rem, 8vw, 7rem); height: auto; object-fit: contain; }
 .category-card h3 { margin: 0; font-size: clamp(1rem, 1.5vw, 1.2rem); }
@@ -275,8 +275,6 @@ p { color: var(--color-muted); }
   .hero-title-heart { left: calc(100% + .4rem); bottom: 2.35rem; width: 2.2rem; }
   .category-grid { display: flex; margin-inline: calc(var(--space-page) * -1); padding-inline: var(--space-page); overflow-x: auto; scroll-padding-inline: var(--space-page); scroll-snap-type: x mandatory; scrollbar-width: thin; }
   .category-card { min-width: 9.5rem; min-height: 8.5rem; scroll-snap-align: start; }
-  .category-card:first-child { border-left: 1px solid var(--color-line); }
-  .category-card:last-child { border-right: 1px solid var(--color-line); }
   .values-grid { grid-template-columns: 1fr; }
   .filter-shell { display: block; border-radius: var(--radius-md); padding: .9rem 0 .65rem; }
   .filter-label { margin: 0 var(--space-page) .75rem; }
