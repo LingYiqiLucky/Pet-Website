@@ -16,8 +16,9 @@ export function ProductCard({ product }: { product: Product }) {
           <img src={assets.productImages[imageKey]} width="330" height="238" alt={product.name} />
         </div>
         <div className="product-card-body">
-          <p className="product-category">{getCategoryLabel(product.category)}</p>
+          {!product.price && <p className="product-category">{getCategoryLabel(product.category)}</p>}
           <h3>{product.name}</h3>
+          {product.price && <p className="product-price">{product.price}</p>}
         </div>
       </div>
     </article>

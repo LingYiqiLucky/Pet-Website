@@ -16,7 +16,7 @@ npm run preview        # 本地检查 dist；不是生产服务器
 
 目录职责：`src/components` 公共组件；`src/pages` 路由页；`src/data/products.ts` 产品、分类和规格类型；`src/config/site.ts` 联系配置；`config/assets.json` 唯一素材清单；`src/styles/global.css` token、布局和组件样式。
 
-新增产品：先确认资料和图片权利，把网页衍生图放到 `public/assets/products/<slug>/`；更新 `config/assets.json`，再更新 `src/data/products.ts`。未知值保持 `null` 或不提供，不写入猜测值。更换 Logo/Hero/故事图只改素材清单路径，页面不直接硬编码路径。
+新增产品：先确认名称、价格、分类、图片和图片权利，把原图归档到 `assets/originals/<日期>/products/<slug>/`，网页衍生图放到 `public/assets/products/items/<slug>/`；依次更新 `config/assets.json`、`src/config/assets.ts`、`src/data/products.ts` 和 `docs/ASSET_INVENTORY.json`。未知值保持空值或不提供，不写入猜测值。完整步骤见 `docs/IMAGE_REPLACEMENT.md` 的“添加产品”。更换 Logo/Hero/故事图只改素材清单路径，页面不直接硬编码路径。
 
 构建门禁 `scripts/check-public-assets.mjs` 会拒绝 `publish=false`、空 alt 或缺失文件；`scripts/validate_assets.py` 检查原 ZIP、原图哈希和网页副本。V0.2 素材仅批准用于预览，正式权利仍待确认。
 

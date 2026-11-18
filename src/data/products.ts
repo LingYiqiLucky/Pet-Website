@@ -12,6 +12,7 @@ export interface Product {
   category: ProductCategory
   attributes: ProductAttribute[]
   summary: string
+  price?: string
   specs: ProductSpec[]
   imageAssetId: 'products.pet-toys' | 'products.feeding-hydration' | 'products.beds-comfort' | 'products.collars-apparel'
 }
@@ -43,7 +44,50 @@ export const homeCategoryEntrypoints = productFilters.filter((filter) => filter.
 
 export const products: Product[] = [
   {
-    slug: 'pet-toys',
+    slug: 'pineapple-plush-toy',
+    name: 'Pineapple Plush Toy',
+    category: 'toys',
+    attributes: [],
+    summary: 'Playful ideas for everyday enrichment.',
+    price: '£12.99',
+    specs: [],
+    imageAssetId: 'products.pet-toys',
+  },
+  {
+    slug: 'rope-ball-toy',
+    name: 'Rope Ball Toy',
+    category: 'toys',
+    attributes: [],
+    summary: 'Playful ideas for everyday enrichment.',
+    price: '£8.99',
+    specs: [],
+    imageAssetId: 'products.feeding-hydration',
+  },
+  {
+    slug: 'bone-plush-toy',
+    name: 'Bone Plush Toy',
+    category: 'toys',
+    attributes: [],
+    summary: 'Playful ideas for everyday enrichment.',
+    price: '£9.99',
+    specs: [],
+    imageAssetId: 'products.beds-comfort',
+  },
+  {
+    slug: 'donut-chew-toy',
+    name: 'Donut Chew Toy',
+    category: 'toys',
+    attributes: [],
+    summary: 'Playful ideas for everyday enrichment.',
+    price: '£9.99',
+    specs: [],
+    imageAssetId: 'products.collars-apparel',
+  },
+]
+
+export const featuredProducts: Product[] = [
+  {
+    slug: 'featured-pet-toys',
     name: 'Pet Toys',
     category: 'toys',
     attributes: [],
@@ -52,7 +96,7 @@ export const products: Product[] = [
     imageAssetId: 'products.pet-toys',
   },
   {
-    slug: 'feeding-hydration',
+    slug: 'featured-feeding-hydration',
     name: 'Feeding & Hydration',
     category: 'feeding',
     attributes: [],
@@ -61,7 +105,7 @@ export const products: Product[] = [
     imageAssetId: 'products.feeding-hydration',
   },
   {
-    slug: 'beds-comfort',
+    slug: 'featured-beds-comfort',
     name: 'Beds & Comfort',
     category: 'living',
     attributes: [],
@@ -70,7 +114,7 @@ export const products: Product[] = [
     imageAssetId: 'products.beds-comfort',
   },
   {
-    slug: 'collars-apparel',
+    slug: 'featured-collars-apparel',
     name: 'Collars & Apparel',
     category: 'accessories',
     attributes: [],

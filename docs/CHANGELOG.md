@@ -148,3 +148,10 @@
 - Archived the original JPEG and published a stripped, resized high-quality WebP through the stable `home.introduction` asset ID.
 - Added the exact future replacement path and dimensions to `docs/IMAGE_REPLACEMENT.md`.
 
+## 2026-11-18 — Product and contact content refinement
+
+- Removed both Our Story buttons from the home page without changing the story module itself.
+- Removed the Products banner underline, added supporting copy, and converted the four reference cards to named products with the prices shown in the supplied design reference.
+- Restored the five Contact Us channel rows, icons, dividers and decorative artwork while leaving unconfirmed values empty.
+- Shifted the Contact Our Story underline to the right and documented the evidence-based product addition workflow.
+

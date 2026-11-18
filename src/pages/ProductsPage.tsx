@@ -53,7 +53,7 @@ export function ProductsPage() {
             <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
             <div className="products-banner-copy">
               <h2><span>Original ideas for</span><span>everyday pet life</span></h2>
-              <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+              <p>Fun, safe and engaging products for happier pets.</p>
             </div>
           </div>
           <div className="product-grid">

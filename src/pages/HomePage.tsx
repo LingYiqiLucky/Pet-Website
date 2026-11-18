@@ -3,7 +3,7 @@ import { assets } from '../config/assets'
 import { ProductCard } from '../components/ProductCard'
 import { SectionHeading } from '../components/SectionHeading'
 import { Seo } from '../components/Seo'
-import { homeCategoryEntrypoints, products } from '../data/products'
+import { featuredProducts, homeCategoryEntrypoints } from '../data/products'
 import { homeContent } from '../data/homeContent'
 
 export function HomePage() {
@@ -29,7 +29,6 @@ export function HomePage() {
           <p>{homeContent.hero.description}</p>
           <div className="button-row">
             <Link className="button primary" to="/products">Explore our collection <span aria-hidden="true">→</span></Link>
-            <Link className="button secondary" to="/contact#our-story">Our story</Link>
           </div>
         </div>
       </section>
@@ -75,7 +74,6 @@ export function HomePage() {
             <p className="story-script">Our Story</p>
             <h2>{homeContent.story.title}</h2>
             <p>{homeContent.story.description}</p>
-            <Link className="button secondary" to="/contact#our-story">Read our story</Link>
           </div>
         </div>
         <img className="story-paw-prints" src={assets.storyPawPrints.src} width={assets.storyPawPrints.width} height={assets.storyPawPrints.height} alt="" aria-hidden="true" />
@@ -85,7 +83,7 @@ export function HomePage() {
         <div className="container">
           <SectionHeading eyebrow="Collection" title="Featured Collection" description="Explore BOBOTale product directions for everyday pet life." />
           <div className="product-grid">
-            {products.map((product) => <ProductCard key={product.slug} product={product} />)}
+            {featuredProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
         </div>
       </section>

@@ -37,17 +37,22 @@ try {
     const banner = document.querySelector('.products-banner')
     return Boolean(filters && banner && (filters.compareDocumentPosition(banner) & Node.DOCUMENT_POSITION_FOLLOWING))
   }), true, 'product categories should appear above the banner')
-  assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one product card')
+  assert.equal(await page.locator('.product-card').count(), 4, 'Pet Toys filter should show the four reference products')
+  assert.deepEqual(await page.locator('.product-price').allTextContents(), ['£12.99', '£8.99', '£9.99', '£9.99'])
+  assert.equal(await page.locator('.products-banner-wave').count(), 0, 'product banner should not include the orange underline')
+  assert.equal(await page.locator('.products-banner-copy p').textContent(), 'Fun, safe and engaging products for happier pets.')
   assert.equal(await page.locator('.products-banner > img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
-  assert.equal(await page.locator('.product-card-media img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product image should load')
+  assert.equal(await page.locator('.product-card-media img').evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0)), true, 'product images should load')
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Pet Toys')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
-  assert.equal(await page.locator('.contact-list').count(), 0, 'unconfirmed contact values should not be rendered')
+  assert.equal(await page.locator('.contact-list').count(), 1, 'contact channels should remain visible for later editing')
+  assert.equal(await page.locator('.contact-list > div').count(), 5, 'contact page should retain five contact channels')
   assert.equal(await page.locator('.factory-grid img').count(), 3, 'contact page should show three factory previews')
   assert.equal(await page.locator('.contact-envelope').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'contact envelope should load')
   assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => getComputedStyle(heading, '::after').content !== 'none'), true, 'story ornament should be positioned from the full heading lockup')
+  assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => Number.parseFloat(getComputedStyle(heading, '::after').left) > 0), true, 'story ornament should shift to the right')
   assert.equal(await page.locator('.contact-story-copy h1').evaluate((heading) => getComputedStyle(heading, '::after').display === 'none'), true, 'story ornament should not be positioned from the h1 text')
 
   await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'domcontentloaded' })
@@ -61,8 +66,7 @@ try {
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love')
-  await page.locator('.home-hero').getByRole('link', { name: 'Our story', exact: true }).click()
-  await page.waitForURL(/\/contact#our-story$/)
+  assert.equal(await page.getByRole('link', { name: /our story/i }).count(), 0, 'home should not show Our Story buttons')
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.category-card').count(), 5, 'home should expose five product category and attribute links')
   await page.locator('.category-card').first().click()
@@ -106,6 +110,7 @@ try {
     }
     assert.equal(await page.locator('.story-paw-prints').isVisible(), width > 1024, `paw print visibility should match ${width}px layout`)
     assert.equal(await page.locator('.product-card').count(), 4, `featured cards should be visible at ${width}px`)
+    assert.equal(await page.locator('.product-price').count(), 0, `home featured cards should not gain product-page prices at ${width}px`)
     assert.equal(await page.locator('.category-card').count(), 5, `home should expose five category entries at ${width}px`)
     assert.equal(
       await page.locator('.category-card img').evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0)),
@@ -138,7 +143,7 @@ try {
   assert.equal(await page.locator('#primary-navigation').isVisible(), true, 'mobile navigation should open')
   assert.equal(await page.locator('.menu-button').getAttribute('aria-expanded'), 'true')
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, 'home should not overflow at 375px')
-  console.log('PASS: routes, headings, navigation, five category links, category/attribute filters, disabled form, 404, and 1440/1024/768/375 responsive checks.')
+  console.log('PASS: routes, headings, navigation, five category links, product prices, contact channels, category/attribute filters, 404, and 1440/1024/768/375 responsive checks.')
 } finally {
   await browser.close()
 }

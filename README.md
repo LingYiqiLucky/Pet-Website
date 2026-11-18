@@ -8,14 +8,12 @@ BOBOTale is an English-language brand website for original pet products and acce
 
 ## Current implementation
 
-- Home: branded hero, introduction, five illustrated category/attribute entries, story preview, featured catalog placeholders and contact CTA.
-- Our Story: confirmed brand direction plus clearly labeled story placeholders.
-- Products: URL-backed category filtering and data-driven product cards.
-- Product Detail: `/products/:slug` gallery/specification structure with honest pending fields and unknown-product 404 handling.
-- Contact: centralized placeholder business details and a disabled form that cannot report false success.
+- Home: branded hero, introduction, five illustrated category/attribute entries, story preview, four featured products and contact CTA.
+- Products: URL-backed category filtering, a separated image/text banner and data-driven product cards with the reference-approved display prices.
+- Contact: Our Story, factory imagery and five editable external contact channels; no submission form.
 - Shared Header/Footer, active navigation, mobile menu, page metadata, skip link, visible focus states and reduced-motion support.
 
-The four primary navigation items are strictly: Home, Our Story, Products and Contact. Shopping, payment, account and inventory features are outside this version.
+The three primary navigation items are Home, Products and Contact. Shopping, payment, account and inventory features are outside this version.
 
 ## Technology
 

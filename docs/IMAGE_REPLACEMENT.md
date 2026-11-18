@@ -58,6 +58,20 @@ npm run test:browser
 
 在 1440、1024、768、375px 检查裁切、清晰度、透明背景、替代文字和横向溢出。确认新文件已被映射引用后，再删除不再使用的 `public/assets/` 发布副本；原图归档仅在有独立备份且明确授权清理时删除。
 
-## 5. 联系方式
+## 5. 添加产品
 
-真实联系信息在 `src/config/site.ts` 中填写。当前未知值使用 `null`，React 不渲染对应行；不要填写示例邮箱、电话号码或地址。填写后重新执行全部检查，再更新 Site。
+产品资料统一维护在 `src/data/products.ts`，卡片组件不要直接写产品内容。新增产品时：
+
+1. 取得已确认的英文产品名、展示价格、所属分类和独立产品图；不要根据图片猜测材料、尺寸、认证或库存。
+2. 将原图归档到 `assets/originals/<YYYY-MM-DD>/products/<slug>/`，优化后的 WebP 放入 `public/assets/products/items/<slug>/`。`slug` 使用小写英文 kebab-case。
+3. 在 `config/assets.json` 新增稳定素材 ID，例如 `products.<slug>`，记录 `src`、`source`、`derivedFrom`、尺寸、alt、SHA-256、文件大小和权利状态。
+4. 在 `src/config/assets.ts` 的 `productImages` 中加入该素材 ID 的类型化映射。
+5. 在 `src/data/products.ts` 的 `products` 数组追加一项，填写唯一 `slug`、正式名称、正确分类、展示价格和图片素材 ID。没有证据的字段保持空数组或省略，不能填写猜测值。
+6. 在 `docs/ASSET_INVENTORY.json` 登记原图和网页衍生图关系；如果产品价格或名称仍处于审核阶段，在内容审核记录中注明来源和状态。
+7. 运行 `npm run typecheck`、`npm run lint`、`npm run build` 和 `npm run test:browser`，检查 All 与对应分类筛选、图片加载、价格位置和 1440/1024/768/375px 布局。
+
+当前四张产品卡的名称与价格来自用户提供的产品页效果图，仅作为本轮获准展示内容；新增更多产品必须取得新的名称、价格和产品图片，不能复制现有卡片凑数。
+
+## 6. 联系方式
+
+真实联系信息在 `src/config/site.ts` 中填写。当前未知值使用 `null`；页面仍保留 Email、Phone、WeChat、WhatsApp、Address 五行结构、图标和分隔线，但右侧不显示虚构值。将对应字段的 `null` 改为带引号的真实内容即可，例如 `businessEmail: 'name@example.com'`。填写后重新执行全部检查，再更新 Site。
