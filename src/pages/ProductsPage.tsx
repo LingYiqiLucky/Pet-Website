@@ -23,7 +23,7 @@ export function ProductsPage() {
 
   return (
     <>
-      <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
+      <Seo title="Products" description="Explore BOBOTale product categories for everyday pet life." />
       <section className="section products-content">
         <div className="container">
           <div className="products-masthead" aria-label="BOBOTale">
@@ -35,7 +35,7 @@ export function ProductsPage() {
             </div>
           </div>
           <div className="filter-shell">
-            <div className="filter-bar" aria-label="Filter product previews">
+            <div className="filter-bar" aria-label="Filter products">
             {productPageFilters.map((filter) => (
               <button
                 key={filter.id}
@@ -56,19 +56,11 @@ export function ProductsPage() {
               <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
             </div>
           </div>
-          <div className="catalog-summary">
-            <p className="catalog-count" aria-live="polite">{visibleProducts.length} {visibleProducts.length === 1 ? 'preview' : 'previews'}</p>
-            <p className="catalog-notice"><strong>Catalog preview:</strong> No product shown below is presented as a released or available item.</p>
-          </div>
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
           {((activeFilter.kind === 'empty' || activeFilter.kind === 'attribute') && visibleProducts.length === 0) && (
-            <div className="catalog-empty" role="status">
-              <p className="eyebrow">Preview filter</p>
-              <h2>{activeFilter.kind === 'attribute' ? 'Sustainable Choice details are being verified' : 'Daily Essentials previews are being prepared'}</h2>
-              <p>{activeFilter.kind === 'attribute' ? 'No current product preview has a confirmed sustainability attribute. Products will appear here only after their supporting information is approved.' : 'No current product preview has been assigned to this category. Products will appear here after their category and supporting information are confirmed.'}</p>
-            </div>
+            <div className="catalog-empty" role="status"><h2>No products in this collection yet</h2></div>
           )}
         </div>
       </section>

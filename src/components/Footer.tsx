@@ -9,11 +9,7 @@ export function Footer() {
           <p className="footer-brand">{siteConfig.brandName}</p>
           <p className="footer-note">Original pet products &amp; accessories.</p>
         </div>
-        <div>
-          <p className="footer-heading">Contact</p>
-          <p>Business Email: {siteConfig.businessEmail}</p>
-          <p>Company Address: {siteConfig.companyAddress}</p>
-        </div>
+        {(siteConfig.businessEmail || siteConfig.companyAddress) && <div><p className="footer-heading">Contact</p>{siteConfig.businessEmail && <p>Business Email: {siteConfig.businessEmail}</p>}{siteConfig.companyAddress && <p>Company Address: {siteConfig.companyAddress}</p>}</div>}
         <nav className="footer-nav" aria-label="Footer navigation">
           {siteConfig.navigation.map((item) => <NavLink key={item.to} to={item.to}>{item.label}</NavLink>)}
         </nav>

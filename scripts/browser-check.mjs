@@ -12,13 +12,20 @@ try {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
   await page.route(/https:\/\/fonts\.(googleapis|gstatic)\.com\//, (route) => route.abort())
 
-  for (const route of ['/', '/our-story', '/products', '/contact', '/products/toy-collection-preview', '/missing-page']) {
+  for (const route of ['/', '/products', '/contact', '/missing-page']) {
     const response = await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
     assert.equal(response?.status(), 200, `${route} should return the SPA document`)
     assert.equal(await page.locator('h1').count(), 1, `${route} should have one h1`)
     assert.equal(await page.locator('#primary-navigation a').count(), 3, `${route} should have three primary links`)
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, `${route} should not overflow at desktop width`)
   }
+
+  await page.goto(`${baseUrl}/our-story`, { waitUntil: 'domcontentloaded' })
+  await page.waitForURL(/\/contact#our-story$/)
+  assert.equal(await page.locator('.contact-story-copy h1').textContent(), 'Our Story')
+  await page.goto(`${baseUrl}/products/pet-toys`, { waitUntil: 'domcontentloaded' })
+  await page.waitForURL(/\/products$/)
+  assert.equal(await page.locator('.products-masthead h1').textContent(), 'BOBOTale')
 
   await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.products-masthead h1').textContent(), 'BOBOTale')
@@ -30,24 +37,32 @@ try {
     const banner = document.querySelector('.products-banner')
     return Boolean(filters && banner && (filters.compareDocumentPosition(banner) & Node.DOCUMENT_POSITION_FOLLOWING))
   }), true, 'product categories should appear above the banner')
-  assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one preview card')
+  assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one product card')
   assert.equal(await page.locator('.products-banner > img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
-  assert.equal(await page.locator('.product-placeholder img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product placeholder should load')
+  assert.equal(await page.locator('.product-card-media img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product image should load')
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Pet Toys')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
+  assert.equal(await page.locator('.contact-list').count(), 0, 'unconfirmed contact values should not be rendered')
   assert.equal(await page.locator('.factory-grid img').count(), 3, 'contact page should show three factory previews')
   assert.equal(await page.locator('.contact-envelope').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'contact envelope should load')
+  assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => getComputedStyle(heading, '::after').content !== 'none'), true, 'story ornament should be positioned from the full heading lockup')
+  assert.equal(await page.locator('.contact-story-copy h1').evaluate((heading) => getComputedStyle(heading, '::after').display === 'none'), true, 'story ornament should not be positioned from the h1 text')
 
   await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'domcontentloaded' })
-  assert.match(await page.locator('h1').textContent(), /wandered away/i)
+  assert.equal(await page.locator('.products-masthead h1').textContent(), 'BOBOTale')
+
+  for (const route of ['/', '/products', '/contact']) {
+    await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
+    assert.doesNotMatch(await page.locator('body').innerText(), /placeholder|to be confirmed|catalog preview|being prepared|being verified/i, `${route} should not expose placeholder copy`)
+  }
 
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.home-hero h1').textContent(), 'Every Tale Begins with Love')
   await page.locator('.home-hero').getByRole('link', { name: 'Our story', exact: true }).click()
-  await page.waitForURL(/\/our-story$/)
+  await page.waitForURL(/\/contact#our-story$/)
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.category-card').count(), 5, 'home should expose five product category and attribute links')
   await page.locator('.category-card').first().click()
@@ -56,8 +71,9 @@ try {
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   await page.locator('.category-card').last().click()
   await page.waitForURL(/\/products\?attribute=sustainable-choice$/)
+  await page.locator('.catalog-empty').waitFor()
   assert.equal(await page.locator('.product-card').count(), 0, 'unverified sustainability filter should not claim matching products')
-  assert.match(await page.locator('.catalog-empty').textContent(), /being verified/i)
+  assert.match(await page.locator('.catalog-empty').textContent(), /no products in this collection yet/i)
 
   for (const width of [1440, 1024, 768, 375]) {
     await page.setViewportSize({ width, height: width === 375 ? 812 : 900 })
@@ -89,7 +105,7 @@ try {
       )
     }
     assert.equal(await page.locator('.story-paw-prints').isVisible(), width > 1024, `paw print visibility should match ${width}px layout`)
-    assert.equal(await page.locator('.product-card-link').count(), 4, `featured cards should be linked at ${width}px`)
+    assert.equal(await page.locator('.product-card').count(), 4, `featured cards should be visible at ${width}px`)
     assert.equal(await page.locator('.category-card').count(), 5, `home should expose five category entries at ${width}px`)
     assert.equal(
       await page.locator('.category-card img').evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0)),
@@ -106,7 +122,7 @@ try {
     await page.locator('.site-footer').scrollIntoViewIfNeeded()
     assert.equal(await page.locator('.site-footer').isVisible(), true, `footer should be visible at ${width}px`)
 
-    for (const route of ['/our-story', '/products', '/products/toy-collection-preview', '/contact', '/missing-page']) {
+    for (const route of ['/products', '/contact', '/missing-page']) {
       await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
       assert.equal(
         await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth),

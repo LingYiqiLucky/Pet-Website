@@ -1,10 +1,10 @@
 export const siteConfig = {
   brandName: 'BOBOTale',
-  businessEmail: '[To Be Confirmed]',
-  phone: '[To Be Confirmed]',
-  wechat: '[To Be Confirmed]',
-  whatsapp: '[To Be Confirmed]',
-  companyAddress: '[To Be Confirmed]',
+  businessEmail: null,
+  phone: null,
+  wechat: null,
+  whatsapp: null,
+  companyAddress: null,
   navigation: [
     { label: 'Home', to: '/' },
     { label: 'Products', to: '/products' },

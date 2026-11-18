@@ -21,6 +21,8 @@
 
 ## 后续替换真实图片
 
+完整的逐项路径、稳定资源 ID、建议尺寸和验证命令见 `docs/IMAGE_REPLACEMENT.md`。
+
 1. 在当前会话上传原图，并说明用途：产品横幅、商品（名称/ID/视角）、故事、工厂外观、生产车间、仓储或联系装饰；同时说明图片来源、可公开范围及商用权。资料库文件名本身不代表工作区可读取。
 2. 先比较现有目录与 SHA-256，重复素材复用。新原图归档到 `assets/originals/<接收日期>/`，不覆盖旧文件；不要把网页压缩版冒充原图。
 3. 网页版本沿用 `public/assets/products/items/<slug>/`、`products/categories/`、`our-story/`；工厂和联系专用图使用 `public/assets/contact/`，可按 factory 等模块细分。英文 kebab-case，新版本另命名，保留原比例及透明度。
@@ -40,8 +42,8 @@
 
 - 原始归档：`assets/originals/2026-11-18/products/`，保留 1 张产品页参考图、1 张 Banner PNG 和 4 张产品占位 PNG。
 - 网站 Banner：`public/assets/products/banner/product-banner-toys.webp`；标题、副标题、黄色线和爱心由独立 HTML 与既有素材渲染，未写入图片。
-- 网站产品图：`public/assets/products/items/product-placeholder-1.webp` 至 `product-placeholder-4.webp`。
-- 运行时映射：`config/assets.json` 中的 `products.banner.toys`、`products.placeholder-1` 至 `products.placeholder-4`；组件访问统一经过 `src/config/assets.ts`。产品页分类文案为 Pet Toys、Feeding & Hydration、Beds & Comfort、Collars & Apparel、Daily Essentials；Daily Essentials 在资料确认前显示预览空状态。
+- 网站产品图：`public/assets/products/items/pet-toys.webp`、`feeding-hydration.webp`、`beds-comfort.webp`、`collars-apparel.webp`。
+- 运行时映射：`config/assets.json` 中的 `products.banner.toys`、`products.pet-toys`、`products.feeding-hydration`、`products.beds-comfort`、`products.collars-apparel`；组件访问统一经过 `src/config/assets.ts`。产品页分类文案为 Pet Toys、Feeding & Hydration、Beds & Comfort、Collars & Apparel、Daily Essentials。
 - 目前 WebP 发布文件约 6–10 KB/张，原始 PNG 仅保存在归档目录，不进入页面发布目录。
 - 咨询页发布文件位于 `public/assets/contact/banner/`、`public/assets/contact/factory/` 和 `public/assets/contact/decorations/`；三张爪子装饰已使用透明背景 WebP，原始 PNG 保存在归档目录。
 

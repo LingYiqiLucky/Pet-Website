@@ -29,7 +29,7 @@ export function HomePage() {
           <p>{homeContent.hero.description}</p>
           <div className="button-row">
             <Link className="button primary" to="/products">Explore our collection <span aria-hidden="true">→</span></Link>
-            <Link className="button secondary" to="/our-story">Our story</Link>
+            <Link className="button secondary" to="/contact#our-story">Our story</Link>
           </div>
         </div>
       </section>
@@ -41,9 +41,7 @@ export function HomePage() {
             <h2>{homeContent.introduction.title}</h2>
             <p className="lead">{homeContent.introduction.description}</p>
           </div>
-          <div className="intro-image-placeholder" role="img" aria-label="Brand introduction image to be confirmed">
-            <span>Image to be confirmed</span>
-          </div>
+          <img className="intro-image" src={assets.storyIllustration.src} width={assets.storyIllustration.width} height={assets.storyIllustration.height} alt={assets.storyIllustration.alt} loading="lazy" />
         </div>
       </section>
 
@@ -77,7 +75,7 @@ export function HomePage() {
             <p className="story-script">Our Story</p>
             <h2>{homeContent.story.title}</h2>
             <p>{homeContent.story.description}</p>
-            <Link className="button secondary" to="/our-story">Read our story</Link>
+            <Link className="button secondary" to="/contact#our-story">Read our story</Link>
           </div>
         </div>
         <img className="story-paw-prints" src={assets.storyPawPrints.src} width={assets.storyPawPrints.width} height={assets.storyPawPrints.height} alt="" aria-hidden="true" />
@@ -85,7 +83,7 @@ export function HomePage() {
 
       <section className="section featured-section">
         <div className="container">
-          <SectionHeading eyebrow="First look" title="Featured Collection" description="A preview of the product directions being prepared. Final names, photography and specifications await confirmation." />
+          <SectionHeading eyebrow="Collection" title="Featured Collection" description="Explore BOBOTale product directions for everyday pet life." />
           <div className="product-grid">
             {products.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
@@ -97,7 +95,7 @@ export function HomePage() {
           <div>
             <p className="eyebrow">Start a conversation</p>
             <h2>Interested in BOBOTale?</h2>
-            <p>Business contact details and inquiry services are being prepared.</p>
+            <p>Explore products, manufacturing and ways to connect with BOBOTale.</p>
           </div>
           <Link className="button light" to="/contact">Contact us</Link>
         </div>

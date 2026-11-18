@@ -21,13 +21,6 @@ export const assets = {
     alt: manifest['home.story'].alt,
     variants: manifest['home.story'].variants,
   },
-  ourStoryIllustration: {
-    src: manifest['our-story.illustration'].src,
-    width: manifest['our-story.illustration'].width,
-    height: manifest['our-story.illustration'].height,
-    alt: manifest['our-story.illustration'].alt,
-    variants: manifest['our-story.illustration'].variants,
-  },
   categoryIcons: {
     toys: manifest['categories.pet-toys'].src,
     feeding: manifest['categories.feeding'].src,
@@ -56,11 +49,11 @@ export const assets = {
     height: manifest['products.banner.toys'].height,
     alt: manifest['products.banner.toys'].alt,
   },
-  productPlaceholders: {
-    one: manifest['products.placeholder-1'].src,
-    two: manifest['products.placeholder-2'].src,
-    three: manifest['products.placeholder-3'].src,
-    four: manifest['products.placeholder-4'].src,
+  productImages: {
+    toys: manifest['products.pet-toys'].src,
+    feeding: manifest['products.feeding-hydration'].src,
+    comfort: manifest['products.beds-comfort'].src,
+    apparel: manifest['products.collars-apparel'].src,
   },
   contactBanner: {
     src: manifest['contact.banner'].src,

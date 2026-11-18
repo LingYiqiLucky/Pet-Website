@@ -120,17 +120,6 @@
       }
     ]
   },
-  "our-story.illustration": {
-    "src": "/assets/our-story/sunset-600.webp",
-    "source": "assets/originals/2026-11-14/our-story-sunset-600.webp",
-    "width": 600,
-    "height": 450,
-    "alt": "A small white dog and a pineapple-shaped companion watching a painted sunset in a meadow",
-    "approval": "provided-for-v0.3-preview",
-    "rightsStatus": "pending-formal-confirmation",
-    "publish": true,
-    "variants": []
-  },
   "home.hero.title-wave": {
     "src": "/assets/home/hero/hero-title-wave.svg",
     "source": "public/assets/home/hero/hero-title-wave.svg",
@@ -178,13 +167,13 @@
     "bytes": 104114,
     "variants": []
   },
-  "products.placeholder-1": {
-    "src": "/assets/products/items/product-placeholder-1.webp",
-    "source": "public/assets/products/items/product-placeholder-1.webp",
-    "derivedFrom": "assets/originals/2026-11-18/products/product-placeholder-1.png",
+  "products.pet-toys": {
+    "src": "/assets/products/items/pet-toys.webp",
+    "source": "public/assets/products/items/pet-toys.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/pet-toys.png",
     "width": 330,
     "height": 238,
-    "alt": "Product image placeholder 1",
+    "alt": "Pet Toys collection image",
     "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
@@ -192,13 +181,13 @@
     "bytes": 7190,
     "variants": []
   },
-  "products.placeholder-2": {
-    "src": "/assets/products/items/product-placeholder-2.webp",
-    "source": "public/assets/products/items/product-placeholder-2.webp",
-    "derivedFrom": "assets/originals/2026-11-18/products/product-placeholder-2.png",
+  "products.feeding-hydration": {
+    "src": "/assets/products/items/feeding-hydration.webp",
+    "source": "public/assets/products/items/feeding-hydration.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/feeding-hydration.png",
     "width": 330,
     "height": 238,
-    "alt": "Product image placeholder 2",
+    "alt": "Feeding and Hydration collection image",
     "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
@@ -206,13 +195,13 @@
     "bytes": 7670,
     "variants": []
   },
-  "products.placeholder-3": {
-    "src": "/assets/products/items/product-placeholder-3.webp",
-    "source": "public/assets/products/items/product-placeholder-3.webp",
-    "derivedFrom": "assets/originals/2026-11-18/products/product-placeholder-3.png",
+  "products.beds-comfort": {
+    "src": "/assets/products/items/beds-comfort.webp",
+    "source": "public/assets/products/items/beds-comfort.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/beds-comfort.png",
     "width": 330,
     "height": 238,
-    "alt": "Product image placeholder 3",
+    "alt": "Beds and Comfort collection image",
     "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
@@ -220,13 +209,13 @@
     "bytes": 6520,
     "variants": []
   },
-  "products.placeholder-4": {
-    "src": "/assets/products/items/product-placeholder-4.webp",
-    "source": "public/assets/products/items/product-placeholder-4.webp",
-    "derivedFrom": "assets/originals/2026-11-18/products/product-placeholder-4.png",
+  "products.collars-apparel": {
+    "src": "/assets/products/items/collars-apparel.webp",
+    "source": "public/assets/products/items/collars-apparel.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/collars-apparel.png",
     "width": 330,
     "height": 238,
-    "alt": "Product image placeholder 4",
+    "alt": "Collars and Apparel collection image",
     "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
@@ -244,17 +233,17 @@
   },
   "contact.factory-1": {
     "src": "/assets/contact/factory/factory-1.webp", "source": "public/assets/contact/factory/factory-1.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-1.png",
-    "width": 342, "height": 232, "alt": "Factory preview placeholder 1", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "width": 342, "height": 232, "alt": "BOBOTale factory exterior", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
     "sha256": "30058ce3cf29041a737bb9b1c732e77a9b4548c41f1496fff8267b97445fdb60", "bytes": 13426, "variants": []
   },
   "contact.factory-2": {
     "src": "/assets/contact/factory/factory-2.webp", "source": "public/assets/contact/factory/factory-2.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-2.png",
-    "width": 312, "height": 232, "alt": "Factory preview placeholder 2", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "width": 312, "height": 232, "alt": "Pet product manufacturing equipment", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
     "sha256": "326472eb5eb2370a5200a976c0367ee858808fae578ba2ddeb9a7cf05cc356a8", "bytes": 16508, "variants": []
   },
   "contact.factory-3": {
     "src": "/assets/contact/factory/factory-3.webp", "source": "public/assets/contact/factory/factory-3.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-3.png",
-    "width": 307, "height": 226, "alt": "Factory preview placeholder 3", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "width": 307, "height": 226, "alt": "Warehouse shelving with packaged goods", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
     "sha256": "543b2bcb4097a0b6d137cfa894d47da87f5b544f7df1b205b5fdabdd65984591", "bytes": 20154, "variants": []
   },
   "contact.paw-envelope": {

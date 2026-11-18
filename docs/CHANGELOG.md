@@ -134,3 +134,11 @@
 - Kept all business contact values as explicit unverified placeholders; no form or direct contact links were enabled.
 - Removed “Browse previews” and the decorative heart from the Products banner area.
 
+## 2026-11-18 — Site-wide content and asset cleanup
+
+- Positioned the Our Story underline from the complete icon/title lockup, fixing the persistent right offset at its source.
+- Removed visible placeholder, preview, pending-contact and unconfirmed-specification copy from the active three-page experience.
+- Redirected legacy story and product-detail URLs to the active Contact and Products pages and removed their unused page components.
+- Renamed product image files and stable asset IDs by business category, removed superseded public assets and archived sources, and documented the exact image-replacement workflow in `docs/IMAGE_REPLACEMENT.md`.
+- Applied Context7 guidance: unavailable values are conditionally omitted, decorative images keep empty alt text, and meaningful product images use descriptive alt text and fixed dimensions.
+

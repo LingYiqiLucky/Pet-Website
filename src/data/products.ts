@@ -12,13 +12,12 @@ export interface Product {
   category: ProductCategory
   attributes: ProductAttribute[]
   summary: string
-  status: 'placeholder'
   specs: ProductSpec[]
-  imageAssetId: 'products.placeholder-1' | 'products.placeholder-2' | 'products.placeholder-3' | 'products.placeholder-4'
+  imageAssetId: 'products.pet-toys' | 'products.feeding-hydration' | 'products.beds-comfort' | 'products.collars-apparel'
 }
 
 export const categories = [
-  { id: 'all', label: 'All previews', shortLabel: 'All', kind: 'all' },
+  { id: 'all', label: 'All products', shortLabel: 'All', kind: 'all' },
   { id: 'toys', label: 'Pet Toys', shortLabel: 'Toys', kind: 'category' },
   { id: 'feeding', label: 'Feeding', shortLabel: 'Feeding', kind: 'category' },
   { id: 'living', label: 'Pet Living', shortLabel: 'Living', kind: 'category' },
@@ -26,7 +25,7 @@ export const categories = [
 ] as const
 
 export const productPageFilters = [
-  { id: 'all', label: 'All previews', shortLabel: 'All', kind: 'all' },
+  { id: 'all', label: 'All products', shortLabel: 'All', kind: 'all' },
   { id: 'toys', label: 'Pet Toys', shortLabel: 'Pet Toys', kind: 'category' },
   { id: 'feeding', label: 'Feeding & Hydration', shortLabel: 'Feeding & Hydration', kind: 'category' },
   { id: 'living', label: 'Beds & Comfort', shortLabel: 'Beds & Comfort', kind: 'category' },
@@ -44,44 +43,40 @@ export const homeCategoryEntrypoints = productFilters.filter((filter) => filter.
 
 export const products: Product[] = [
   {
-    slug: 'toy-collection-preview',
-    name: 'Pet Toy Collection Preview',
+    slug: 'pet-toys',
+    name: 'Pet Toys',
     category: 'toys',
     attributes: [],
-    summary: 'A reserved space for an upcoming BOBOTale original pet toy.',
-    status: 'placeholder',
+    summary: 'Playful ideas for everyday enrichment.',
     specs: [],
-    imageAssetId: 'products.placeholder-1',
+    imageAssetId: 'products.pet-toys',
   },
   {
-    slug: 'feeding-collection-preview',
-    name: 'Feeding Collection Preview',
+    slug: 'feeding-hydration',
+    name: 'Feeding & Hydration',
     category: 'feeding',
     attributes: [],
-    summary: 'A reserved space for a future feeding product and its verified details.',
-    status: 'placeholder',
+    summary: 'Thoughtful directions for daily feeding routines.',
     specs: [],
-    imageAssetId: 'products.placeholder-2',
+    imageAssetId: 'products.feeding-hydration',
   },
   {
-    slug: 'living-collection-preview',
-    name: 'Pet Living Collection Preview',
+    slug: 'beds-comfort',
+    name: 'Beds & Comfort',
     category: 'living',
     attributes: [],
-    summary: 'A reserved space for a future pet living product and approved photography.',
-    status: 'placeholder',
+    summary: 'Comfort-led ideas for rest and relaxation.',
     specs: [],
-    imageAssetId: 'products.placeholder-3',
+    imageAssetId: 'products.beds-comfort',
   },
   {
-    slug: 'accessories-collection-preview',
-    name: 'Accessories Collection Preview',
+    slug: 'collars-apparel',
+    name: 'Collars & Apparel',
     category: 'accessories',
     attributes: [],
-    summary: 'A reserved space for a future accessory and its confirmed specifications.',
-    status: 'placeholder',
+    summary: 'Everyday accessories with a warm BOBOTale character.',
     specs: [],
-    imageAssetId: 'products.placeholder-4',
+    imageAssetId: 'products.collars-apparel',
   },
 ]
 
