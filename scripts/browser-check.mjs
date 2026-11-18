@@ -27,8 +27,9 @@ try {
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
-  assert.equal(await page.getByRole('button', { name: 'Sending service not enabled' }).isDisabled(), true)
-  assert.match(await page.locator('#form-status').textContent(), /not yet connected/i)
+  assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
+  assert.equal(await page.locator('.factory-grid img').count(), 3, 'contact page should show three factory previews')
+  assert.equal(await page.locator('.contact-envelope').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'contact envelope should load')
 
   await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'domcontentloaded' })
   assert.match(await page.locator('h1').textContent(), /wandered away/i)

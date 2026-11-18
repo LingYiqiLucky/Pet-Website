@@ -28,6 +28,12 @@
 5. 页面始终通过稳定资源 ID 引用。替换时修改映射，不在多个组件散改路径；同步全部 variants，避免仍加载旧图。首次接入工厂/商品图时再创建对应稳定 ID，不预登记不存在的文件。
 6. 校验素材完整性并构建，在四种宽度检查主体、清晰度、裁切、加载及 alt。得到真实资料确认后移除相应占位提示并启用正确外部联系链接。
 
+## 咨询页联系方式手动修改
+
+打开 `src/config/site.ts`，修改 `businessEmail`、`phone`、`wechat`、`whatsapp` 和 `companyAddress` 五个字段。只填写品牌负责人确认可公开的值；保存后运行 `npm run typecheck`、`npm run lint`、`npm run build` 和 `npm run test:browser`。如果需要让邮箱、电话或外部平台可点击，再由开发者根据确认后的账号单独加入链接，不直接启用示例值。
+
+咨询页图片统一在 `config/assets.json` 管理：Banner 使用 `contact.banner`，工厂图使用 `contact.factory-1` 至 `contact.factory-3`，爪子装饰使用 `contact.paw-envelope`、`contact.paw-decoration`、`contact.paw-stamp`。替换真实图片时只更新这些稳定 ID 的 `src`、尺寸、alt、`derivedFrom`、SHA-256 和权利状态。
+
 ## 本轮图片位置
 
 - 原始归档：`assets/originals/2026-11-18/products/`，保留 1 张产品页参考图、1 张 Banner PNG 和 4 张产品占位 PNG。
@@ -35,5 +41,6 @@
 - 网站产品图：`public/assets/products/items/product-placeholder-1.webp` 至 `product-placeholder-4.webp`。
 - 运行时映射：`config/assets.json` 中的 `products.banner`、`products.placeholder-1` 至 `products.placeholder-4`；组件访问统一经过 `src/config/assets.ts`。
 - 目前 WebP 发布文件约 6–10 KB/张，原始 PNG 仅保存在归档目录，不进入页面发布目录。
+- 咨询页发布文件位于 `public/assets/contact/banner/`、`public/assets/contact/factory/` 和 `public/assets/contact/decorations/`；三张爪子装饰已使用透明背景 WebP，原始 PNG 保存在归档目录。
 
 待提供：各产品独立原图与正式资料、产品横幅、三张工厂原图及合作关系说明、故事图片、正式邮箱/电话/微信/WhatsApp/地址、Daily Essentials 分类定义、非 Netlify 托管选择。

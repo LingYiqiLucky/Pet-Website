@@ -62,4 +62,20 @@ export const assets = {
     three: manifest['products.placeholder-3'].src,
     four: manifest['products.placeholder-4'].src,
   },
+  contactBanner: {
+    src: manifest['contact.banner'].src,
+    width: manifest['contact.banner'].width,
+    height: manifest['contact.banner'].height,
+    alt: manifest['contact.banner'].alt,
+  },
+  factoryImages: [
+    { src: manifest['contact.factory-1'].src, width: manifest['contact.factory-1'].width, height: manifest['contact.factory-1'].height, alt: manifest['contact.factory-1'].alt },
+    { src: manifest['contact.factory-2'].src, width: manifest['contact.factory-2'].width, height: manifest['contact.factory-2'].height, alt: manifest['contact.factory-2'].alt },
+    { src: manifest['contact.factory-3'].src, width: manifest['contact.factory-3'].width, height: manifest['contact.factory-3'].height, alt: manifest['contact.factory-3'].alt },
+  ],
+  contactDecorations: {
+    envelope: manifest['contact.paw-envelope'].src,
+    paw: manifest['contact.paw-decoration'].src,
+    stamp: manifest['contact.paw-stamp'].src,
+  },
 } as const

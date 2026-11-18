@@ -233,5 +233,43 @@
     "sha256": "c8f4aad3efcebcf47a0cc639165ef9cde4ebfd789c5b75b3495bd3b995f9038e",
     "bytes": 9384,
     "variants": []
+  },
+  "contact.banner": {
+    "src": "/assets/contact/banner/contact-banner.webp",
+    "source": "public/assets/contact/banner/contact-banner.webp",
+    "derivedFrom": "assets/originals/2026-11-18/contact/contact-banner.png",
+    "width": 1024, "height": 433, "alt": "BOBOTale contact page banner placeholder",
+    "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "1f1e3deae6b29894c859139c967f8d588fb8fb529633a4d12999578f8ce6062c", "bytes": 43580, "variants": []
+  },
+  "contact.factory-1": {
+    "src": "/assets/contact/factory/factory-1.webp", "source": "public/assets/contact/factory/factory-1.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-1.png",
+    "width": 342, "height": 232, "alt": "Factory preview placeholder 1", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "30058ce3cf29041a737bb9b1c732e77a9b4548c41f1496fff8267b97445fdb60", "bytes": 13426, "variants": []
+  },
+  "contact.factory-2": {
+    "src": "/assets/contact/factory/factory-2.webp", "source": "public/assets/contact/factory/factory-2.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-2.png",
+    "width": 312, "height": 232, "alt": "Factory preview placeholder 2", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "326472eb5eb2370a5200a976c0367ee858808fae578ba2ddeb9a7cf05cc356a8", "bytes": 16508, "variants": []
+  },
+  "contact.factory-3": {
+    "src": "/assets/contact/factory/factory-3.webp", "source": "public/assets/contact/factory/factory-3.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-3.png",
+    "width": 307, "height": 226, "alt": "Factory preview placeholder 3", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "543b2bcb4097a0b6d137cfa894d47da87f5b544f7df1b205b5fdabdd65984591", "bytes": 20154, "variants": []
+  },
+  "contact.paw-envelope": {
+    "src": "/assets/contact/decorations/paw-envelope.webp", "source": "public/assets/contact/decorations/paw-envelope.webp", "derivedFrom": "assets/originals/2026-11-18/contact/paw-envelope.png",
+    "width": 364, "height": 234, "alt": "Paw envelope decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "8d38aaa5918c6e2daeca9aebbe4af09354227095b0d79adb644007509f314b26", "bytes": 7068, "variants": []
+  },
+  "contact.paw-decoration": {
+    "src": "/assets/contact/decorations/paw-decoration.webp", "source": "public/assets/contact/decorations/paw-decoration.webp", "derivedFrom": "assets/originals/2026-11-18/contact/paw-decoration.png",
+    "width": 160, "height": 160, "alt": "Paw print decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "0e6c8ed69f41afd57cec881a84cf7ef6039b82cefee5d70147f659c5e6cb4b2e", "bytes": 174, "variants": []
+  },
+  "contact.paw-stamp": {
+    "src": "/assets/contact/decorations/paw-stamp.webp", "source": "public/assets/contact/decorations/paw-stamp.webp", "derivedFrom": "assets/originals/2026-11-18/contact/paw-stamp.png",
+    "width": 237, "height": 111, "alt": "Paw stamp decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "6d3f2e03c330c14c57c1a3e532872e1bdf67d9f201e154e1723c2fa38c02be34", "bytes": 4378, "variants": []
   }
 }
