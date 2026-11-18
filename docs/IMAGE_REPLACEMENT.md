@@ -74,4 +74,4 @@ npm run test:browser
 
 ## 6. 联系方式
 
-真实联系信息在 `src/config/site.ts` 中填写。当前未知值使用 `null`；页面仍保留 Email、Phone、WeChat、WhatsApp、Address 五行结构、图标和分隔线，但右侧不显示虚构值。将对应字段的 `null` 改为带引号的真实内容即可，例如 `businessEmail: 'name@example.com'`。填写后重新执行全部检查，再更新 Site。
+真实联系信息在 `src/config/site.ts` 中填写。当前未知值使用 `null`；页面仍保留 Email、Phone、WeChat、WhatsApp、Address 五行结构、图标、分隔线和右侧字段名称，但不显示虚构的联系方式。将对应字段的 `null` 改为带引号的真实内容即可，例如 `businessEmail: 'name@example.com'`。填写后重新执行全部检查，再更新 Site。

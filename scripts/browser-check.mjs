@@ -49,6 +49,7 @@ try {
   assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
   assert.equal(await page.locator('.contact-list').count(), 1, 'contact channels should remain visible for later editing')
   assert.equal(await page.locator('.contact-list > div').count(), 5, 'contact page should retain five contact channels')
+  assert.deepEqual(await page.locator('.contact-list dd').allTextContents(), ['Business email', 'Phone number', 'WeChat ID', 'WhatsApp number', 'Company address'])
   assert.equal(await page.locator('.factory-grid img').count(), 3, 'contact page should show three factory previews')
   assert.equal(await page.locator('.contact-envelope').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'contact envelope should load')
   assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => getComputedStyle(heading, '::after').content !== 'none'), true, 'story ornament should be positioned from the full heading lockup')
