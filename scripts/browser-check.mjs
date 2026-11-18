@@ -22,9 +22,9 @@ try {
 
   await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one preview card')
-  assert.equal(await page.locator('.products-banner img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
+  assert.equal(await page.locator('.products-banner > img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
   assert.equal(await page.locator('.product-placeholder img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product placeholder should load')
-  assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
+  assert.equal(await page.locator('.filter-button.active').textContent(), 'Pet Toys')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
@@ -43,11 +43,10 @@ try {
   assert.equal(await page.locator('.category-card').count(), 5, 'home should expose five product category and attribute links')
   await page.locator('.category-card').first().click()
   await page.waitForURL(/\/products\?category=toys$/)
-  assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
+  assert.equal(await page.locator('.filter-button.active').textContent(), 'Pet Toys')
   await page.goto(baseUrl, { waitUntil: 'domcontentloaded' })
   await page.locator('.category-card').last().click()
   await page.waitForURL(/\/products\?attribute=sustainable-choice$/)
-  assert.equal(await page.locator('.filter-button.active').textContent(), 'Sustainable')
   assert.equal(await page.locator('.product-card').count(), 0, 'unverified sustainability filter should not claim matching products')
   assert.match(await page.locator('.catalog-empty').textContent(), /being verified/i)
 

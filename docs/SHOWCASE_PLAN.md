@@ -37,9 +37,9 @@
 ## 本轮图片位置
 
 - 原始归档：`assets/originals/2026-11-18/products/`，保留 1 张产品页参考图、1 张 Banner PNG 和 4 张产品占位 PNG。
-- 网站 Banner：`public/assets/products/banner/product-banner-placeholder.webp`。
+- 网站 Banner：`public/assets/products/banner/product-banner-toys.webp`；标题、副标题、黄色线和爱心由独立 HTML 与既有素材渲染，未写入图片。
 - 网站产品图：`public/assets/products/items/product-placeholder-1.webp` 至 `product-placeholder-4.webp`。
-- 运行时映射：`config/assets.json` 中的 `products.banner`、`products.placeholder-1` 至 `products.placeholder-4`；组件访问统一经过 `src/config/assets.ts`。
+- 运行时映射：`config/assets.json` 中的 `products.banner.toys`、`products.placeholder-1` 至 `products.placeholder-4`；组件访问统一经过 `src/config/assets.ts`。产品页分类文案为 Pet Toys、Feeding & Hydration、Beds & Comfort、Collars & Apparel、Daily Essentials；Daily Essentials 在资料确认前显示预览空状态。
 - 目前 WebP 发布文件约 6–10 KB/张，原始 PNG 仅保存在归档目录，不进入页面发布目录。
 - 咨询页发布文件位于 `public/assets/contact/banner/`、`public/assets/contact/factory/` 和 `public/assets/contact/decorations/`；三张爪子装饰已使用透明背景 WebP，原始 PNG 保存在归档目录。
 

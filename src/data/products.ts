@@ -25,6 +25,15 @@ export const categories = [
   { id: 'accessories', label: 'Accessories', shortLabel: 'Accessories', kind: 'category' },
 ] as const
 
+export const productPageFilters = [
+  { id: 'all', label: 'All previews', shortLabel: 'All', kind: 'all' },
+  { id: 'toys', label: 'Pet Toys', shortLabel: 'Pet Toys', kind: 'category' },
+  { id: 'feeding', label: 'Feeding & Hydration', shortLabel: 'Feeding & Hydration', kind: 'category' },
+  { id: 'living', label: 'Beds & Comfort', shortLabel: 'Beds & Comfort', kind: 'category' },
+  { id: 'accessories', label: 'Collars & Apparel', shortLabel: 'Collars & Apparel', kind: 'category' },
+  { id: 'daily-essentials', label: 'Daily Essentials', shortLabel: 'Daily Essentials', kind: 'empty' },
+] as const
+
 export const productFilters = [
   ...categories,
   { id: 'sustainable-choice', label: 'Sustainable Choice', shortLabel: 'Sustainable', kind: 'attribute' },

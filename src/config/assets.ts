@@ -51,10 +51,10 @@ export const assets = {
     height: manifest['home.story.paw-prints'].height,
   },
   productsBanner: {
-    src: manifest['products.banner'].src,
-    width: manifest['products.banner'].width,
-    height: manifest['products.banner'].height,
-    alt: manifest['products.banner'].alt,
+    src: manifest['products.banner.toys'].src,
+    width: manifest['products.banner.toys'].width,
+    height: manifest['products.banner.toys'].height,
+    alt: manifest['products.banner.toys'].alt,
   },
   productPlaceholders: {
     one: manifest['products.placeholder-1'].src,

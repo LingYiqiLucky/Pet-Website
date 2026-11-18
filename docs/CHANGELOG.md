@@ -121,3 +121,9 @@
 - 建立 4 个稳定资源 ID，复制候选网页素材，均待审核发布。
 - 核对参考站首页信息组织及 Vite 官方构建说明。
 - 未创建正式页面、安装依赖、构建或部署；网站主页预想.psd 已由用户手动删除，不纳入项目。
+## 2026-11-18 — Products page visual refinement
+
+- Replaced the Products banner image with the user-provided Pet Toys banner and kept its heading, subtitle, yellow underline, and heart as separate HTML/assets.
+- Updated Products page category labels to the confirmed five display names; Daily Essentials is an explicit empty preview state until products are verified.
+- Adjusted product cards to contain images without cropping and gave the product-name/details area the warm cream panel treatment.
+

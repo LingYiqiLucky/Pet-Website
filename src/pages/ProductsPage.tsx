@@ -2,38 +2,43 @@ import { useMemo } from 'react'
 import { useSearchParams } from 'react-router'
 import { ProductCard } from '../components/ProductCard'
 import { Seo } from '../components/Seo'
-import { getProductsForFilter, productFilters } from '../data/products'
+import { getProductsForFilter, productFilters, productPageFilters } from '../data/products'
 import { assets } from '../config/assets'
 
 export function ProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const requestedCategory = searchParams.get('category')
   const requestedAttribute = searchParams.get('attribute')
-  const activeFilter = productFilters.find((filter) => (
+  const sustainabilityFilter = productFilters.find((filter) => filter.kind === 'attribute' && filter.id === requestedAttribute)
+  const activeFilter = productPageFilters.find((filter) => (
     (filter.kind === 'category' && filter.id === requestedCategory)
-    || (filter.kind === 'attribute' && filter.id === requestedAttribute)
-  )) ?? productFilters[0]
-  const visibleProducts = useMemo(() => getProductsForFilter(activeFilter), [activeFilter])
+  )) ?? sustainabilityFilter ?? productPageFilters[0]
+  const visibleProducts = useMemo(() => activeFilter.kind === 'empty' ? [] : getProductsForFilter(activeFilter as (typeof productFilters)[number]), [activeFilter])
 
-  const selectFilter = (filter: (typeof productFilters)[number]) => {
+  const selectFilter = (filter: (typeof productPageFilters)[number]) => {
     if (filter.kind === 'category') setSearchParams({ category: filter.id })
-    else if (filter.kind === 'attribute') setSearchParams({ attribute: filter.id })
+    else if (filter.kind === 'empty') setSearchParams({ category: filter.id })
     else setSearchParams({})
   }
 
   return (
     <>
       <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
-      <h1 className="sr-only">Products</h1>
       <section className="section products-content">
         <div className="container">
           <div className="products-banner">
             <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
+            <div className="products-banner-copy">
+              <h1>Pet Toys</h1>
+              <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+              <img className="products-banner-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
+              <p>Fun, Safe and Engaging Toys<br />for Happier Pets.</p>
+            </div>
           </div>
           <div className="filter-shell">
             <p className="filter-label">Browse previews</p>
             <div className="filter-bar" aria-label="Filter product previews">
-            {productFilters.map((filter) => (
+            {productPageFilters.map((filter) => (
               <button
                 key={filter.id}
                 type="button"
@@ -53,11 +58,11 @@ export function ProductsPage() {
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
-          {activeFilter.kind === 'attribute' && visibleProducts.length === 0 && (
+          {((activeFilter.kind === 'empty' || activeFilter.kind === 'attribute') && visibleProducts.length === 0) && (
             <div className="catalog-empty" role="status">
               <p className="eyebrow">Preview filter</p>
-              <h2>Sustainable Choice details are being verified</h2>
-              <p>No current product preview has a confirmed sustainability attribute. Products will appear here only after their supporting information is approved.</p>
+              <h2>{activeFilter.kind === 'attribute' ? 'Sustainable Choice details are being verified' : 'Daily Essentials previews are being prepared'}</h2>
+              <p>{activeFilter.kind === 'attribute' ? 'No current product preview has a confirmed sustainability attribute. Products will appear here only after their supporting information is approved.' : 'No current product preview has been assigned to this category. Products will appear here after their category and supporting information are confirmed.'}</p>
             </div>
           )}
         </div>

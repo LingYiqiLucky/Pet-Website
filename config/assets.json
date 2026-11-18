@@ -164,18 +164,18 @@
     "publish": true,
     "variants": []
   },
-  "products.banner": {
-    "src": "/assets/products/banner/product-banner-placeholder.webp",
-    "source": "public/assets/products/banner/product-banner-placeholder.webp",
-    "derivedFrom": "assets/originals/2026-11-18/products/product-banner-placeholder.png",
-    "width": 1456,
-    "height": 305,
-    "alt": "Pet Toys product page banner placeholder with pineapple and pet toys",
+  "products.banner.toys": {
+    "src": "/assets/products/banner/product-banner-toys.webp",
+    "source": "public/assets/products/banner/product-banner-toys.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/product-banner-toys.webp",
+    "width": 2172,
+    "height": 724,
+    "alt": "Pet Toys product banner with pineapple, rope ball and plush bone",
     "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
-    "sha256": "d3e5f2095614255eb2d470cfeb2bdf6b45566efec1d2d87988be1b9f4420bd99",
-    "bytes": 35826,
+    "sha256": "8ee156a170d63e22532a5438defc784ea925857c80c1048b2fd9c6d6fb601fe8",
+    "bytes": 104114,
     "variants": []
   },
   "products.placeholder-1": {
