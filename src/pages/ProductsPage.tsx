@@ -27,15 +27,11 @@ export function ProductsPage() {
       <section className="section products-content">
         <div className="container">
           <div className="products-masthead" aria-label="BOBOTale">
-            <img src={assets.logo.src} width={assets.logo.width} height={assets.logo.height} alt="BOBOTale" />
-            <p>Every Tale Begins with Love.</p>
-          </div>
-          <div className="products-banner">
-            <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
-            <div className="products-banner-copy">
-              <h1>Original ideas for<br />everyday pet life</h1>
-              <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
-              <img className="products-banner-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
+            <h1>BOBOTale</h1>
+            <div className="products-masthead-tagline">
+              <p>Every Tale Begin with Love</p>
+              <img className="products-masthead-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+              <img className="products-masthead-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
             </div>
           </div>
           <div className="filter-shell">
@@ -52,6 +48,14 @@ export function ProductsPage() {
                 {filter.shortLabel}
               </button>
             ))}
+            </div>
+          </div>
+          <div className="products-banner">
+            <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
+            <div className="products-banner-copy">
+              <h2><span>Original ideas for</span><span>everyday pet life</span></h2>
+              <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+              <img className="products-banner-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
             </div>
           </div>
           <div className="catalog-summary">

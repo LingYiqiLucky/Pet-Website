@@ -21,6 +21,15 @@ try {
   }
 
   await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'domcontentloaded' })
+  assert.equal(await page.locator('.products-masthead h1').textContent(), 'BOBOTale')
+  assert.equal(await page.locator('.products-masthead-tagline p').textContent(), 'Every Tale Begin with Love')
+  assert.deepEqual(await page.locator('.products-banner-copy h2 span').allTextContents(), ['Original ideas for', 'everyday pet life'])
+  assert.equal(await page.locator('.products-banner-copy h2 span').evaluateAll((lines) => lines.every((line) => line.getClientRects().length === 1)), true, 'product banner title should remain exactly two lines')
+  assert.equal(await page.evaluate(() => {
+    const filters = document.querySelector('.filter-shell')
+    const banner = document.querySelector('.products-banner')
+    return Boolean(filters && banner && (filters.compareDocumentPosition(banner) & Node.DOCUMENT_POSITION_FOLLOWING))
+  }), true, 'product categories should appear above the banner')
   assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one preview card')
   assert.equal(await page.locator('.products-banner > img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
   assert.equal(await page.locator('.product-placeholder img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product placeholder should load')
