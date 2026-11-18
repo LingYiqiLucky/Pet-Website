@@ -26,13 +26,16 @@ export function ProductsPage() {
       <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
       <section className="section products-content">
         <div className="container">
+          <div className="products-masthead" aria-label="BOBOTale">
+            <img src={assets.logo.src} width={assets.logo.width} height={assets.logo.height} alt="BOBOTale" />
+            <p>Every Tale Begins with Love.</p>
+          </div>
           <div className="products-banner">
             <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
             <div className="products-banner-copy">
-              <h1>Pet Toys</h1>
+              <h1>Original ideas for<br />everyday pet life</h1>
               <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
               <img className="products-banner-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
-              <p>Fun, Safe and Engaging Toys<br />for Happier Pets.</p>
             </div>
           </div>
           <div className="filter-shell">
