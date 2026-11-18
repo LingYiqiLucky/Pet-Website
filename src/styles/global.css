@@ -179,14 +179,14 @@ p { color: var(--color-muted); }
 .products-masthead h1 { margin: 0; color: var(--color-forest); font-size: clamp(3.6rem, 7vw, 6.2rem); line-height: .95; }
 .products-masthead-tagline { position: relative; padding: .45rem 3.5rem .9rem .25rem; }
 .products-masthead-tagline p { margin: 0; color: var(--color-forest); font-family: var(--font-display); font-size: clamp(1.25rem, 2.5vw, 2rem); font-style: italic; }
-.products-masthead-wave { position: absolute; bottom: .15rem; left: 18%; width: 48%; height: auto; }
+.products-masthead-wave { position: absolute; right: 3.5rem; bottom: .05rem; left: .25rem; width: calc(100% - 3.75rem); height: auto; }
 .products-masthead-heart { position: absolute; top: .05rem; right: .35rem; width: clamp(2rem, 4vw, 3.1rem); height: auto; }
 .products-banner { position: relative; overflow: hidden; min-height: clamp(16rem, 31vw, 26rem); margin-bottom: 1.5rem; border-radius: var(--radius-md); background: var(--color-cream); }
 .products-banner > img { display: block; width: 100%; height: 100%; min-height: inherit; object-fit: cover; }
 .products-banner-copy { position: absolute; inset: 0 auto 0 clamp(1.25rem, 8vw, 6rem); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; width: min(38%, 28rem); color: var(--color-forest); }
 .products-banner-copy h2 { margin: 0; font-size: clamp(1.8rem, 3.6vw, 3.35rem); line-height: 1.03; }
 .products-banner-copy h2 span { display: block; white-space: nowrap; }
-.products-banner-wave { width: clamp(5rem, 11vw, 9rem); height: auto; margin-top: .45rem; }
+.products-banner-wave { width: 100%; height: auto; margin-top: .35rem; }
 .products-banner-heart { position: absolute; top: 25%; left: calc(100% - .5rem); width: clamp(2.5rem, 5vw, 4rem); height: auto; }
 .filter-bar { min-width: 0; display: flex; flex: 1; flex-wrap: nowrap; justify-content: space-between; gap: .35rem; overflow-x: auto; }
 .filter-button { white-space: nowrap; }
@@ -228,10 +228,10 @@ p { color: var(--color-muted); }
 .contact-story-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 253, 248, .18) 0%, transparent 52%); pointer-events: none; }
 .contact-story-copy { position: relative; z-index: 1; display: flex; min-height: inherit; flex-direction: column; justify-content: center; align-items: flex-start; }
 .contact-story-copy > p { max-width: 31rem; margin: 1.5rem 0 0; color: var(--color-ink); font-family: var(--font-display); font-size: clamp(1.1rem, 2vw, 1.55rem); line-height: 1.45; }
-.contact-heading-lockup { display: flex; align-items: center; gap: 1rem; }
-.contact-heading-lockup > img { flex: 0 0 auto; width: clamp(3rem, 7vw, 5.5rem); height: clamp(3rem, 5vw, 4.5rem); object-fit: contain; }
-.contact-heading-lockup h1, .contact-heading-lockup h2 { position: relative; margin: 0; padding-bottom: .7rem; }
-.contact-heading-lockup h1::after, .contact-heading-lockup h2::after { content: ""; position: absolute; bottom: 0; left: 0; width: min(70%, 8rem); height: 3px; border-radius: 99px; background: var(--color-yellow); transform: rotate(-2deg); }
+.contact-heading-lockup { display: flex; align-items: flex-start; gap: 1rem; }
+.contact-heading-lockup > img { flex: 0 0 3.75rem; width: 3.75rem; height: 3.75rem; margin-top: .05rem; object-fit: contain; }
+.contact-heading-lockup h1, .contact-heading-lockup h2 { position: relative; margin: 0; padding-bottom: .75rem; line-height: 1; }
+.contact-heading-lockup h1::after, .contact-heading-lockup h2::after { content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: clamp(.35rem, .7vw, .55rem); background: url('/assets/home/hero/hero-title-wave.svg') center / 100% 100% no-repeat; }
 .contact-story-grid, .contact-info-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
 .contact-story-grid h2, .factory-heading h2, .contact-info-grid h2 { margin-bottom: 1.25rem; }
 .contact-story-grid img { width: 100%; height: auto; border-radius: var(--radius-lg); }
