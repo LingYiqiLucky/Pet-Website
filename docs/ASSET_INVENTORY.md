@@ -2,6 +2,8 @@
 
 ZIP CRC 通过；8 个文件完整解码；无字节重复。PSD 已由用户手动删除，明确不纳入项目。来源、哈希、尺寸详见 ASSET_INVENTORY.json。Logo、无字 Hero、故事配图及含字 Hero 的映射已批准用于 V0.2 预览，正式商用权仍待确认。
 
+V0.4 产品页新增用户提供素材：原始 PNG 保存在 `assets/originals/2026-11-18/products/`；发布用 WebP 保存在 `public/assets/products/banner/` 和 `public/assets/products/items/`。完整 SHA-256、文件大小、衍生关系和页面用途已更新到 `docs/ASSET_INVENTORY.json` 与 `config/assets.json`。
+
 | 文件 | 格式/尺寸 | 字节 | 用途 |
 |---|---|---:|---|
 | Banner-1.png | PNG 1774×887 RGB | 2068041 | 首页 Hero 备选，含字不宜重复叠加文字 |

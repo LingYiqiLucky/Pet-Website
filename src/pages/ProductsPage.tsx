@@ -1,9 +1,9 @@
 import { useMemo } from 'react'
 import { useSearchParams } from 'react-router'
-import { PageHero } from '../components/PageHero'
 import { ProductCard } from '../components/ProductCard'
 import { Seo } from '../components/Seo'
 import { getProductsForFilter, productFilters } from '../data/products'
+import { assets } from '../config/assets'
 
 export function ProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams()
@@ -24,9 +24,12 @@ export function ProductsPage() {
   return (
     <>
       <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
-      <PageHero eyebrow="Our products" title="Original ideas for everyday pet life" description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
+      <h1 className="sr-only">Products</h1>
       <section className="section products-content">
         <div className="container">
+          <div className="products-banner">
+            <img src={assets.productsBanner.src} width={assets.productsBanner.width} height={assets.productsBanner.height} alt={assets.productsBanner.alt} />
+          </div>
           <div className="filter-shell">
             <p className="filter-label">Browse previews</p>
             <div className="filter-bar" aria-label="Filter product previews">

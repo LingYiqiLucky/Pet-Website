@@ -50,4 +50,16 @@ export const assets = {
     width: manifest['home.story.paw-prints'].width,
     height: manifest['home.story.paw-prints'].height,
   },
+  productsBanner: {
+    src: manifest['products.banner'].src,
+    width: manifest['products.banner'].width,
+    height: manifest['products.banner'].height,
+    alt: manifest['products.banner'].alt,
+  },
+  productPlaceholders: {
+    one: manifest['products.placeholder-1'].src,
+    two: manifest['products.placeholder-2'].src,
+    three: manifest['products.placeholder-3'].src,
+    four: manifest['products.placeholder-4'].src,
+  },
 } as const

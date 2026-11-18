@@ -1,13 +1,14 @@
 import { Link } from 'react-router'
 import type { Product } from '../data/products'
 import { getCategoryLabel } from '../data/products'
+import { assets } from '../config/assets'
 
 export function ProductCard({ product }: { product: Product }) {
   return (
     <article className="product-card">
       <Link className="product-card-link" to={`/products/${product.slug}`} aria-label={`View ${product.name}`}>
-        <div className={`product-placeholder category-${product.category}`} aria-label="Product image to be confirmed">
-          <span>Image to be confirmed</span>
+        <div className={`product-placeholder category-${product.category}`}>
+          <img src={assets.productPlaceholders[product.imageAssetId.split('-').pop() === '1' ? 'one' : product.imageAssetId.split('-').pop() === '2' ? 'two' : product.imageAssetId.split('-').pop() === '3' ? 'three' : 'four']} width="330" height="238" alt="" aria-hidden="true" />
         </div>
         <div className="product-card-body">
           <p className="product-category">{getCategoryLabel(product.category)}</p>

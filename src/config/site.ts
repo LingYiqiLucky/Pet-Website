@@ -4,7 +4,6 @@ export const siteConfig = {
   companyAddress: '[To Be Confirmed]',
   navigation: [
     { label: 'Home', to: '/' },
-    { label: 'Our Story', to: '/our-story' },
     { label: 'Products', to: '/products' },
     { label: 'Contact', to: '/contact' },
   ],

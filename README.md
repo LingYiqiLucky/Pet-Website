@@ -1,5 +1,7 @@
 # BOBOTale Website V0.3 Preview
 
+Current direction (2026-11-18): a three-page product and factory showcase with Home, Products and Contact. Customers contact the business through external channels; no shopping or submission forms. This migration is planned, not implemented yet. Netlify will no longer be used. See [the V0.4 development and image replacement plan](docs/SHOWCASE_PLAN.md).
+
 V0.3 adds the transparent brand logo, refined home layout, responsive design tokens, Lora/DM Sans typography and linked preview cards. V0.2 remains recoverable at `37485107c38c8a08092fb829cded9f32fc26484d` on `baseline/v0.2-2026-11-14`.
 
 BOBOTale is an English-language brand website for original pet products and accessories. V0.2 provides a runnable, responsive foundation for brand presentation, product catalog maintenance and future business inquiries.

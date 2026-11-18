@@ -14,6 +14,7 @@ export interface Product {
   summary: string
   status: 'placeholder'
   specs: ProductSpec[]
+  imageAssetId: 'products.placeholder-1' | 'products.placeholder-2' | 'products.placeholder-3' | 'products.placeholder-4'
 }
 
 export const categories = [
@@ -41,6 +42,7 @@ export const products: Product[] = [
     summary: 'A reserved space for an upcoming BOBOTale original pet toy.',
     status: 'placeholder',
     specs: [],
+    imageAssetId: 'products.placeholder-1',
   },
   {
     slug: 'feeding-collection-preview',
@@ -50,6 +52,7 @@ export const products: Product[] = [
     summary: 'A reserved space for a future feeding product and its verified details.',
     status: 'placeholder',
     specs: [],
+    imageAssetId: 'products.placeholder-2',
   },
   {
     slug: 'living-collection-preview',
@@ -59,6 +62,7 @@ export const products: Product[] = [
     summary: 'A reserved space for a future pet living product and approved photography.',
     status: 'placeholder',
     specs: [],
+    imageAssetId: 'products.placeholder-3',
   },
   {
     slug: 'accessories-collection-preview',
@@ -68,6 +72,7 @@ export const products: Product[] = [
     summary: 'A reserved space for a future accessory and its confirmed specifications.',
     status: 'placeholder',
     specs: [],
+    imageAssetId: 'products.placeholder-4',
   },
 ]
 

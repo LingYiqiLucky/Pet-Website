@@ -16,12 +16,14 @@ try {
     const response = await page.goto(`${baseUrl}${route}`, { waitUntil: 'domcontentloaded' })
     assert.equal(response?.status(), 200, `${route} should return the SPA document`)
     assert.equal(await page.locator('h1').count(), 1, `${route} should have one h1`)
-    assert.equal(await page.locator('#primary-navigation a').count(), 4, `${route} should have four primary links`)
+    assert.equal(await page.locator('#primary-navigation a').count(), 3, `${route} should have three primary links`)
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, `${route} should not overflow at desktop width`)
   }
 
   await page.goto(`${baseUrl}/products?category=toys`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('.product-card').count(), 1, 'category filter should show one preview card')
+  assert.equal(await page.locator('.products-banner img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
+  assert.equal(await page.locator('.product-placeholder img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product placeholder should load')
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Toys')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
