@@ -7,18 +7,17 @@ export function OurStoryPage() {
   return (
     <>
       <Seo title="Our Story" description="Learn about the direction behind BOBOTale and its original approach to pet products and accessories." />
-      <PageHero eyebrow="Our story" title="A little tale with a big heart." description="The BOBOTale story is being prepared with care. This page clearly separates the confirmed brand direction from details that still need approval." />
+      <PageHero eyebrow="Our story" title="A little tale with a big heart" description="The BOBOTale story is being prepared with care. This page clearly separates the confirmed brand direction from details that still need approval." />
       <section className="section">
         <div className="container split-layout story-page-split">
           <div className="story-image-wrap">
             <picture>
-              <source srcSet={assets.storyIllustration.variants[0].src} type={assets.storyIllustration.variants[0].type} />
-              <img src={assets.storyIllustration.src} width={assets.storyIllustration.width} height={assets.storyIllustration.height} alt={assets.storyIllustration.alt} />
+              <img src={assets.ourStoryIllustration.src} width={assets.ourStoryIllustration.width} height={assets.ourStoryIllustration.height} alt={assets.ourStoryIllustration.alt} />
             </picture>
           </div>
           <div className="story-copy">
-            <p className="eyebrow">The beginning</p>
-            <h2>Meet Bobo — story details coming soon.</h2>
+            <p className="story-script">The beginning</p>
+            <h2>Meet Bobo — story details coming soon</h2>
             <p>BOBOTale is an original pet products and accessories brand for the overseas market. Its visual world is warm, natural and playful.</p>
             <div className="editorial-note">
               <strong>Story placeholder</strong>
@@ -38,7 +37,8 @@ export function OurStoryPage() {
         </div>
       </section>
       <section className="section center-text">
-        <div className="container narrow">
+        <div className="container narrow story-next-step">
+          <p className="eyebrow">Continue exploring</p>
           <h2>See the collection structure</h2>
           <p>The product area is ready for the first verified BOBOTale products.</p>
           <Link className="button primary" to="/products">View products</Link>

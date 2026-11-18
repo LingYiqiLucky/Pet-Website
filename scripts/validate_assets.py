@@ -12,9 +12,14 @@ assert hashlib.sha256(archive.read_bytes()).hexdigest() == inventory['archive'][
 with zipfile.ZipFile(archive) as source:
     assert source.testzip() is None
     entries = {Path(i.filename.encode('cp437').decode('gbk')).name: source.read(i) for i in source.infolist()}
-for item in inventory['files']:
+archive_items = [item for item in inventory['files'] if item['source'].startswith('assets/originals/2026-11-13/')]
+for item in archive_items:
     data = (root / item['source']).read_bytes()
     assert data == entries[item['name']], item['name']
+    assert len(data) == item['bytes'], item['name']
+    assert hashlib.sha256(data).hexdigest() == item['sha256'], item['name']
+for item in inventory['files']:
+    data = (root / item['source']).read_bytes()
     assert len(data) == item['bytes'], item['name']
     assert hashlib.sha256(data).hexdigest() == item['sha256'], item['name']
 for key, asset in manifest.items():
@@ -22,11 +27,11 @@ for key, asset in manifest.items():
     candidate = (root / 'public' / asset['src'].lstrip('/')).resolve()
     assert candidate.is_relative_to(root / 'public/assets')
     assert candidate.read_bytes() == (root / asset['source']).read_bytes(), key
-    assert asset['approval'] == 'approved-for-v0.2-preview' and asset['publish'] is True
-    assert asset['rightsStatus'] == 'pending-formal-confirmation'
+    assert asset['approval'] in {'approved-for-v0.2-preview', 'provided-for-v0.3-preview', 'created-for-v0.3-preview'} and asset['publish'] is True
+    assert asset['rightsStatus'] in {'pending-formal-confirmation', 'project-original-pending-internal-confirmation'}
     assert asset['width'] > 0 and asset['height'] > 0
-assert len({item['sha256'] for item in inventory['files']}) == 8
+assert len(archive_items) == 8
 assert not list((root / 'public').rglob('*.psd'))
 assert not list((root / 'public').rglob('*.zip'))
-print('PASS: archive CRC/SHA-256, 8 original files, 3 V0.2 preview mappings; no PSD/ZIP in public.')
-print('NOTE: mapped assets are approved for V0.2 preview; formal rights confirmation remains pending.')
+print(f"PASS: archive CRC/SHA-256, 8 archived source files, {len(inventory['files']) - 8} V0.3 records and {len(manifest)} preview mappings; no PSD/ZIP in public.")
+print('NOTE: mapped assets are approved for preview use; formal rights confirmation remains pending.')

@@ -1,10 +1,12 @@
-# BOBOTale Website V0.2
+# BOBOTale Website V0.3 Preview
+
+V0.3 adds the transparent brand logo, refined home layout, responsive design tokens, Lora/DM Sans typography and linked preview cards. V0.2 remains recoverable at `37485107c38c8a08092fb829cded9f32fc26484d` on `baseline/v0.2-2026-11-14`.
 
 BOBOTale is an English-language brand website for original pet products and accessories. V0.2 provides a runnable, responsive foundation for brand presentation, product catalog maintenance and future business inquiries.
 
 ## Current implementation
 
-- Home: branded hero, introduction, category previews, featured catalog placeholders, story preview and contact CTA.
+- Home: branded hero, introduction, five illustrated category/attribute entries, story preview, featured catalog placeholders and contact CTA.
 - Our Story: confirmed brand direction plus clearly labeled story placeholders.
 - Products: URL-backed category filtering and data-driven product cards.
 - Product Detail: `/products/:slug` gallery/specification structure with honest pending fields and unknown-product 404 handling.
@@ -57,4 +59,4 @@ npm run preview
 
 The supplied logo, text-free Hero banner and story illustration are used in the V0.2 preview without changing their shape, colors or proportions. Their formal commercial rights status remains pending confirmation. Product cards and specifications are intentionally labeled preview content; no item is claimed to be released or available. Business email, company address, full Bobo story, product photography/specifications and a real form endpoint still require brand-owner input.
 
-No production deployment, Git commit or push was performed in V0.2.
+Development previews are maintained separately from the V0.2 baseline. A localhost URL only works on the machine running Vite; external reviewers need a verified hosted HTTPS preview URL.

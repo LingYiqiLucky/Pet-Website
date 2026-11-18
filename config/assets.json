@@ -10,6 +10,11 @@
     "publish": true,
     "variants": [
       {
+        "src": "/assets/home/hero/banner-1774.webp",
+        "type": "image/webp",
+        "width": 1774
+      },
+      {
         "src": "/assets/home/hero/banner-1200.webp",
         "type": "image/webp",
         "width": 1200
@@ -17,12 +22,78 @@
     ]
   },
   "brand.logo": {
-    "src": "/assets/brand/logo.png",
-    "source": "assets/originals/2026-11-13/LOGO-商标.png",
-    "width": 2172,
-    "height": 724,
+    "src": "/assets/brand/bobotale-logo-transparent.webp",
+    "source": "assets/originals/2026-11-14/bobotale-logo-transparent.webp",
+    "width": 2048,
+    "height": 682,
     "alt": "BOBOTale",
-    "approval": "approved-for-v0.2-preview",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "brand.favicon": {
+    "src": "/assets/brand/bobotale-favorites-icon.webp",
+    "source": "assets/originals/2026-11-14/bobotale-favorites-icon.webp",
+    "width": 600,
+    "height": 600,
+    "alt": "BOBOTale pineapple paw icon",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.pet-toys": {
+    "src": "/assets/categories/category-pet-toys.webp",
+    "source": "public/assets/categories/category-pet-toys.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated bone icon for Pet Toys",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.feeding": {
+    "src": "/assets/categories/category-feeding.webp",
+    "source": "public/assets/categories/category-feeding.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet bowl icon for Feeding",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.pet-living": {
+    "src": "/assets/categories/category-pet-living.webp",
+    "source": "public/assets/categories/category-pet-living.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet bed icon for Pet Living",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.accessories": {
+    "src": "/assets/categories/category-accessories.webp",
+    "source": "public/assets/categories/category-accessories.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated pet collar icon for Accessories",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "categories.sustainable-choice": {
+    "src": "/assets/categories/category-sustainable-choice.webp",
+    "source": "public/assets/categories/category-sustainable-choice.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Original illustrated leaf icon for Sustainable Choice",
+    "approval": "provided-for-v0.3-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
     "variants": []
@@ -38,10 +109,59 @@
     "publish": true,
     "variants": [
       {
+        "src": "/assets/home/story/illustration-1774.webp",
+        "type": "image/webp",
+        "width": 1774
+      },
+      {
         "src": "/assets/home/story/illustration-1200.webp",
         "type": "image/webp",
         "width": 1200
       }
     ]
+  },
+  "our-story.illustration": {
+    "src": "/assets/our-story/sunset-600.webp",
+    "source": "assets/originals/2026-11-14/our-story-sunset-600.webp",
+    "width": 600,
+    "height": 450,
+    "alt": "A small white dog and a pineapple-shaped companion watching a painted sunset in a meadow",
+    "approval": "provided-for-v0.3-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.hero.title-wave": {
+    "src": "/assets/home/hero/hero-title-wave.svg",
+    "source": "public/assets/home/hero/hero-title-wave.svg",
+    "width": 360,
+    "height": 28,
+    "alt": "Decorative yellow hand-drawn wave",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.hero.title-heart": {
+    "src": "/assets/home/hero/hero-title-heart.svg",
+    "source": "public/assets/home/hero/hero-title-heart.svg",
+    "width": 64,
+    "height": 58,
+    "alt": "Decorative yellow hand-drawn heart",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
+  },
+  "home.story.paw-prints": {
+    "src": "/assets/home/story/story-paw-prints.svg",
+    "source": "public/assets/home/story/story-paw-prints.svg",
+    "width": 260,
+    "height": 150,
+    "alt": "Decorative warm beige paw prints",
+    "approval": "created-for-v0.3-preview",
+    "rightsStatus": "project-original-pending-internal-confirmation",
+    "publish": true,
+    "variants": []
   }
 }

@@ -3,7 +3,8 @@ import { assets } from '../config/assets'
 import { ProductCard } from '../components/ProductCard'
 import { SectionHeading } from '../components/SectionHeading'
 import { Seo } from '../components/Seo'
-import { categories, products } from '../data/products'
+import { homeCategoryEntrypoints, products } from '../data/products'
+import { homeContent } from '../data/homeContent'
 
 export function HomePage() {
   return (
@@ -11,48 +12,55 @@ export function HomePage() {
       <Seo title="Original Pet Products & Accessories" description="Meet BOBOTale, an original pet products and accessories brand shaped around warm, thoughtful everyday living." />
       <section className="home-hero">
         <picture>
-          <source srcSet={assets.homeHero.variants[0].src} type={assets.homeHero.variants[0].type} />
+          <source srcSet={assets.homeHero.variants.map((variant) => `${variant.src} ${variant.width}w`).join(', ')} sizes="100vw" type="image/webp" />
           <img src={assets.homeHero.src} width={assets.homeHero.width} height={assets.homeHero.height} alt={assets.homeHero.alt} fetchPriority="high" />
         </picture>
         <div className="container hero-content">
-          <p className="eyebrow">Original pet products &amp; accessories</p>
-          <h1>Every tale begins with thoughtful design.</h1>
-          <p>BOBOTale is creating a warm, playful world of original products for pets and the people who share life with them.</p>
+          <p className="eyebrow">{homeContent.hero.eyebrow}</p>
+          <div className="hero-title-lockup">
+            <h1>
+              {homeContent.hero.titleLines.map((line, index) => (
+                <span className="hero-title-line" key={line}>{line}{index === 0 ? ' ' : ''}</span>
+              ))}
+            </h1>
+            <img className="hero-title-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
+            <img className="hero-title-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
+          </div>
+          <p>{homeContent.hero.description}</p>
           <div className="button-row">
-            <Link className="button primary" to="/products">Explore products</Link>
+            <Link className="button primary" to="/products">Explore our collection <span aria-hidden="true">→</span></Link>
             <Link className="button secondary" to="/our-story">Our story</Link>
           </div>
         </div>
       </section>
 
       <section className="section intro-section">
-        <div className="container narrow center-text">
-          <p className="eyebrow">A thoughtful beginning</p>
-          <h2>Pet essentials with warmth, purpose and personality.</h2>
-          <p className="lead">BOBOTale focuses on original pet product ideas made for everyday companionship. Verified product details will be added as each collection is confirmed.</p>
+        <div className="container intro-grid">
+          <div className="intro-copy">
+            <p className="eyebrow">{homeContent.introduction.eyebrow}</p>
+            <h2>{homeContent.introduction.title}</h2>
+            <p className="lead">{homeContent.introduction.description}</p>
+          </div>
+          <div className="intro-image-placeholder" role="img" aria-label="Brand introduction image to be confirmed">
+            <span>Image to be confirmed</span>
+          </div>
         </div>
       </section>
 
       <section className="section categories-section" aria-labelledby="categories-title">
         <div className="container">
-          <SectionHeading eyebrow="Browse the direction" title="Product categories" description="These category areas are prepared for the first confirmed BOBOTale collection." />
-          <div className="category-grid">
-            {categories.filter((category) => category.id !== 'all').map((category, index) => (
-              <Link key={category.id} className="category-card" to={`/products?category=${category.id}`}>
-                <span className="category-number" aria-hidden="true">0{index + 1}</span>
-                <h3>{category.label}</h3>
-                <p>Collection details coming soon.</p>
+          <SectionHeading eyebrow="Browse by category" title="Made for everyday pet life" description="Explore the product directions prepared for BOBOTale's first confirmed collection." />
+          <div className="category-grid" aria-label="Product categories and attributes">
+            {homeCategoryEntrypoints.map((entry) => (
+              <Link
+                key={entry.id}
+                className="category-card"
+                to={entry.kind === 'category' ? `/products?category=${entry.id}` : `/products?attribute=${entry.id}`}
+              >
+                <img src={assets.categoryIcons[entry.id]} width="512" height="512" alt="" aria-hidden="true" />
+                <h3>{entry.label}</h3>
               </Link>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section featured-section">
-        <div className="container">
-          <SectionHeading eyebrow="First look" title="Featured collection preview" description="The cards below show the maintainable product structure. Names, images and specifications await confirmation." />
-          <div className="product-grid">
-            {products.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
         </div>
       </section>
@@ -61,15 +69,25 @@ export function HomePage() {
         <div className="container split-layout">
           <div className="story-image-wrap">
             <picture>
-              <source srcSet={assets.storyIllustration.variants[0].src} type={assets.storyIllustration.variants[0].type} />
+              <source srcSet={assets.storyIllustration.variants.map((variant) => `${variant.src} ${variant.width}w`).join(', ')} sizes="(max-width: 1024px) calc(100vw - 32px), 55vw" type="image/webp" />
               <img src={assets.storyIllustration.src} width={assets.storyIllustration.width} height={assets.storyIllustration.height} alt={assets.storyIllustration.alt} loading="lazy" />
             </picture>
           </div>
           <div className="story-copy">
-            <p className="eyebrow">Our story</p>
-            <h2>A brand story still being written.</h2>
-            <p>BOBOTale began with a love for pets and an interest in original product design. The full story of Bobo, the brand's origin and its design philosophy will be published after the narrative is confirmed.</p>
+            <p className="story-script">Our Story</p>
+            <h2>{homeContent.story.title}</h2>
+            <p>{homeContent.story.description}</p>
             <Link className="button secondary" to="/our-story">Read our story</Link>
+          </div>
+        </div>
+        <img className="story-paw-prints" src={assets.storyPawPrints.src} width={assets.storyPawPrints.width} height={assets.storyPawPrints.height} alt="" aria-hidden="true" />
+      </section>
+
+      <section className="section featured-section">
+        <div className="container">
+          <SectionHeading eyebrow="First look" title="Featured Collection" description="A preview of the product directions being prepared. Final names, photography and specifications await confirmation." />
+          <div className="product-grid">
+            {products.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
         </div>
       </section>

@@ -3,40 +3,60 @@ import { useSearchParams } from 'react-router'
 import { PageHero } from '../components/PageHero'
 import { ProductCard } from '../components/ProductCard'
 import { Seo } from '../components/Seo'
-import { categories, products, type ProductCategory } from '../data/products'
+import { getProductsForFilter, productFilters } from '../data/products'
 
 export function ProductsPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const requestedCategory = searchParams.get('category')
-  const activeCategory = categories.some((category) => category.id === requestedCategory) ? requestedCategory ?? 'all' : 'all'
-  const visibleProducts = useMemo(
-    () => activeCategory === 'all' ? products : products.filter((product) => product.category === activeCategory as ProductCategory),
-    [activeCategory],
-  )
+  const requestedAttribute = searchParams.get('attribute')
+  const activeFilter = productFilters.find((filter) => (
+    (filter.kind === 'category' && filter.id === requestedCategory)
+    || (filter.kind === 'attribute' && filter.id === requestedAttribute)
+  )) ?? productFilters[0]
+  const visibleProducts = useMemo(() => getProductsForFilter(activeFilter), [activeFilter])
+
+  const selectFilter = (filter: (typeof productFilters)[number]) => {
+    if (filter.kind === 'category') setSearchParams({ category: filter.id })
+    else if (filter.kind === 'attribute') setSearchParams({ attribute: filter.id })
+    else setSearchParams({})
+  }
 
   return (
     <>
       <Seo title="Products" description="Explore the developing BOBOTale collection of original pet products and accessories." />
-      <PageHero eyebrow="Our products" title="Original ideas for everyday pet life." description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
+      <PageHero eyebrow="Our products" title="Original ideas for everyday pet life" description="The catalog structure is ready. Current cards are transparent placeholders until product names, photography and specifications are approved." />
       <section className="section products-content">
         <div className="container">
-          <div className="filter-bar" aria-label="Filter product previews">
-            {categories.map((category) => (
+          <div className="filter-shell">
+            <p className="filter-label">Browse previews</p>
+            <div className="filter-bar" aria-label="Filter product previews">
+            {productFilters.map((filter) => (
               <button
-                key={category.id}
+                key={filter.id}
                 type="button"
-                className={activeCategory === category.id ? 'filter-button active' : 'filter-button'}
-                aria-pressed={activeCategory === category.id}
-                onClick={() => setSearchParams(category.id === 'all' ? {} : { category: category.id })}
+                className={activeFilter.id === filter.id ? 'filter-button active' : 'filter-button'}
+                aria-pressed={activeFilter.id === filter.id}
+                onClick={() => selectFilter(filter)}
               >
-                {category.shortLabel}
+                {filter.shortLabel}
               </button>
             ))}
+            </div>
           </div>
-          <p className="catalog-notice"><strong>Catalog preview:</strong> No product shown below is presented as a released or available item.</p>
+          <div className="catalog-summary">
+            <p className="catalog-count" aria-live="polite">{visibleProducts.length} {visibleProducts.length === 1 ? 'preview' : 'previews'}</p>
+            <p className="catalog-notice"><strong>Catalog preview:</strong> No product shown below is presented as a released or available item.</p>
+          </div>
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
+          {activeFilter.kind === 'attribute' && visibleProducts.length === 0 && (
+            <div className="catalog-empty" role="status">
+              <p className="eyebrow">Preview filter</p>
+              <h2>Sustainable Choice details are being verified</h2>
+              <p>No current product preview has a confirmed sustainability attribute. Products will appear here only after their supporting information is approved.</p>
+            </div>
+          )}
         </div>
       </section>
     </>

@@ -14,4 +14,4 @@ for (const [id, asset] of Object.entries(manifest)) {
   }
 }
 
-console.log(`PASS: ${Object.keys(manifest).length} public assets are approved for the V0.2 preview build.`)
+console.log(`PASS: ${Object.keys(manifest).length} public assets are approved for the preview build.`)
