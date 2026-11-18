@@ -34,6 +34,8 @@
 
 咨询页图片统一在 `config/assets.json` 管理：Banner 使用 `contact.banner`，工厂图使用 `contact.factory-1` 至 `contact.factory-3`，爪子装饰使用 `contact.paw-envelope`、`contact.paw-decoration`、`contact.paw-stamp`。替换真实图片时只更新这些稳定 ID 的 `src`、尺寸、alt、`derivedFrom`、SHA-256 和权利状态。
 
+咨询页当前固定为三个模块：Our Story（文字叠加在 `contact.banner` 左侧留白区）、Our Factory（标题图标、右侧爪印及三张工厂预览）、Contact Us（渠道图标、标签和值同一行并由竖线分隔、右侧信封与印章装饰）。模块标题图标使用 `contact.icon.story`、`contact.icon.factory`、`contact.icon.contact`，联系方式图标使用 `contact.icon.email`、`contact.icon.phone`、`contact.icon.wechat`、`contact.icon.whatsapp`、`contact.icon.address`。
+
 ## 本轮图片位置
 
 - 原始归档：`assets/originals/2026-11-18/products/`，保留 1 张产品页参考图、1 张 Banner PNG 和 4 张产品占位 PNG。

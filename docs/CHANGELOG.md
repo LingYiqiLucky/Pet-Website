@@ -127,3 +127,10 @@
 - Updated Products page category labels to the confirmed five display names; Daily Essentials is an explicit empty preview state until products are verified.
 - Adjusted product cards to contain images without cropping and gave the product-name/details area the warm cream panel treatment.
 
+## 2026-11-18 — Contact page three-section refresh
+
+- Rebuilt Contact as three focused modules: Our Story, Our Factory, and Contact Us.
+- Replaced the story banner and contact decorations with the user-provided assets, and added section/contact-channel icons.
+- Kept all business contact values as explicit unverified placeholders; no form or direct contact links were enabled.
+- Removed “Browse previews” and the decorative heart from the Products banner area.
+

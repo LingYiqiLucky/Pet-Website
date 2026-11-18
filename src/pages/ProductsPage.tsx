@@ -35,7 +35,6 @@ export function ProductsPage() {
             </div>
           </div>
           <div className="filter-shell">
-            <p className="filter-label">Browse previews</p>
             <div className="filter-bar" aria-label="Filter product previews">
             {productPageFilters.map((filter) => (
               <button
@@ -55,7 +54,6 @@ export function ProductsPage() {
             <div className="products-banner-copy">
               <h2><span>Original ideas for</span><span>everyday pet life</span></h2>
               <img className="products-banner-wave" src={assets.heroTitleWave.src} width={assets.heroTitleWave.width} height={assets.heroTitleWave.height} alt="" aria-hidden="true" />
-              <img className="products-banner-heart" src={assets.heroTitleHeart.src} width={assets.heroTitleHeart.width} height={assets.heroTitleHeart.height} alt="" aria-hidden="true" />
             </div>
           </div>
           <div className="catalog-summary">

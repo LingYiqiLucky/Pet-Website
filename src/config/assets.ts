@@ -78,4 +78,16 @@ export const assets = {
     paw: manifest['contact.paw-decoration'].src,
     stamp: manifest['contact.paw-stamp'].src,
   },
+  contactSectionIcons: {
+    story: manifest['contact.icon.story'].src,
+    factory: manifest['contact.icon.factory'].src,
+    contact: manifest['contact.icon.contact'].src,
+  },
+  contactChannelIcons: {
+    email: manifest['contact.icon.email'].src,
+    phone: manifest['contact.icon.phone'].src,
+    wechat: manifest['contact.icon.wechat'].src,
+    whatsapp: manifest['contact.icon.whatsapp'].src,
+    address: manifest['contact.icon.address'].src,
+  },
 } as const
