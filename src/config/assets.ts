@@ -21,6 +21,12 @@ export const assets = {
     alt: manifest['home.story'].alt,
     variants: manifest['home.story'].variants,
   },
+  introductionIllustration: {
+    src: manifest['home.introduction'].src,
+    width: manifest['home.introduction'].width,
+    height: manifest['home.introduction'].height,
+    alt: manifest['home.introduction'].alt,
+  },
   categoryIcons: {
     toys: manifest['categories.pet-toys'].src,
     feeding: manifest['categories.feeding'].src,

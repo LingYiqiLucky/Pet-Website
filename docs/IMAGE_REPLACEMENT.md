@@ -16,6 +16,7 @@
 |---|---|---|---|
 | 首页 Hero | `public/assets/home/hero/` | 1774×887，约 2:1；同时准备 1200px WebP | `home.hero` |
 | 首页故事图 | `public/assets/home/story/` | 1774×887；同时准备 1200px WebP | `home.story` |
+| 首页品牌介绍右图 | `public/assets/home/introduction/` | 建议至少 1200px，当前使用 1200×1096；组件内按 4:3 留白完整展示 | `home.introduction` |
 | 产品页 Banner | `public/assets/products/banner/` | 2172×724，3:1 | `products.banner.toys` |
 | 四张产品分类图 | `public/assets/products/items/` | 当前 330×238，保持统一比例 | `products.pet-toys` 等四项 |
 | 咨询页 Story Banner | `public/assets/contact/banner/` | 1920×640，3:1 | `contact.banner` |

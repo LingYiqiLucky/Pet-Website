@@ -142,3 +142,9 @@
 - Renamed product image files and stable asset IDs by business category, removed superseded public assets and archived sources, and documented the exact image-replacement workflow in `docs/IMAGE_REPLACEMENT.md`.
 - Applied Context7 guidance: unavailable values are conditionally omitted, decorative images keep empty alt text, and meaningful product images use descriptive alt text and fixed dimensions.
 
+## 2026-11-18 — Home introduction illustration
+
+- Replaced the home introduction image with the user-provided white-dog-and-flower illustration.
+- Archived the original JPEG and published a stripped, resized high-quality WebP through the stable `home.introduction` asset ID.
+- Added the exact future replacement path and dimensions to `docs/IMAGE_REPLACEMENT.md`.
+

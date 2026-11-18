@@ -120,6 +120,20 @@
       }
     ]
   },
+  "home.introduction": {
+    "src": "/assets/home/introduction/bobo-with-flower.webp",
+    "source": "public/assets/home/introduction/bobo-with-flower.webp",
+    "derivedFrom": "assets/originals/2026-11-18/home-introduction/bobo-with-flower.jpg",
+    "width": 1200,
+    "height": 1096,
+    "alt": "Illustration of a cheerful white dog sitting beside a yellow flower",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "0a06358c5d6ca18e0f1bbc85cb8e47d34055dc888a44a1cbf9f66b300cb9e0f8",
+    "bytes": 62338,
+    "variants": []
+  },
   "home.hero.title-wave": {
     "src": "/assets/home/hero/hero-title-wave.svg",
     "source": "public/assets/home/hero/hero-title-wave.svg",

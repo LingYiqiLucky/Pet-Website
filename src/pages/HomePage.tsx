@@ -41,7 +41,7 @@ export function HomePage() {
             <h2>{homeContent.introduction.title}</h2>
             <p className="lead">{homeContent.introduction.description}</p>
           </div>
-          <img className="intro-image" src={assets.storyIllustration.src} width={assets.storyIllustration.width} height={assets.storyIllustration.height} alt={assets.storyIllustration.alt} loading="lazy" />
+          <img className="intro-image" src={assets.introductionIllustration.src} width={assets.introductionIllustration.width} height={assets.introductionIllustration.height} alt={assets.introductionIllustration.alt} loading="lazy" />
         </div>
       </section>
 
