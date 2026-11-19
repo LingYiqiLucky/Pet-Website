@@ -784,11 +784,11 @@ p {
 }
 .products-masthead-wave {
   position: absolute;
-  right: 3.5rem;
-  bottom: 0.05rem;
+  right: auto;
+  bottom: -0.28rem;
   left: 0.25rem;
-  width: calc(100% - 3.75rem);
-  height: auto;
+  width: min(68%, 17rem);
+  height: 0.72rem;
 }
 .products-masthead-heart {
   position: absolute;
@@ -1015,6 +1015,12 @@ p {
 }
 .contact-story-copy .contact-heading-lockup h1::after {
   display: none;
+}
+.contact-story-copy .contact-heading-lockup > img {
+  flex-basis: 7rem;
+  width: 7rem;
+  height: 7rem;
+  margin-top: 0.7rem;
 }
 .contact-heading-lockup h2::after {
   bottom: -0.55rem;
@@ -1543,6 +1549,12 @@ p {
     flex-basis: 4.25rem;
     width: 4.25rem;
     height: 4.25rem;
+  }
+  .contact-story-copy .contact-heading-lockup > img {
+    flex-basis: 5rem;
+    width: 5rem;
+    height: 5rem;
+    margin-top: 0.45rem;
   }
   .contact-heading-lockup h1,
   .contact-heading-lockup h2 {
