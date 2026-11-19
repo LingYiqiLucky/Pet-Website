@@ -13,6 +13,7 @@ export interface Product {
   attributes: ProductAttribute[]
   summary: string
   price?: string
+  displayCategory?: string
   specs: ProductSpec[]
   imageAssetId: 'products.pet-toys' | 'products.feeding-hydration' | 'products.beds-comfort' | 'products.collars-apparel'
 }
@@ -85,14 +86,15 @@ export const products: Product[] = [
     imageAssetId: 'products.collars-apparel',
   },
   ...([
-    { category: 'feeding', label: 'Feeding Product', imageAssetId: 'products.feeding-hydration' },
-    { category: 'living', label: 'Beds & Comfort Product', imageAssetId: 'products.beds-comfort' },
-    { category: 'accessories', label: 'Collars & Apparel Product', imageAssetId: 'products.collars-apparel' },
-    { category: 'daily-essentials', label: 'Daily Essentials Product', imageAssetId: 'products.collars-apparel' },
-  ] as const).flatMap(({ category, label, imageAssetId }) => Array.from({ length: 4 }, (_, index) => ({
+    { category: 'feeding', displayCategory: 'Feeding & Hydration', label: 'Feeding Product', imageAssetId: 'products.feeding-hydration' },
+    { category: 'living', displayCategory: 'Beds & Comfort', label: 'Beds & Comfort Product', imageAssetId: 'products.beds-comfort' },
+    { category: 'accessories', displayCategory: 'Collars & Apparel', label: 'Collars & Apparel Product', imageAssetId: 'products.collars-apparel' },
+    { category: 'daily-essentials', displayCategory: 'Daily Essentials', label: 'Daily Essentials Product', imageAssetId: 'products.collars-apparel' },
+  ] as const).flatMap(({ category, displayCategory, label, imageAssetId }) => Array.from({ length: 4 }, (_, index) => ({
     slug: `${category}-product-${index + 1}`,
     name: `${label} ${String(index + 1).padStart(2, '0')}`,
     category,
+    displayCategory,
     attributes: [],
     summary: '',
     specs: [],

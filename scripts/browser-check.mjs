@@ -44,6 +44,13 @@ try {
   assert.equal(await page.locator('.products-banner > img').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'product banner should load')
   assert.equal(await page.locator('.product-card-media img').evaluateAll((images) => images.every((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0)), true, 'product images should load')
   assert.equal(await page.locator('.filter-button.active').textContent(), 'Pet Toys')
+  const categoryCounts = { toys: 4, feeding: 4, living: 4, accessories: 4, 'daily-essentials': 4 }
+  for (const [category, expectedCount] of Object.entries(categoryCounts)) {
+    await page.goto(`${baseUrl}/products?category=${category}`, { waitUntil: 'domcontentloaded' })
+    assert.equal(await page.locator('.product-card').count(), expectedCount, `${category} should match its four product slots`)
+  }
+  await page.goto(`${baseUrl}/products`, { waitUntil: 'domcontentloaded' })
+  assert.equal(await page.locator('.product-card').count(), 20, 'All should contain the complete set of category products')
 
   await page.goto(`${baseUrl}/contact`, { waitUntil: 'domcontentloaded' })
   assert.equal(await page.locator('form').count(), 0, 'contact page should not include a submission form')
