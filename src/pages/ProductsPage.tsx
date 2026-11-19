@@ -13,11 +13,10 @@ export function ProductsPage() {
   const activeFilter = productPageFilters.find((filter) => (
     (filter.kind === 'category' && filter.id === requestedCategory)
   )) ?? sustainabilityFilter ?? productPageFilters[0]
-  const visibleProducts = useMemo(() => activeFilter.kind === 'empty' ? [] : getProductsForFilter(activeFilter as (typeof productFilters)[number]), [activeFilter])
+  const visibleProducts = useMemo(() => getProductsForFilter(activeFilter as (typeof productFilters)[number]), [activeFilter])
 
   const selectFilter = (filter: (typeof productPageFilters)[number]) => {
     if (filter.kind === 'category') setSearchParams({ category: filter.id })
-    else if (filter.kind === 'empty') setSearchParams({ category: filter.id })
     else setSearchParams({})
   }
 
@@ -59,7 +58,7 @@ export function ProductsPage() {
           <div className="product-grid">
             {visibleProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>
-          {((activeFilter.kind === 'empty' || activeFilter.kind === 'attribute') && visibleProducts.length === 0) && (
+          {(activeFilter.kind === 'attribute' && visibleProducts.length === 0) && (
             <div className="catalog-empty" role="status"><h2>No products in this collection yet</h2></div>
           )}
         </div>

@@ -1,4 +1,4 @@
-export type ProductCategory = 'toys' | 'feeding' | 'living' | 'accessories'
+export type ProductCategory = 'toys' | 'feeding' | 'living' | 'accessories' | 'daily-essentials'
 export type ProductAttribute = 'sustainable-choice'
 
 export interface ProductSpec {
@@ -23,6 +23,7 @@ export const categories = [
   { id: 'feeding', label: 'Feeding', shortLabel: 'Feeding', kind: 'category' },
   { id: 'living', label: 'Pet Living', shortLabel: 'Living', kind: 'category' },
   { id: 'accessories', label: 'Accessories', shortLabel: 'Accessories', kind: 'category' },
+  { id: 'daily-essentials', label: 'Daily Essentials', shortLabel: 'Daily Essentials', kind: 'category' },
 ] as const
 
 export const productPageFilters = [
@@ -31,7 +32,7 @@ export const productPageFilters = [
   { id: 'feeding', label: 'Feeding & Hydration', shortLabel: 'Feeding & Hydration', kind: 'category' },
   { id: 'living', label: 'Beds & Comfort', shortLabel: 'Beds & Comfort', kind: 'category' },
   { id: 'accessories', label: 'Collars & Apparel', shortLabel: 'Collars & Apparel', kind: 'category' },
-  { id: 'daily-essentials', label: 'Daily Essentials', shortLabel: 'Daily Essentials', kind: 'empty' },
+  { id: 'daily-essentials', label: 'Daily Essentials', shortLabel: 'Daily Essentials', kind: 'category' },
 ] as const
 
 export const productFilters = [
@@ -40,7 +41,7 @@ export const productFilters = [
 ] as const
 
 export type ProductFilter = (typeof productFilters)[number]
-export const homeCategoryEntrypoints = productFilters.filter((filter) => filter.kind !== 'all')
+export const homeCategoryEntrypoints = productFilters.filter((filter) => filter.kind !== 'all' && filter.id !== 'daily-essentials')
 
 export const products: Product[] = [
   {
@@ -83,6 +84,20 @@ export const products: Product[] = [
     specs: [],
     imageAssetId: 'products.collars-apparel',
   },
+  ...([
+    { category: 'feeding', label: 'Feeding Product', imageAssetId: 'products.feeding-hydration' },
+    { category: 'living', label: 'Beds & Comfort Product', imageAssetId: 'products.beds-comfort' },
+    { category: 'accessories', label: 'Collars & Apparel Product', imageAssetId: 'products.collars-apparel' },
+    { category: 'daily-essentials', label: 'Daily Essentials Product', imageAssetId: 'products.collars-apparel' },
+  ] as const).flatMap(({ category, label, imageAssetId }) => Array.from({ length: 4 }, (_, index) => ({
+    slug: `${category}-product-${index + 1}`,
+    name: `${label} ${String(index + 1).padStart(2, '0')}`,
+    category,
+    attributes: [],
+    summary: '',
+    specs: [],
+    imageAssetId,
+  }))),
 ]
 
 export const featuredProducts: Product[] = [

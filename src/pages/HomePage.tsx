@@ -46,7 +46,7 @@ export function HomePage() {
 
       <section className="section categories-section" aria-labelledby="categories-title">
         <div className="container">
-          <SectionHeading eyebrow="Browse by category" title="Made for everyday pet life" description="Explore the product directions prepared for BOBOTale's first confirmed collection." />
+          <SectionHeading title="Made for everyday pet life" description="Explore the product directions prepared for BOBOTale's first confirmed collection." />
           <div className="category-grid" aria-label="Product categories and attributes">
             {homeCategoryEntrypoints.map((entry) => (
               <Link
@@ -81,7 +81,7 @@ export function HomePage() {
 
       <section className="section featured-section">
         <div className="container">
-          <SectionHeading eyebrow="Collection" title="Featured Collection" description="Explore BOBOTale product directions for everyday pet life." />
+          <SectionHeading title="Featured Collection" description="Explore BOBOTale product directions for everyday pet life." />
           <div className="product-grid">
             {featuredProducts.map((product) => <ProductCard key={product.slug} product={product} />)}
           </div>

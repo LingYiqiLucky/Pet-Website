@@ -160,3 +160,9 @@
 - Unified small section labels with the orange, handwritten-style Our Story treatment used on the home page.
 - Shortened the Our Factory and Contact Us underline ornaments and aligned them to the left edge of their headings.
 
+## 2026-11-19 — Product slots and homepage heading cleanup
+
+- Removed the “Browse by category” and “Collection” kicker labels while keeping both homepage modules and their content.
+- Added four editable product slots for each Products page category, using existing category imagery until real product photos are supplied.
+- Enlarged the Our Factory and Contact Us underline ornaments while retaining left alignment.
+
