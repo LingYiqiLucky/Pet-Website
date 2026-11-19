@@ -999,29 +999,22 @@ p {
   background: url("/assets/home/hero/hero-title-wave.svg") left center / 100% 100% no-repeat;
 }
 .contact-story-copy .contact-heading-lockup {
-  position: relative;
-  padding-bottom: 1rem;
-}
-.contact-story-copy .contact-heading-lockup::after {
-  content: "";
-  position: absolute;
-  bottom: -0.1rem;
-  left: 1.25rem;
-  width: calc(100% + 1.25rem);
-  height: clamp(1.15rem, 1.7vw, 1.6rem);
-  background: url("/assets/home/hero/hero-title-wave.svg") left center / 100% 100% no-repeat;
-}
-.contact-story-copy .contact-heading-lockup h1 {
+  align-items: center;
   padding-bottom: 0;
 }
+.contact-story-copy .contact-heading-lockup h1 {
+  padding-bottom: 1rem;
+}
 .contact-story-copy .contact-heading-lockup h1::after {
-  display: none;
+  bottom: -0.15rem;
+  left: 0;
+  width: calc(100% + 1rem);
 }
 .contact-story-copy .contact-heading-lockup > img {
   flex-basis: 7rem;
   width: 7rem;
   height: 7rem;
-  margin-top: 0.7rem;
+  margin-top: 0;
 }
 .contact-heading-lockup h2::after {
   bottom: -0.55rem;
@@ -1571,9 +1564,8 @@ p {
   .contact-info-grid .contact-heading-lockup h2::after {
     width: 7rem;
   }
-  .contact-story-copy .contact-heading-lockup::after {
-    left: 0.75rem;
-    width: calc(100% + 0.35rem);
+  .contact-story-copy .contact-heading-lockup h1::after {
+    width: calc(100% + 0.5rem);
     height: 0.9rem;
   }
   .contact-heading-lockup h2::after {
