@@ -176,4 +176,5 @@
 - Applied Context7-guided React/TypeScript cleanup: removed an unnecessary memoization around static product filtering and kept data, configuration, components and styles separated.
 - Formatted source files and CSS with the checked-in Prettier configuration, and added concise Chinese comments at shared mapping, layout and data boundaries.
 - Added `docs/MAINTAINER_GUIDE.md` with directory responsibilities, safe edit order, validation commands and current page boundaries.
+- Added `docs/REPOSITORY_WORKFLOW.md` with the complete local repository workflow for the next maintainer.
 

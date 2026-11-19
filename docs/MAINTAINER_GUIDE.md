@@ -27,3 +27,5 @@
 ## 当前页面边界
 
 网站只有 Home、Products、Contact 三个主页面，不包含购物车、支付、账户或表单后端。`/products/:slug` 是历史详情路由，目前重定向到 Products；原详情组件曾位于 `src/pages/ProductDetailPage.tsx`。
+
+更完整的分支、提交、推送、合并、冲突处理和恢复命令见 [REPOSITORY_WORKFLOW.md](REPOSITORY_WORKFLOW.md)。

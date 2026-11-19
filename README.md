@@ -55,6 +55,7 @@ npm run preview
 - `docs/`: product, content, design, asset, development and deployment documentation.
 - `scripts/`: asset integrity, build gate and browser behavior checks.
 - `.prettierrc.json`: shared formatting rules; handoff and maintenance instructions are in `docs/MAINTAINER_GUIDE.md`.
+- `docs/REPOSITORY_WORKFLOW.md`: local development, branch management, validation, commit, push, merge and recovery commands.
 
 ## Content status
 
