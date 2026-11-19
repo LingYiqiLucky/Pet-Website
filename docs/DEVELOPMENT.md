@@ -1,6 +1,6 @@
-# 开发环境与工作流
+# 开发环境与工作流（V0.5 Demo）
 
-V0.2 使用 Node v24.22.1、npm 11.9.0、React 19.3、TypeScript 6.0、Vite 8.3 与 React Router 8.5。Vite 8 官方要求 Node 20.19+ 或 22.12+；当前环境满足。TypeScript 采用 6.0，因为当前 `typescript-eslint` 稳定版的 peer range 尚未覆盖 TypeScript 7，不使用强制安装绕过兼容性检查。
+V0.5 Demo 使用 Node v24.22.1、npm 11.9.0、React 19.3、TypeScript 6.0、Vite 8.3 与 React Router 8.5。Vite 8 官方要求 Node 20.19+ 或 22.12+；当前环境满足。TypeScript 采用 6.0，因为当前 `typescript-eslint` 稳定版的 peer range 尚未覆盖 TypeScript 7，不使用强制安装绕过兼容性检查。
 
 ```bash
 npm ci                 # 按 package-lock.json 安装

@@ -1,5 +1,14 @@
 # Changelog
 
+## V0.5 Demo — 2026-11-19
+
+- 固化三页展示站 Demo：Home、Products、Contact，网站仅用于展示产品、工厂与联系方式，不包含购物车、支付或提交表单。
+- 完成产品页标题与装饰线的响应式适配，确保桌面端与 iPad 断点下装饰线跟随小标题宽度。
+- 完成咨询页 Our Story 标题锁定：书本图标与标题水平对齐，橙色装饰线仅位于标题下方。
+- 页脚保留 Business Email 与 Company Address 的可编辑占位字段，真实联系方式仍由 `src/config/site.ts` 维护。
+- 更新浏览器回归断言、Vite 本地预览说明和 Sites 受控预览流程；未恢复 Netlify 部署。
+- `typecheck`、`lint`、`build`、`test:browser` 通过，提交为 Demo V0.5 基线。
+
 ## 三页展示站规划 — 2026-11-18
 
 - 基于合并版本 `68d3651` 建立 `feature/v0.4-showcase` 开发分支。
