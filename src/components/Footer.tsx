@@ -11,8 +11,18 @@ export function Footer() {
         </div>
         <div>
           <p className="footer-heading">Contact</p>
-          <p>Business Email: {siteConfig.businessEmail ?? ""}</p>
-          <p>Company Address: {siteConfig.companyAddress ?? ""}</p>
+          <p>
+            Business Email:{" "}
+            <span className="footer-contact-value">
+              {siteConfig.businessEmail ?? "[Add business email]"}
+            </span>
+          </p>
+          <p>
+            Company Address:{" "}
+            <span className="footer-contact-value">
+              {siteConfig.companyAddress ?? "[Add company address]"}
+            </span>
+          </p>
         </div>
         <nav className="footer-nav" aria-label="Footer navigation">
           {siteConfig.navigation.map((item) => (

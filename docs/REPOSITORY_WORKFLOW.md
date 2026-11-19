@@ -38,6 +38,18 @@ npm run dev
 
 默认地址为 `http://localhost:5173/`。产品、联系方式和图片的修改入口见 [MAINTAINER_GUIDE.md](MAINTAINER_GUIDE.md) 与 [IMAGE_REPLACEMENT.md](IMAGE_REPLACEMENT.md)。
 
+### 不要直接用 VS Code Live Server 打开 `index.html`
+
+本项目使用 Vite + React + TypeScript。`index.html` 引用的 `/src/main.tsx` 需要由 Vite 转换，直接用 Live Server 提供静态文件时不会执行这一步，因此页面可能只有空白根节点。
+
+推荐使用：
+
+```bash
+npm run dev
+```
+
+然后打开 `http://localhost:5173/`。如果只需要查看生产构建，可运行 `npm run build && npm run preview`，再打开 Vite 输出的地址。Live Server 仅适合把已经生成的 `dist/` 当作静态目录查看，不适合作为源码开发服务器。
+
 ## 格式化与验收
 
 代码和 CSS 使用仓库根目录的 `.prettierrc.json`：
