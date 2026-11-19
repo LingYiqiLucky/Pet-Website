@@ -27,7 +27,7 @@ for key, asset in manifest.items():
     candidate = (root / 'public' / asset['src'].lstrip('/')).resolve()
     assert candidate.is_relative_to(root / 'public/assets')
     assert candidate.read_bytes() == (root / asset['source']).read_bytes(), key
-    assert asset['approval'] in {'approved-for-v0.2-preview', 'provided-for-v0.3-preview', 'created-for-v0.3-preview'} and asset['publish'] is True
+    assert asset['approval'] in {'approved-for-v0.2-preview', 'provided-for-v0.3-preview', 'created-for-v0.3-preview', 'provided-for-v0.4-preview'} and asset['publish'] is True
     assert asset['rightsStatus'] in {'pending-formal-confirmation', 'project-original-pending-internal-confirmation'}
     assert asset['width'] > 0 and asset['height'] > 0
 assert len(archive_items) == 8

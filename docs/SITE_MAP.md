@@ -1,5 +1,7 @@
 # 页面与导航（V0.2 实现）
 
+2026-11-18 目标结构（待实施）：`/` Home、`/products` Products、`/contact` Contact。咨询页包含 `#our-story`、工厂和联系方式；旧 `/our-story` 将迁移至咨询页对应锚点。产品详情保留为下级页面，404 保留。主导航仅三项；无提交表单。以下为历史实现，迁移步骤见 [SHOWCASE_PLAN.md](SHOWCASE_PLAN.md)。
+
 | 页面 | URL | 状态与主要去向 |
 |---|---|---|
 | Home | `/` | 已实现；Products、Our Story、Contact |

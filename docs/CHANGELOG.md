@@ -1,5 +1,34 @@
 # Changelog
 
+## 三页展示站规划 — 2026-11-18
+
+- 基于合并版本 `68d3651` 建立 `feature/v0.4-showcase` 开发分支。
+- 明确首页、产品页、咨询页结构，以及产品/工厂展示和外部联系业务模式；取消购物与提交表单范围，停止后续 Netlify 部署流程。
+- 登记效果图内容仅为占位、真实图片待提供，补充开发步骤、素材替换流程和替代托管候选。
+- 本轮仅调整文档，页面尚未实施，未部署。
+
+## 三页导航开始实施 — 2026-11-18
+
+- 共享页头和页脚导航调整为 Home、Products、Contact。
+- 保留旧 Our Story 路由供迁移期间访问；咨询页整合完成前不删除旧页面。
+
+## 产品页第一版 — 2026-11-18
+
+- 接入用户提供的产品页 Banner 与四张产品图占位，生成压缩 WebP 并按 banner/items 目录分类。
+- 产品页加入 Banner、分类筛选和图片产品卡；产品名称及业务数据继续使用明确的 Preview 占位。
+- 原始 PNG、发布文件、SHA-256、尺寸和替换关系已更新到资产清单及运行时映射。
+
+## 效果图使用边界补充 — 2026-11-18
+
+- 明确产品页和咨询页效果图仅用于整体结构、信息层次和视觉方向参考；字号、图片尺寸、比例、间距、断点和交互继续遵循现有设计系统与统一响应式规范。
+
+## 咨询页第一版 — 2026-11-18
+
+- 完成咨询页的故事、工厂和联系方式模块，移除站内表单与提交按钮。
+- 接入用户提供的 Banner、三张工厂图和三张爪子装饰；装饰图已输出透明 WebP。
+- 联系方式集中保留在 `src/config/site.ts`，当前值为待确认占位；未启用示例联系方式。
+- 删除未被当前资源映射或页面引用的旧 `public/assets/brand/logo.png` 发布副本；归档源文件未删除。
+
 ## 分类入口分隔线细化 — 2026-11-14
 
 - 移除五分类入口贯穿整行的上下边框，改为相邻图标入口之间的短竖分隔线；图标、文字、背景、跳转逻辑及其他首页模块保持不变。
@@ -92,3 +121,60 @@
 - 建立 4 个稳定资源 ID，复制候选网页素材，均待审核发布。
 - 核对参考站首页信息组织及 Vite 官方构建说明。
 - 未创建正式页面、安装依赖、构建或部署；网站主页预想.psd 已由用户手动删除，不纳入项目。
+## 2026-11-18 — Products page visual refinement
+
+- Replaced the Products banner image with the user-provided Pet Toys banner and kept its heading, subtitle, yellow underline, and heart as separate HTML/assets.
+- Updated Products page category labels to the confirmed five display names; Daily Essentials is an explicit empty preview state until products are verified.
+- Adjusted product cards to contain images without cropping and gave the product-name/details area the warm cream panel treatment.
+
+## 2026-11-18 — Contact page three-section refresh
+
+- Rebuilt Contact as three focused modules: Our Story, Our Factory, and Contact Us.
+- Replaced the story banner and contact decorations with the user-provided assets, and added section/contact-channel icons.
+- Kept all business contact values as explicit unverified placeholders; no form or direct contact links were enabled.
+- Removed “Browse previews” and the decorative heart from the Products banner area.
+
+## 2026-11-18 — Site-wide content and asset cleanup
+
+- Positioned the Our Story underline from the complete icon/title lockup, fixing the persistent right offset at its source.
+- Removed visible placeholder, preview, pending-contact and unconfirmed-specification copy from the active three-page experience.
+- Redirected legacy story and product-detail URLs to the active Contact and Products pages and removed their unused page components.
+- Renamed product image files and stable asset IDs by business category, removed superseded public assets and archived sources, and documented the exact image-replacement workflow in `docs/IMAGE_REPLACEMENT.md`.
+- Applied Context7 guidance: unavailable values are conditionally omitted, decorative images keep empty alt text, and meaningful product images use descriptive alt text and fixed dimensions.
+
+## 2026-11-18 — Home introduction illustration
+
+- Replaced the home introduction image with the user-provided white-dog-and-flower illustration.
+- Archived the original JPEG and published a stripped, resized high-quality WebP through the stable `home.introduction` asset ID.
+- Added the exact future replacement path and dimensions to `docs/IMAGE_REPLACEMENT.md`.
+
+## 2026-11-18 — Product and contact content refinement
+
+- Removed both Our Story buttons from the home page without changing the story module itself.
+- Removed the Products banner underline, added supporting copy, and converted the four reference cards to named products with the prices shown in the supplied design reference.
+- Restored the five Contact Us channel rows, icons, dividers and decorative artwork while leaving unconfirmed values empty.
+- Shifted the Contact Our Story underline to the right and documented the evidence-based product addition workflow.
+
+## 2026-11-19 — Section kicker and contact underline refinement
+
+- Unified small section labels with the orange, handwritten-style Our Story treatment used on the home page.
+- Shortened the Our Factory and Contact Us underline ornaments and aligned them to the left edge of their headings.
+
+## 2026-11-19 — Product slots and homepage heading cleanup
+
+- Removed the “Browse by category” and “Collection” kicker labels while keeping both homepage modules and their content.
+- Added four editable product slots for each Products page category, using existing category imagery until real product photos are supplied.
+- Enlarged the Our Factory and Contact Us underline ornaments while retaining left alignment.
+
+## 2026-11-19 — Footer contact labels restored
+
+- Restored the footer Contact column and its Business Email / Company Address labels while keeping unknown values empty.
+- Confirmed the legacy Product Detail component was `src/pages/ProductDetailPage.tsx` in V0.2 commit `30f0c96`; the current showcase intentionally redirects `/products/:slug` to `/products`.
+
+## 2026-11-19 — Codebase handoff cleanup
+
+- Applied Context7-guided React/TypeScript cleanup: removed an unnecessary memoization around static product filtering and kept data, configuration, components and styles separated.
+- Formatted source files and CSS with the checked-in Prettier configuration, and added concise Chinese comments at shared mapping, layout and data boundaries.
+- Added `docs/MAINTAINER_GUIDE.md` with directory responsibilities, safe edit order, validation commands and current page boundaries.
+- Added `docs/REPOSITORY_WORKFLOW.md` with the complete local repository workflow for the next maintainer.
+

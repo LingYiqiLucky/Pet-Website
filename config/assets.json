@@ -120,15 +120,18 @@
       }
     ]
   },
-  "our-story.illustration": {
-    "src": "/assets/our-story/sunset-600.webp",
-    "source": "assets/originals/2026-11-14/our-story-sunset-600.webp",
-    "width": 600,
-    "height": 450,
-    "alt": "A small white dog and a pineapple-shaped companion watching a painted sunset in a meadow",
-    "approval": "provided-for-v0.3-preview",
+  "home.introduction": {
+    "src": "/assets/home/introduction/bobo-with-flower.webp",
+    "source": "public/assets/home/introduction/bobo-with-flower.webp",
+    "derivedFrom": "assets/originals/2026-11-18/home-introduction/bobo-with-flower.jpg",
+    "width": 1200,
+    "height": 1096,
+    "alt": "Illustration of a cheerful white dog sitting beside a yellow flower",
+    "approval": "provided-for-v0.4-preview",
     "rightsStatus": "pending-formal-confirmation",
     "publish": true,
+    "sha256": "0a06358c5d6ca18e0f1bbc85cb8e47d34055dc888a44a1cbf9f66b300cb9e0f8",
+    "bytes": 62338,
     "variants": []
   },
   "home.hero.title-wave": {
@@ -163,5 +166,134 @@
     "rightsStatus": "project-original-pending-internal-confirmation",
     "publish": true,
     "variants": []
+  },
+  "products.banner.toys": {
+    "src": "/assets/products/banner/product-banner-toys.webp",
+    "source": "public/assets/products/banner/product-banner-toys.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/product-banner-toys.webp",
+    "width": 2172,
+    "height": 724,
+    "alt": "Pet Toys product banner with pineapple, rope ball and plush bone",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "8ee156a170d63e22532a5438defc784ea925857c80c1048b2fd9c6d6fb601fe8",
+    "bytes": 104114,
+    "variants": []
+  },
+  "products.pet-toys": {
+    "src": "/assets/products/items/pet-toys.webp",
+    "source": "public/assets/products/items/pet-toys.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/pet-toys.png",
+    "width": 330,
+    "height": 238,
+    "alt": "Pet Toys collection image",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "c2bcefdf2a5197b9a82a107bef22020be0284de2694594fcdcdc7c9423b19f70",
+    "bytes": 7190,
+    "variants": []
+  },
+  "products.feeding-hydration": {
+    "src": "/assets/products/items/feeding-hydration.webp",
+    "source": "public/assets/products/items/feeding-hydration.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/feeding-hydration.png",
+    "width": 330,
+    "height": 238,
+    "alt": "Feeding and Hydration collection image",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "240cef69c70049fae815f387bc5e01f0f57b1ec94c410e76e12bf09c160e1ad2",
+    "bytes": 7670,
+    "variants": []
+  },
+  "products.beds-comfort": {
+    "src": "/assets/products/items/beds-comfort.webp",
+    "source": "public/assets/products/items/beds-comfort.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/beds-comfort.png",
+    "width": 330,
+    "height": 238,
+    "alt": "Beds and Comfort collection image",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "c4ce70fc439bf451ad3b79e44c4799fac95ddd9f9a3d7ef2b21b0457177c1a53",
+    "bytes": 6520,
+    "variants": []
+  },
+  "products.collars-apparel": {
+    "src": "/assets/products/items/collars-apparel.webp",
+    "source": "public/assets/products/items/collars-apparel.webp",
+    "derivedFrom": "assets/originals/2026-11-18/products/collars-apparel.png",
+    "width": 330,
+    "height": 238,
+    "alt": "Collars and Apparel collection image",
+    "approval": "provided-for-v0.4-preview",
+    "rightsStatus": "pending-formal-confirmation",
+    "publish": true,
+    "sha256": "c8f4aad3efcebcf47a0cc639165ef9cde4ebfd789c5b75b3495bd3b995f9038e",
+    "bytes": 9384,
+    "variants": []
+  },
+  "contact.banner": {
+    "src": "/assets/contact/banner/contact-banner-1920.webp",
+    "source": "public/assets/contact/banner/contact-banner-1920.webp",
+    "derivedFrom": "assets/originals/2026-11-18/contact-refresh/contact-banner.webp",
+    "width": 1920, "height": 640, "alt": "A cheerful white dog beside pineapple-inspired pet toys in a warm home",
+    "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "7589903e23a5f4dab0dc3d49926246ae92ae7c1061cd88040c34e38da44ebe92", "bytes": 159176, "variants": []
+  },
+  "contact.factory-1": {
+    "src": "/assets/contact/factory/factory-1.webp", "source": "public/assets/contact/factory/factory-1.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-1.png",
+    "width": 342, "height": 232, "alt": "BOBOTale factory exterior", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "30058ce3cf29041a737bb9b1c732e77a9b4548c41f1496fff8267b97445fdb60", "bytes": 13426, "variants": []
+  },
+  "contact.factory-2": {
+    "src": "/assets/contact/factory/factory-2.webp", "source": "public/assets/contact/factory/factory-2.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-2.png",
+    "width": 312, "height": 232, "alt": "Pet product manufacturing equipment", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "326472eb5eb2370a5200a976c0367ee858808fae578ba2ddeb9a7cf05cc356a8", "bytes": 16508, "variants": []
+  },
+  "contact.factory-3": {
+    "src": "/assets/contact/factory/factory-3.webp", "source": "public/assets/contact/factory/factory-3.webp", "derivedFrom": "assets/originals/2026-11-18/contact/factory-3.png",
+    "width": 307, "height": 226, "alt": "Warehouse shelving with packaged goods", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "543b2bcb4097a0b6d137cfa894d47da87f5b544f7df1b205b5fdabdd65984591", "bytes": 20154, "variants": []
+  },
+  "contact.paw-envelope": {
+    "src": "/assets/contact/decorations/paw-envelope-refresh.webp", "source": "public/assets/contact/decorations/paw-envelope-refresh.webp", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/paw-envelope.webp",
+    "width": 364, "height": 234, "alt": "Paw envelope decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "836dc82e0f746e0308116e2ed17749c4684972727440fa8350954ec488d3e76a", "bytes": 16024, "variants": []
+  },
+  "contact.paw-decoration": {
+    "src": "/assets/contact/decorations/paw-decoration-refresh.png", "source": "public/assets/contact/decorations/paw-decoration-refresh.png", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/paw-decoration.png",
+    "width": 160, "height": 160, "alt": "Paw print decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "c1c04b92e00fcad461df4d26986fec890156992a308859b4519a84e0cc7ddc6e", "bytes": 19636, "variants": []
+  },
+  "contact.paw-stamp": {
+    "src": "/assets/contact/decorations/paw-stamp-refresh.webp", "source": "public/assets/contact/decorations/paw-stamp-refresh.webp", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/paw-stamp.webp",
+    "width": 237, "height": 111, "alt": "Paw stamp decoration", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "b5f0899b50e392bf7caefb46c4db86287ed22124fa64a5e31c7d5abbb458c42f", "bytes": 11586, "variants": []
+  },
+  "contact.icon.story": {
+    "src": "/assets/contact/icons/our-story.webp", "source": "public/assets/contact/icons/our-story.webp", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/our-story.webp",
+    "width": 812, "height": 552, "alt": "Our Story book icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "c214b90ab72586ea369a8a03dea577a1c9d1233063ccbe9c75ccef81ca424f43", "bytes": 36894, "variants": []
+  },
+  "contact.icon.factory": {
+    "src": "/assets/contact/icons/our-factory.webp", "source": "public/assets/contact/icons/our-factory.webp", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/our-factory.webp",
+    "width": 920, "height": 636, "alt": "Our Factory icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "8312034d37bb5495af4d5f661c09ef69b8d64bd942dc8062a93981114ca911de", "bytes": 40076, "variants": []
+  },
+  "contact.icon.contact": {
+    "src": "/assets/contact/icons/contact-us.webp", "source": "public/assets/contact/icons/contact-us.webp", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/contact-us.webp",
+    "width": 698, "height": 582, "alt": "Contact Us envelope icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true,
+    "sha256": "50f721362ca65075961abdb8bee784f970f3b519388e8aa9b19b772a683ea8e8", "bytes": 23962, "variants": []
+  },
+  "contact.icon.email": { "src": "/assets/contact/icons/email.svg", "source": "public/assets/contact/icons/email.svg", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/email.svg", "width": 48, "height": 48, "alt": "Email icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true, "sha256": "0f8084555317b5bb6d12ccdec672a7382058f9e79e2f3e91fa08d244e10fa8bf", "bytes": 308, "variants": [] },
+  "contact.icon.phone": { "src": "/assets/contact/icons/phone.svg", "source": "public/assets/contact/icons/phone.svg", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/phone.svg", "width": 48, "height": 48, "alt": "Phone icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true, "sha256": "99cea3e4d18b6e52d85a9340b93588e176478e9c32ecda25fbc263a520bbbaf5", "bytes": 427, "variants": [] },
+  "contact.icon.wechat": { "src": "/assets/contact/icons/wechat.svg", "source": "public/assets/contact/icons/wechat.svg", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/wechat.svg", "width": 48, "height": 48, "alt": "WeChat icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true, "sha256": "6942b6e45772689aa3d0e3492228bbc26add71363d8a01f35c8001b3811b08b2", "bytes": 988, "variants": [] },
+  "contact.icon.whatsapp": { "src": "/assets/contact/icons/whatsapp.svg", "source": "public/assets/contact/icons/whatsapp.svg", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/whatsapp.svg", "width": 48, "height": 48, "alt": "WhatsApp icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true, "sha256": "265664baf1500eb5dbd01059ae77df9dc525ca757ac95c6251116d7df8f3fb07", "bytes": 713, "variants": [] },
+  "contact.icon.address": { "src": "/assets/contact/icons/address.svg", "source": "public/assets/contact/icons/address.svg", "derivedFrom": "assets/originals/2026-11-18/contact-refresh/address.svg", "width": 48, "height": 48, "alt": "Address icon", "approval": "provided-for-v0.4-preview", "rightsStatus": "pending-formal-confirmation", "publish": true, "sha256": "81873842b4e357a49473d739fda7b25fe9cf862f9f5930d6a3868653033ce94b", "bytes": 349, "variants": []
   }
 }
