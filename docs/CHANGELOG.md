@@ -155,3 +155,8 @@
 - Restored the five Contact Us channel rows, icons, dividers and decorative artwork while leaving unconfirmed values empty.
 - Shifted the Contact Our Story underline to the right and documented the evidence-based product addition workflow.
 
+## 2026-11-19 — Section kicker and contact underline refinement
+
+- Unified small section labels with the orange, handwritten-style Our Story treatment used on the home page.
+- Shortened the Our Factory and Contact Us underline ornaments and aligned them to the left edge of their headings.
+

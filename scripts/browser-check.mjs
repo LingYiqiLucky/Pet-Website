@@ -54,6 +54,8 @@ try {
   assert.equal(await page.locator('.contact-envelope').evaluate((image) => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), true, 'contact envelope should load')
   assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => getComputedStyle(heading, '::after').content !== 'none'), true, 'story ornament should be positioned from the full heading lockup')
   assert.equal(await page.locator('.contact-story-copy .contact-heading-lockup').evaluate((heading) => Number.parseFloat(getComputedStyle(heading, '::after').left) > 0), true, 'story ornament should shift to the right')
+  assert.equal(await page.locator('.factory-heading .contact-heading-lockup h2').evaluate((heading) => Number.parseFloat(getComputedStyle(heading, '::after').width) < heading.getBoundingClientRect().width), true, 'factory underline should be shorter than the heading')
+  assert.equal(await page.locator('.contact-info-grid .contact-heading-lockup h2').evaluate((heading) => Number.parseFloat(getComputedStyle(heading, '::after').left) === 0), true, 'contact underline should align to the heading left edge')
   assert.equal(await page.locator('.contact-story-copy h1').evaluate((heading) => getComputedStyle(heading, '::after').display === 'none'), true, 'story ornament should not be positioned from the h1 text')
 
   await page.goto(`${baseUrl}/products/not-a-product`, { waitUntil: 'domcontentloaded' })
