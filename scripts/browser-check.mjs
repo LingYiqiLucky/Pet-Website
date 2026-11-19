@@ -19,6 +19,9 @@ try {
     assert.equal(await page.locator('#primary-navigation a').count(), 3, `${route} should have three primary links`)
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth), true, `${route} should not overflow at desktop width`)
   }
+  assert.equal(await page.locator('.site-footer .footer-heading').textContent(), 'Contact')
+  assert.equal(await page.locator('.site-footer').getByText(/Business Email:/).count(), 1)
+  assert.equal(await page.locator('.site-footer').getByText(/Company Address:/).count(), 1)
 
   await page.goto(`${baseUrl}/our-story`, { waitUntil: 'domcontentloaded' })
   await page.waitForURL(/\/contact#our-story$/)

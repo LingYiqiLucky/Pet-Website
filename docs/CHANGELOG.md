@@ -166,3 +166,8 @@
 - Added four editable product slots for each Products page category, using existing category imagery until real product photos are supplied.
 - Enlarged the Our Factory and Contact Us underline ornaments while retaining left alignment.
 
+## 2026-11-19 — Footer contact labels restored
+
+- Restored the footer Contact column and its Business Email / Company Address labels while keeping unknown values empty.
+- Confirmed the legacy Product Detail component was `src/pages/ProductDetailPage.tsx` in V0.2 commit `30f0c96`; the current showcase intentionally redirects `/products/:slug` to `/products`.
+
