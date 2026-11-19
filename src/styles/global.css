@@ -787,7 +787,8 @@ p {
   right: auto;
   bottom: -0.28rem;
   left: 0.25rem;
-  width: min(82%, 21rem);
+  width: calc(100% - 3.75rem);
+  max-width: none;
   height: 0.72rem;
 }
 .products-masthead-heart {
