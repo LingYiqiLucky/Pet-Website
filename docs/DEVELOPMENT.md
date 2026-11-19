@@ -10,6 +10,7 @@ npm run lint           # ESLint + React Hooks 规则
 npm run test:browser   # 路由、导航、筛选、表单、404、移动端行为
 npm run build          # 素材门禁 + 类型检查 + Vite 静态构建
 npm run preview        # 本地检查 dist；不是生产服务器
+npm_config_cache=/tmp/bobotale-npm-cache npx --yes prettier@3.5.3 --write "src/**/*.{ts,tsx,css}"  # 统一格式
 ```
 
 `test:browser` 使用系统 Chromium 和 `playwright-core`，默认要求 5173 开发服务已运行；可通过 `PREVIEW_URL` 指向其他本地预览地址。测试截图仅写入 `/tmp/bobotale-mobile-preview.png`。

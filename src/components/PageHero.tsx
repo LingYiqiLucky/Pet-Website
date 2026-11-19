@@ -1,7 +1,7 @@
 interface PageHeroProps {
-  eyebrow: string
-  title: string
-  description: string
+  eyebrow: string;
+  title: string;
+  description: string;
 }
 
 export function PageHero({ eyebrow, title, description }: PageHeroProps) {
@@ -13,5 +13,5 @@ export function PageHero({ eyebrow, title, description }: PageHeroProps) {
         <p className="lead">{description}</p>
       </div>
     </section>
-  )
+  );
 }

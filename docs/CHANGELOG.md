@@ -171,3 +171,9 @@
 - Restored the footer Contact column and its Business Email / Company Address labels while keeping unknown values empty.
 - Confirmed the legacy Product Detail component was `src/pages/ProductDetailPage.tsx` in V0.2 commit `30f0c96`; the current showcase intentionally redirects `/products/:slug` to `/products`.
 
+## 2026-11-19 — Codebase handoff cleanup
+
+- Applied Context7-guided React/TypeScript cleanup: removed an unnecessary memoization around static product filtering and kept data, configuration, components and styles separated.
+- Formatted source files and CSS with the checked-in Prettier configuration, and added concise Chinese comments at shared mapping, layout and data boundaries.
+- Added `docs/MAINTAINER_GUIDE.md` with directory responsibilities, safe edit order, validation commands and current page boundaries.
+

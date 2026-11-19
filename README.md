@@ -1,10 +1,10 @@
-# BOBOTale Website V0.3 Preview
+# BOBOTale Website V0.4 Showcase
 
 Current direction (2026-11-18): a three-page product and factory showcase with Home, Products and Contact. Customers contact the business through external channels; no shopping or submission forms. This migration is planned, not implemented yet. Netlify will no longer be used. See [the V0.4 development and image replacement plan](docs/SHOWCASE_PLAN.md).
 
-V0.3 adds the transparent brand logo, refined home layout, responsive design tokens, Lora/DM Sans typography and linked preview cards. V0.2 remains recoverable at `37485107c38c8a08092fb829cded9f32fc26484d` on `baseline/v0.2-2026-11-14`.
+V0.4 adds the three-page showcase structure, responsive design tokens, Lora/DM Sans typography, data-driven product slots and centralized asset mapping. V0.2 remains recoverable at `37485107c38c8a08092fb829cded9f32fc26484d` on `baseline/v0.2-2026-11-14`.
 
-BOBOTale is an English-language brand website for original pet products and accessories. V0.2 provides a runnable, responsive foundation for brand presentation, product catalog maintenance and future business inquiries.
+BOBOTale is an English-language brand website for original pet products and accessories. The current version is a runnable, responsive showcase for brand presentation, product catalog maintenance and external business inquiries.
 
 ## Current implementation
 
@@ -45,7 +45,7 @@ npm run preview
 ## Structure
 
 - `src/components/`: Header, Footer, layout, SEO helper and reusable product/section components.
-- `src/pages/`: Home, Our Story, Products, Product Detail, Contact and Not Found pages.
+- `src/pages/`: Home, Products, Contact and Not Found pages.
 - `src/data/`: maintainable catalog data and types.
 - `src/config/`: site contact values and typed asset access.
 - `src/styles/`: design tokens, responsive layout and component styles.
@@ -54,9 +54,10 @@ npm run preview
 - `assets/originals/`: protected original ZIP and source images; never deployed as the site root.
 - `docs/`: product, content, design, asset, development and deployment documentation.
 - `scripts/`: asset integrity, build gate and browser behavior checks.
+- `.prettierrc.json`: shared formatting rules; handoff and maintenance instructions are in `docs/MAINTAINER_GUIDE.md`.
 
 ## Content status
 
-The supplied logo, text-free Hero banner and story illustration are used in the V0.2 preview without changing their shape, colors or proportions. Their formal commercial rights status remains pending confirmation. Product cards and specifications are intentionally labeled preview content; no item is claimed to be released or available. Business email, company address, full Bobo story, product photography/specifications and a real form endpoint still require brand-owner input.
+The supplied logo, text-free Hero banner, story illustration and current product/category imagery are used for preview without changing their shape, colors or proportions. Their formal commercial rights status remains pending confirmation. Product slots do not claim release, availability or inventory. Business email, company address, full Bobo story, product photography/specifications and a real form endpoint still require brand-owner input.
 
 Development previews are maintained separately from the V0.2 baseline. A localhost URL only works on the machine running Vite; external reviewers need a verified hosted HTTPS preview URL.

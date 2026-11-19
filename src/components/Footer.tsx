@@ -1,5 +1,5 @@
-import { NavLink } from 'react-router'
-import { siteConfig } from '../config/site'
+import { NavLink } from "react-router";
+import { siteConfig } from "../config/site";
 
 export function Footer() {
   return (
@@ -11,14 +11,20 @@ export function Footer() {
         </div>
         <div>
           <p className="footer-heading">Contact</p>
-          <p>Business Email: {siteConfig.businessEmail ?? ''}</p>
-          <p>Company Address: {siteConfig.companyAddress ?? ''}</p>
+          <p>Business Email: {siteConfig.businessEmail ?? ""}</p>
+          <p>Company Address: {siteConfig.companyAddress ?? ""}</p>
         </div>
         <nav className="footer-nav" aria-label="Footer navigation">
-          {siteConfig.navigation.map((item) => <NavLink key={item.to} to={item.to}>{item.label}</NavLink>)}
+          {siteConfig.navigation.map((item) => (
+            <NavLink key={item.to} to={item.to}>
+              {item.label}
+            </NavLink>
+          ))}
         </nav>
       </div>
-      <div className="container footer-bottom">© {new Date().getFullYear()} BOBOTale. All rights reserved.</div>
+      <div className="container footer-bottom">
+        © {new Date().getFullYear()} BOBOTale. All rights reserved.
+      </div>
     </footer>
-  )
+  );
 }

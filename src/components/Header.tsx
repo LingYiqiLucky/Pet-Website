@@ -1,10 +1,10 @@
-import { useState } from 'react'
-import { NavLink } from 'react-router'
-import { assets } from '../config/assets'
-import { siteConfig } from '../config/site'
+import { useState } from "react";
+import { NavLink } from "react-router";
+import { assets } from "../config/assets";
+import { siteConfig } from "../config/site";
 
 export function Header() {
-  const [isOpen, setIsOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <header className="site-header">
@@ -24,17 +24,25 @@ export function Header() {
           aria-controls="primary-navigation"
           onClick={() => setIsOpen((value) => !value)}
         >
-          <span className="menu-button-lines" aria-hidden="true"><span /><span /><span /></span>
-          <span className="sr-only">{isOpen ? 'Close menu' : 'Open menu'}</span>
+          <span className="menu-button-lines" aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
+          <span className="sr-only">{isOpen ? "Close menu" : "Open menu"}</span>
         </button>
-        <nav id="primary-navigation" className={`primary-nav ${isOpen ? 'is-open' : ''}`} aria-label="Primary navigation">
+        <nav
+          id="primary-navigation"
+          className={`primary-nav ${isOpen ? "is-open" : ""}`}
+          aria-label="Primary navigation"
+        >
           {siteConfig.navigation.map((item) => (
             <NavLink
               key={item.to}
               to={item.to}
-              end={item.to === '/'}
+              end={item.to === "/"}
               onClick={() => setIsOpen(false)}
-              className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}
+              className={({ isActive }) => (isActive ? "nav-link active" : "nav-link")}
             >
               {item.label}
             </NavLink>
@@ -42,5 +50,5 @@ export function Header() {
         </nav>
       </div>
     </header>
-  )
+  );
 }
